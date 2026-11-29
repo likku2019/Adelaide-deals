@@ -1106,7 +1106,7 @@ h1.mark a{gap:12px}
 
 <script>
 // ---- this week (the Wednesday-to-Tuesday catalogue week)
-const WEEK = {start:"2026-11-25", end:"2026-12-01", label:"Wed 25 Nov – Tue 1 Dec 2026", ends:"Tue 1 Dec", updated:"Fri 27 Nov 2026"};
+const WEEK = {start:"2026-11-25", end:"2026-12-01", label:"Wed 25 Nov – Tue 1 Dec 2026", ends:"Tue 1 Dec", updated:"Mon 30 Nov 2026"};
 
 const RETAILERS = {
   "Coles":{c:"var(--coles)"}, "Woolworths":{c:"var(--woolies)"}, "ALDI":{c:"var(--aldi)"},
@@ -1226,13 +1226,13 @@ const DEALS = [
  {r:"ALDI",n:"Expressi All in One Capsule Machine",now:79.99,cat:"Home",tag:"sb",end:"From Wed 25 Nov · while stocks last"},
  {r:"ALDI",n:"Ambiano Glass Kettle with Variable Temperature",now:34.99,cat:"Home",tag:"sb",end:"From Wed 25 Nov · while stocks last"},
  {r:"ALDI",n:"Carrera F1 Slot Car Set",now:99.99,cat:"Kids & toys",tag:"sb",end:"From Wed 25 Nov · while stocks last"},
- {r:"ALDI",n:"Bestway Inflatable Water Park",now:279,cat:"Kids & toys",tag:"sb",end:"On sale Sat 28 Nov"},
- {r:"ALDI",n:"Crane Pool Lounge",now:14.99,cat:"Sport",tag:"sb",end:"On sale Sat 28 Nov"},
- {r:"ALDI",n:"Sandy Cape Velour Jacquard Beach Towel",now:11.99,cat:"Home",tag:"sb",end:"On sale Sat 28 Nov"},
- {r:"ALDI",n:"Dentitex Sonic Travel Electric Toothbrush",now:9.99,cat:"Health & beauty",tag:"sb",end:"On sale Sat 28 Nov"},
- {r:"ALDI",n:"Dentitex Dental Floss Picks 60 pack",now:2.99,cat:"Health & beauty",tag:"sb",end:"On sale Sat 28 Nov"},
- {r:"ALDI",n:"Di San Stain Remover Pen 3 pack",now:7.99,cat:"Household",tag:"sb",end:"On sale Sat 28 Nov"},
- {r:"ALDI",n:"Lacura Sunscreen Stick SPF50 30g",now:6.99,cat:"Health & beauty",tag:"sb",end:"On sale Sat 28 Nov"},
+ {r:"ALDI",n:"Bestway Inflatable Water Park",now:279,cat:"Kids & toys",tag:"sb",end:"From Sat 28 Nov · while stocks last"},
+ {r:"ALDI",n:"Crane Pool Lounge",now:14.99,cat:"Sport",tag:"sb",end:"From Sat 28 Nov · while stocks last"},
+ {r:"ALDI",n:"Sandy Cape Velour Jacquard Beach Towel",now:11.99,cat:"Home",tag:"sb",end:"From Sat 28 Nov · while stocks last"},
+ {r:"ALDI",n:"Dentitex Sonic Travel Electric Toothbrush",now:9.99,cat:"Health & beauty",tag:"sb",end:"From Sat 28 Nov · while stocks last"},
+ {r:"ALDI",n:"Dentitex Dental Floss Picks 60 pack",now:2.99,cat:"Health & beauty",tag:"sb",end:"From Sat 28 Nov · while stocks last"},
+ {r:"ALDI",n:"Di San Stain Remover Pen 3 pack",now:7.99,cat:"Household",tag:"sb",end:"From Sat 28 Nov · while stocks last"},
+ {r:"ALDI",n:"Lacura Sunscreen Stick SPF50 30g",now:6.99,cat:"Health & beauty",tag:"sb",end:"From Sat 28 Nov · while stocks last"},
  // ---- Costco
  {r:"Costco",n:"adidas Originals Project Two Strap Watch",now:49.97,cat:"Clothing",end:"While stocks last · delivered"},
  {r:"Costco",n:"ThermoFlask Insulated Bottle 950mL 2 pack",now:27,cat:"Home",end:"In-store · while stocks last",note:"$37.99 delivered"},
@@ -1246,9 +1246,11 @@ const DEALS = [
  {r:"Costco",n:"Apple MacBook Air 13\" M5 16GB/512GB",now:1799.99,cat:"Electronics",end:"Delivered · while stocks last",note:"Starlight · membership required"},
  {r:"Costco",n:"Philips 3000 Series Dual Basket Airfryer",now:149.99,was:299.99,cat:"Home",end:"While stocks last",note:"Membership required"},
  {r:"Costco",n:"Dyson V8 Cyclone Cordless Vacuum",now:249.98,cat:"Home",end:"Delivered · membership required"},
- {r:"Costco",n:"Apple iPad mini Wi-Fi 64GB (6th gen)",now:549.99,cat:"Electronics",end:"Delivered · membership required"},
  {r:"Costco",n:"Grand Theft Auto VI (PS5)",now:114.99,cat:"Gaming",end:"Delivered · membership required"},
  {r:"Costco",n:"Roborock Saros 10R Robot Vacuum & Mop",now:999.99,cat:"Home",end:"Delivered · membership required"},
+ {r:"Costco",n:"Breville Barista Express BES875 Stainless Steel",now:549.99,cat:"Home",end:"Delivered · membership required"},
+ {r:"Costco",n:"Infinity X1 2500 Lumen Rechargeable Work Light 3 pack",now:24.98,cat:"Tools & garden",end:"Delivered · membership required"},
+ {r:"Costco",n:"TP-Link Tapo P100 Smart Plug 4 pack",now:40,cat:"Electronics",end:"Membership required"},
  // ---- Nike (online sale, further markdowns)
  {r:"Nike",n:"Nike SB Dunk Low Pro Skate Shoes",now:108,was:180,cat:"Footwear",end:"Online sale · while stocks last"},
  {r:"Nike",n:"Nike Air Force 1 Older Kids' Shoes",now:90,was:150,cat:"Footwear",end:"Online sale · while stocks last"},
@@ -1293,7 +1295,6 @@ const DEALS = [
  {r:"Kmart",n:"LEGO Star Wars Boba Fett 75455 or Imperial Remnant AT-AT 75454",now:179,cat:"Kids & toys",end:"Delivered · while stocks last",note:"Same price for each set"},
  {r:"Kmart",n:"LEGO Hummingbird 31384",now:15,cat:"Kids & toys",end:"Free click & collect or $65+ delivery"},
  {r:"Kmart",n:"He-Man and the Masters of the Universe Action Figures",now:10,cat:"Kids & toys",end:"Free click & collect or $65+ delivery",note:"$10 each · cartoon-style figures"},
- {r:"Kmart",n:"Nintendo Switch 2 + Mario Kart World Bundle",now:629,cat:"Gaming",end:"In-store · while stocks last",note:"Free click & collect, in-store or delivery with OnePass · expect it to sell out"},
  {r:"Kmart",n:"Finish Powerball Quantum Dishwasher Tablets 100 pack",now:18,cat:"Household",end:"Free click & collect or $65+ delivery",note:"18c a tablet"},
  {r:"Kmart",n:"Roborock H60 Hub Ultra Cordless Vacuum with Auto-Empty Dock",now:279,cat:"Home",end:"Delivered only"},
  {r:"Kmart",n:"Garmin Index S2 Smart Scale",now:149,cat:"Health & beauty",end:"Delivered · online only"},
@@ -1304,6 +1305,7 @@ const DEALS = [
  {r:"Kmart",n:"Anko Retro Blender 1.75L",now:19,cat:"Home",end:"In-store or click & collect"},
  {r:"Kmart",n:"Havaianas Thongs",now:13,cat:"Footwear",end:"Free click & collect or $65+ delivery"},
  {r:"Kmart",n:"The Pink Stuff Miracle Scrubber Kit",now:18,cat:"Household",end:"Free click & collect or $65+ delivery"},
+ {r:"Kmart",n:"Compact Espresso Machine",now:59,was:79,cat:"Home",end:"Free click & collect or $65+ delivery",note:"Burr coffee grinder $49"},
  // ---- Target
  {r:"Target",n:"JinxO Board Game",now:39,cat:"Kids & toys",end:"While stocks last"},
  {r:"Target",n:"Nintendo Talking Flower",now:25,cat:"Gaming",end:"Click & collect · while stocks last",note:"Down from $29 last week"},
@@ -1314,7 +1316,6 @@ const DEALS = [
  {r:"Target",n:"Nintendo Switch 2 Joy-Con 2 pair",now:99,cat:"Gaming",end:"Delivered or click & collect",note:"All colours"},
  {r:"Target",n:"Xbox Wireless Headset",now:119,was:159,cat:"Gaming",end:"Free click & collect or in-store"},
  {r:"Target",n:"Little Tikes 4-in-1 Trike",now:54,was:199,cat:"Kids & toys",end:"Clearance · while stocks last",note:"Pink or teal"},
- {r:"Target",n:"Pokémon Legends: Z-A (Switch / Switch 2)",now:39,cat:"Gaming",end:"Free click & collect or in-store · $8 delivery"},
  {r:"Target",n:"Star Wars Outlaws (PS5)",now:19,cat:"Gaming",end:"Free click & collect or in-store · $8 delivery"},
  {r:"Target",n:"Philips Air Fryer 2000 Series 6.2L",now:79,cat:"Home",end:"Delivered or click & collect"},
  {r:"Target",n:"Catan Cities & Knights Expansion (6th Edition)",now:34,cat:"Kids & toys",end:"Free click & collect or in-store · $8 delivery"},
@@ -1331,15 +1332,12 @@ const DEALS = [
  {r:"BIG W",n:"Star Wars 9\" Millennium Falcon",now:20,cat:"Kids & toys",end:"While stocks last",note:"Mandalorian & Grogu interactive Action Buddy $22.25"},
  {r:"BIG W",n:"Lavazza A Modo Mio Tiny Coffee Machine + 64 Capsules",now:39,cat:"Home",end:"Free click & collect or in-store",note:"Delivery free on $59+ metro orders"},
  {r:"BIG W",n:"Nintendo Switch 2 Sports Resort Bundle",now:739,cat:"Gaming",end:"Delivered, click & collect or in-store",note:"Officeworks will Price Beat it to $702.05"},
- {r:"BIG W",n:"Motorola moto g37 5G 128GB",now:199,was:399,cat:"Phone & SIM",end:"Delivered · while stocks last"},
  {r:"BIG W",n:"Shark PowerPro Cordless Stick Vacuum IZ370H",now:199,cat:"Home",end:"Delivered · while stocks last",note:"Was $274 at BIG W in October"},
  {r:"BIG W",n:"Shark Power Cordless Vacuum IY143",now:129,cat:"Home",end:"Delivered · while stocks last"},
  {r:"BIG W",n:"EKO 32\" HD Smart TV",now:99,cat:"Electronics",end:"Selected stores only"},
  {r:"BIG W",n:"EKO Slushie Maker",now:99,cat:"Home",end:"Delivered or click & collect",note:"$89 with newsletter sign-up · EKO mini ice cream maker same price"},
  {r:"BIG W",n:"PS5 Games 2 for $89",now:89,cat:"Gaming",end:"Free click & collect or in-store",note:"Price for 2 · Astro Bot, Ghost of Yōtei, Spider-Man 2 and more"},
- {r:"BIG W",n:"Nintendo Switch 2 + Mario Kart World Bundle",now:649,cat:"Gaming",end:"Delivered · while stocks last",note:"$20 less than JB Hi-Fi and Harvey Norman"},
  {r:"BIG W",n:"Breville Nespresso Essenza Mini Coffee Machine",now:94,cat:"Home",end:"Delivered"},
- {r:"BIG W",n:"New Release Fiction Books",now:10,cat:"Kids & toys",end:"Free click & collect or in-store",note:"e.g. Dungeon Crawler Carl, Group Chat"},
  {r:"BIG W",n:"Aiwa 15.6\" Touch Screen Portable Monitor",now:129,cat:"Electronics",end:"Delivered, click & collect or in-store"},
  {r:"BIG W",n:"Philips Powered Pitcher Plus 3L",now:69.3,was:99,cat:"Home",end:"Free click & collect or in-store",note:"30% off"},
  // ---- JB Hi-Fi
@@ -1359,16 +1357,15 @@ const DEALS = [
  {r:"JB Hi-Fi",n:"Samsung 55\" S90H OLED 4K Smart TV (2026)",now:1895,cat:"Electronics",end:"Free click & collect or in-store"},
  {r:"JB Hi-Fi",n:"Garmin Vivoactive 5 Smart Watch",now:248,cat:"Electronics",end:"Free click & collect or in-store",note:"Kogan has it for $242"},
  {r:"JB Hi-Fi",n:"Shokz OpenRun Open-Ear Headphones",now:129,cat:"Electronics",end:"Free click & collect or in-store"},
- {r:"JB Hi-Fi",n:"TCL 65\" P8LS 4K QD Mini LED Google TV",now:795,was:1017,cat:"Electronics",end:"Free click & collect or in-store"},
- {r:"JB Hi-Fi",n:"KitchenAid KSM195 Artisan Stand Mixer 4.8L",now:497,cat:"Home",end:"Free click & collect or in-store",note:"Pistachio or Blue Salt"},
  {r:"JB Hi-Fi",n:"Breville Barista Express Impress BES876",now:688,cat:"Home",end:"Free click & collect or in-store"},
  {r:"JB Hi-Fi",n:"Nubia Neo 3 GT 5G",now:429,was:749,cat:"Phone & SIM",end:"Free click & collect or in-store"},
  {r:"JB Hi-Fi",n:"Beurer BR 60 Insect Bite Healer",now:19,was:39,cat:"Health & beauty",end:"Free click & collect or in-store"},
  {r:"JB Hi-Fi",n:"Samsung Galaxy S25 512GB",now:987,cat:"Phone & SIM",end:"Free click & collect or in-store",note:"Navy"},
+ {r:"JB Hi-Fi",n:"Google Pixel Watch 3 LTE",now:147,cat:"Electronics",end:"Free click & collect or in-store",note:"Pixel Watch 2 LTE at $47 has sold out"},
+ {r:"JB Hi-Fi",n:"Lenovo Tab Pro 12.7\" 3K 8GB/128GB",now:399,cat:"Electronics",end:"Free click & collect or in-store"},
  // ---- Uniqlo
  {r:"Uniqlo",n:"Men's PUFFTECH Parka",now:59.9,was:99.9,cat:"Clothing",end:"While stocks last",note:"Free click & collect or $75+ delivery"},
  {r:"Uniqlo",n:"Dry V-Neck T-Shirt",now:7.9,cat:"Clothing",end:"Free click & collect",note:"Many colours, up to XXL"},
- {r:"Uniqlo",n:"Men's Linen Blend Easy Ankle Pants",now:29.9,was:39.9,cat:"Clothing",end:"Free click & collect or in-store"},
  // ---- Typo (Cotton On Group)
  {r:"Cotton On / Typo",n:"Typo Metro Tote (River Gum)",now:25,was:59.99,cat:"Home",end:"Typo sale"},
  {r:"Cotton On / Typo",n:"Typo Cloud Lamp",now:30,was:69.99,cat:"Home",end:"Typo sale"},
@@ -1393,7 +1390,6 @@ const DEALS = [
  {r:"Bunnings",n:"Ryobi 18V ONE+ Twin 4Ah + 2Ah Battery & Charger Kit",now:149,cat:"Tools & garden",end:"In-store & online"},
  {r:"Bunnings",n:"Ryobi 18V ONE+ Random Orbital Sander (tool only) with 20 Sanding Pads",now:64.99,cat:"Tools & garden",end:"In-store, click & collect or OnePass"},
  {r:"Bunnings",n:"Click Memory Maker Mystery Box Camera",now:24.95,cat:"Kids & toys",end:"While stocks last",note:"6 designs, picked at random"},
- {r:"Bunnings",n:"Trojan 450mm Wrecking Bar",now:10.9,was:17.98,cat:"Tools & garden",end:"In-store, click & collect or OnePass"},
  {r:"Bunnings",n:"Craftright 18cm Mini Tool Box",now:2,cat:"Tools & garden",end:"Free click & collect or OnePass"},
  {r:"Bunnings",n:"Ozito PXC 18V Brushless Chainsaw & Radio 2.5Ah Kit",now:199,cat:"Tools & garden",end:"Delivered"},
  {r:"Bunnings",n:"Ryobi 18V ONE+ HP Brushless Compact Drill Driver 2Ah Kit",now:199,cat:"Tools & garden",end:"Delivered",note:"Plus a $30 Bunnings eGift card"},
@@ -1405,6 +1401,9 @@ const DEALS = [
  {r:"Bunnings",n:"Ozito PXC 18V Brushless Mower, Trimmer & Blower Kit",now:249,cat:"Tools & garden",end:"In-store"},
  {r:"Bunnings",n:"Ryobi 18V ONE+ 3-Piece Garden Care Kit",now:399,cat:"Tools & garden",end:"Delivered, click & collect or in-store"},
  {r:"Bunnings",n:"Reolink Battery Video Doorbell 2K with Chime",now:164,cat:"Electronics",end:"Free click & collect or in-store"},
+ {r:"Bunnings",n:"Gerni 3100 High Pressure Washer 2030PSI",now:99,cat:"Tools & garden",end:"Delivered or click & collect"},
+ {r:"Bunnings",n:"Mistral 2-in-1 Slushie & Soft Serve Machine",now:98,was:139,cat:"Home",end:"In-store & online"},
+ {r:"Bunnings",n:"DeWALT 54V Flexvolt 660mm Hedge Trimmer Kit",now:299,was:399,cat:"Tools & garden",end:"Delivered, click & collect or in-store"},
  // ---- Chemist Warehouse
  {r:"Chemist Warehouse",n:"NeilMed Sinus Rinse 120 sachets",now:15.99,cat:"Health & beauty"},
  {r:"Chemist Warehouse",n:"Earth Choice Dishwashing Powder 1kg",now:6.49,cat:"Household",note:"42 tablets $12.39"},
@@ -1412,7 +1411,6 @@ const DEALS = [
  {r:"Chemist Warehouse",n:"Nature's Own Magnesium Glycinate 1150mg 300 tablets",now:29.99,cat:"Health & beauty",end:"In-store or click & collect"},
  {r:"Chemist Warehouse",n:"Bvlgari Le Gemme Tygar Eau de Parfum 60ml",now:349.99,was:487,cat:"Health & beauty",end:"In-store or click & collect"},
  {r:"Chemist Warehouse",n:"Issey Miyake pour Homme Eau de Toilette 125ml",now:57.99,cat:"Health & beauty",end:"Free click & collect or in-store"},
- {r:"Chemist Warehouse",n:"Musashi Energy Drink Sugar Free 500ml",now:2.02,cat:"Drinks",end:"Free click & collect or in-store"},
  // ---- Harris Scarfe (HS Friends prices)
  {r:"Harris Scarfe",n:"My Genie IQ500 Laser Smart Robotic Vacuum",now:249,was:1799.99,cat:"Home",img:"https://www.harrisscarfe.com.au/medias/BP667980001-black.jpg",note:"HS Friends price (free to join)"},
  {r:"Harris Scarfe",n:"Smith + Nobel Deluxe Digital Slushie Maker",now:179.99,was:499.99,cat:"Home",img:"https://www.harrisscarfe.com.au/medias/BP667454001-black.jpg",note:"HS Friends price"},
@@ -1492,12 +1490,9 @@ const DEALS = [
  {r:"Harvey Norman",n:"Google TV Streamer 4K",now:158,cat:"Electronics",end:"Free click & collect or in-store",note:"Officeworks has it for $147"},
  {r:"Harvey Norman",n:"Motorola Razr 60 Swarovski 256GB",now:747,was:1499,cat:"Phone & SIM",end:"Free click & collect or in-store"},
  {r:"Harvey Norman",n:"Samsung Galaxy S25 FE 128GB",now:597,cat:"Phone & SIM",end:"Free click & collect or in-store"},
- {r:"Harvey Norman",n:"Dyson Airwrap Co-Anda 2x Multi-Styler and Dryer",now:698,cat:"Health & beauty",end:"Free click & collect"},
  {r:"Harvey Norman",n:"Shokz OpenFit Air Earbuds",now:98,cat:"Electronics",end:"Free click & collect or in-store"},
- {r:"Harvey Norman",n:"Ninja Swirl by CREAMi NC701",now:199,cat:"Home",end:"Free click & collect or in-store"},
- {r:"Harvey Norman",n:"eufy L60 Robot Vacuum",now:197,cat:"Home",end:"Free click & collect or in-store"},
  {r:"Harvey Norman",n:"Breville The Dual Boiler Coffee Machine",now:949,cat:"Home",end:"Free click & collect",note:"Sea Salt colour"},
- {r:"Harvey Norman",n:"Fisher & Paykel 10kg Series 7 Front Load Washer",now:886,cat:"Home",end:"Delivery extra"},
+ {r:"Harvey Norman",n:"Sennheiser Momentum 4 Wireless Headphones",now:248,cat:"Electronics",end:"Free click & collect or in-store",note:"Plus a $30 Harvey Norman gift card · $186.75 for eBay Plus members at Sennheiser's eBay store"},
  // ---- Amazon (amazon.com.au, prices as posted 23–24 Nov)
  {r:"Amazon",n:"Huawei FreeBuds SE 4 ANC Wireless Earbuds (black)",now:49,cat:"Electronics",end:"Online · price can change any time",note:"Free delivery with Prime or $59+"},
  {r:"Amazon",n:"Pantene Pro-V Daily Moisture Renewal Shampoo 900ml",now:7.99,cat:"Health & beauty",end:"Online · price can change any time",note:"$7.19 with Subscribe & Save"},
@@ -1505,22 +1500,22 @@ const DEALS = [
  {r:"Amazon",n:"Ecovacs Deebot T30S Pro Plus Robot Vacuum & Mop",now:399,cat:"Home",end:"Online · price can change any time",note:"Delivered · sold by ECOVACS on Amazon"},
  {r:"Amazon",n:"Inkbird IHT-21K Instant Read Meat Thermometer",now:23.99,was:39.99,cat:"Home",end:"Online · price can change any time",note:"Sold by LerwayDirect on Amazon"},
  {r:"Amazon",n:"Kirks Soft Drink Cans 20 × 375mL",now:15.99,cat:"Drinks",end:"Online · price can change any time",note:"Creaming Soda, Lemon Squash or Pasito · $15.19 with Subscribe & Save"},
- {r:"Amazon",n:"Thermos FUNtainer Insulated Drink Bottle 355ml",now:13.59,cat:"Kids & toys",end:"Online · price can change any time",note:"3 colours · free delivery with Prime or $59+"},
  {r:"Amazon",n:"Apple AirTag (2nd generation) 1 pack",now:36.99,cat:"Electronics",end:"Online · price can change any time",note:"Free delivery with Prime or $59+"},
  {r:"Amazon",n:"UGREEN Nexode 200W Power Bank 25000mAh",now:119.96,cat:"Electronics",end:"Online · price can change any time",note:"Delivered · charges a laptop · sold by UGREEN on Amazon"},
  {r:"Amazon",n:"Anker 165W Laptop Power Bank 25,000mAh",now:139,was:199.95,cat:"Electronics",end:"Online · price can change any time",note:"Delivered · sold by AnkerDirect on Amazon"},
- {r:"Amazon",n:"Sunkist Orange 1.25L",now:1.65,cat:"Drinks",end:"Online · price can change any time",note:"Free delivery with Prime or $59+"},
  {r:"Amazon",n:"Joseph Joseph Arc 10L Pedal Bin",now:47.99,cat:"Home",end:"Online · price can change any time",note:"30L $89.99 · stainless 10L $53.99"},
  {r:"Amazon",n:"Optimum Nutrition Gold Standard 100% Whey Protein 1.79kg",now:114.79,cat:"Health & beauty",end:"Online · price can change any time",note:"Delivered · $103.31 with Subscribe & Save"},
- {r:"Amazon",n:"Klein Tools Multi-Scan Stud Finder",now:38.5,was:49.95,cat:"Tools & garden",end:"Online · price can change any time"},
- {r:"Amazon",n:"Rubbermaid Brilliance Food Storage Containers 44 piece",now:115.2,cat:"Home",end:"Online · price can change any time",note:"Delivered · ships from Amazon US"},
  {r:"Amazon",n:"Xiaomi Redmi Headphones Neo Noise Cancelling",now:59,cat:"Electronics",end:"Online · price can change any time",note:"Delivered"},
- {r:"Amazon",n:"Philips 3000 Series Dual Basket Airfryer 9L",now:118,cat:"Home",end:"Online · price can change any time",note:"Also $113 at The Good Guys with Price Check"},
  {r:"Amazon",n:"Logitech G502 Hero Wired Gaming Mouse",now:44.99,cat:"Gaming",end:"Online · price can change any time",note:"Free delivery with Prime or $59+ orders"},
- {r:"Amazon",n:"Philips SteamGlide Iron 6000 Series",now:43,cat:"Home",end:"Online · price can change any time"},
  {r:"Amazon",n:"Brother HL-L2445DW Wireless Mono Laser Printer",now:139.99,cat:"Electronics",end:"Online · price can change any time"},
  {r:"Amazon",n:"Panasonic Eneloop AA Rechargeable Batteries 4 pack",now:17.6,cat:"Household",end:"Online · price can change any time",note:"$15.84 with Subscribe & Save"},
  {r:"Amazon",n:"ASUS ROG Strix XG27ACSR 27\" QHD Gaming Monitor",now:249,was:349,cat:"Gaming",end:"Online · price can change any time"},
+ {r:"Amazon",n:"Quilton 3-Ply Toilet Tissue 48 rolls",now:22.65,cat:"Household",end:"Online · price can change any time",note:"47c a roll · $20.38 with Subscribe & Save · BIG W is $23"},
+ {r:"Amazon",n:"Apple AirPods Pro 3",now:279,cat:"Electronics",end:"Online · price can change any time",note:"Delivered · Officeworks is $284"},
+ {r:"Amazon",n:"Dreame G10 Wet & Dry Vacuum Cleaner",now:169.99,cat:"Home",end:"Online · price can change any time",note:"Delivered · RRP $549 · sold by Dreame on Amazon"},
+ {r:"Amazon",n:"Dreame L10s Ultra Gen2 Robot Vacuum & Mop",now:409.98,cat:"Home",end:"Online · price can change any time",note:"Delivered · RRP $1,699"},
+ {r:"Amazon",n:"Philips 7000 Series Handheld Garment Steamer",now:63,was:179,cat:"Home",end:"Online · price can change any time",note:"Delivered"},
+ {r:"Amazon",n:"Belkin 6-Outlet Surge Protection Strip",now:26,cat:"Electronics",end:"Online · price can change any time",note:"8-outlet with USB charging $38 · free delivery with Prime or $59+"},
  // ---- Kogan
  {r:"Kogan",n:"Samsung Galaxy S25 Ultra 256GB",now:1399,cat:"Electronics",end:"Online · price can change any time",note:"Free delivery with Kogan First"},
  {r:"Kogan",n:"Kogan Mobile Family Bundle 2 × 365-day Prepaid 900GB",now:394.5,cat:"Phone & SIM",end:"Ends 31 Dec",note:"$197.25 per plan · eSIM · delivered"},
@@ -1529,6 +1524,7 @@ const DEALS = [
  {r:"Kogan",n:"Garmin Vivoactive 5 Smart Watch",now:242,cat:"Electronics",end:"Online · price can change any time",note:"$234 delivered with Kogan First"},
  {r:"Kogan",n:"Kogan 75L Bar Fridge (silver)",now:139,cat:"Home",end:"Online · price can change any time",note:"Kogan First price · plus shipping"},
  {r:"Kogan",n:"Kogan 43\" Mini-LED 4K 144Hz TV",now:449,cat:"Electronics",end:"Online · price can change any time",note:"eBay Plus price on Kogan's eBay store"},
+ {r:"Kogan",n:"Polk Audio Signa S4 Dolby Atmos Soundbar",now:388,was:799,cat:"Electronics",end:"Online · price can change any time",note:"Delivered · sold by Sound United on Kogan"},
  {r:"eBay",n:"Dyson Supersonic Travel Hair Dryer",now:389,cat:"Health & beauty",end:"Online · price can change any time",note:"Sold by Dyson's eBay store · $369 for some eBay Plus members"},
  {r:"eBay",n:"Just Wines Red & White Mixed Wine 12 bottles",now:89,was:235.94,cat:"Liquor",end:"Online · price can change any time",note:"Sold by Just Wines · plus delivery"},
  {r:"eBay",n:"Maxell AA Alkaline Batteries 144 pack",now:28.45,cat:"Household",end:"Online · price can change any time",note:"Delivered · sold by Tapesplus"},
@@ -1541,13 +1537,14 @@ const DEALS = [
  {r:"eBay",n:"Dyson V8 Cyclone + Hair Screw Tool",now:278,cat:"Home",end:"Online · price can change any time",note:"Sold by Dyson's eBay store"},
  {r:"eBay",n:"Sony WF-1000XM5 Noise Cancelling Earbuds (seconds)",now:144.5,cat:"Electronics",end:"Online · price can change any time",note:"Sony AU eBay store · $136 with eBay Plus"},
  {r:"eBay",n:"DJI Neo Drone",now:149.25,cat:"Electronics",end:"Online · price can change any time",note:"eBay Plus price · sold by Allphones"},
- {r:"eBay",n:"Traderight 5-Tier Storage Shelves 1.8m",now:47.25,cat:"Tools & garden",end:"Online · price can change any time",note:"eBay Plus price · delivery extra in some areas"},
+ {r:"eBay",n:"HP OmniPad 12\" Tablet + Keyboard 8GB/256GB",now:449,cat:"Electronics",end:"Online · price can change any time",note:"Delivered · RRP $999 · sold by HP's eBay store"},
+ {r:"eBay",n:"Apple AirTag (2nd generation) 4 pack",now:119.2,cat:"Electronics",end:"Online · price can change any time",note:"eBay Plus price · $29.80 each · sold by Techciti"},
  {r:"Appliances Online",n:"Roborock Qrevo Edge 2 Robot Vacuum & Mop",now:939,cat:"Home",end:"Online · price can change any time",note:"Delivered, with free removal of your old vacuum"},
  {r:"Appliances Online",n:"Bosch Series 6 60cm Built-Under Dishwasher SMU6HAS01A",now:1095,cat:"Home",end:"Online · price can change any time",note:"Delivered"},
  {r:"Appliances Online",n:"Electrolux 700 Series 10kg Front Load Washer",now:765,cat:"Home",end:"Online · price can change any time",note:"Delivered · $715 with a referral code"},
  {r:"Indian PLAZA",n:"Daawat Devaaya Basmati Rice 5kg",now:9.95,cat:"Pantry",end:"Posted 27 Nov · while stocks last",note:"From the store's Facebook specials · SunRice basmati 5kg is $17.50 at Woolworths this week"},
  {r:"Indian PLAZA",n:"Samrat Peanut Chikki 900g",now:7.99,was:9.99,cat:"Snacks",end:"Posted 27 Nov · while stocks last",note:"From the store's Facebook specials"},
- {r:"Indian PLAZA",n:"Fresh Coriander 3 bunches",now:3,cat:"Pantry",end:"Posted 27 Nov · while stocks last",note:"From the store's Facebook specials · Ekam has single bunches for $1.25"},
+ {r:"Indian PLAZA",n:"Fresh Coriander 3 bunches",now:3,cat:"Pantry",end:"Posted 27 Nov · while stocks last",note:"From the store's Facebook specials · Ekam has single bunches for $1.49"},
  {r:"Indian PLAZA",n:"KP Mangoes (per tray)",now:29.99,cat:"Pantry",end:"Posted 27 Nov · while stocks last",note:"From the store's Facebook specials · Black Friday special"},
  {r:"Indian PLAZA",n:"R2E2 Mangoes (per tray)",now:35,cat:"Pantry",end:"Posted 27 Nov · while stocks last",note:"From the store's Facebook specials · Black Friday special"},
  {r:"Indian PLAZA",n:"Maha Mangoes 1kg",now:12,cat:"Pantry",end:"Posted 27 Nov · while stocks last",note:"From the store's Facebook specials · price per kg"},
@@ -1582,7 +1579,6 @@ const DEALS = [
  {r:"Officeworks",n:"Amazon Fire TV Stick 4K Max",now:59,cat:"Electronics",end:"Free click & collect, OnePass or in-store"},
  {r:"Officeworks",n:"Apple Pencil Pro",now:167,cat:"Electronics",end:"Free click & collect or in-store"},
  {r:"Officeworks",n:"Google TV Streamer 4K",now:147,cat:"Electronics",end:"Free delivery metro, OnePass or click & collect"},
- {r:"Officeworks",n:"Nintendo Switch 2 + Mario Kart World Bundle",now:649,cat:"Gaming",end:"Delivered, click & collect or in-store"},
  {r:"Officeworks",n:"Sony 2.0 Soundbar HT-S100F",now:139,cat:"Electronics",end:"Free metro delivery, click & collect or in-store"},
  {r:"Officeworks",n:"Nintendo Switch OLED (white)",now:449,cat:"Gaming",end:"Free metro delivery, click & collect or in-store"},
  {r:"Officeworks",n:"Google Nest Cam Indoor Wired 2K (3rd gen)",now:97,was:127,cat:"Electronics",end:"Free metro delivery, click & collect or in-store"},
@@ -1615,14 +1611,15 @@ const DEALS = [
  {r:"The Good Guys",n:"eufy Robovac Omni C28 Robot Vacuum",now:495,cat:"Home",end:"Free click & collect or in-store",note:"$100 less than the eufy E25 Omni"},
  {r:"The Good Guys",n:"Hisense 2.5kW Air Q Reverse Cycle Split System HAWU9KR",now:629,cat:"Home",end:"Free click & collect or in-store",note:"Price shown with The Good Guys' Price Check button · $699 otherwise · installation extra"},
  {r:"The Good Guys",n:"Laser 14\" FHD USB-C Portable Monitor",now:64,cat:"Electronics",end:"Free click & collect or in-store",note:"Price shown with The Good Guys' Price Check button · $69 otherwise"},
- {r:"The Good Guys",n:"Bosch Series 2 60cm Freestanding Dishwasher",now:539,cat:"Home",end:"Delivery extra",note:"Price shown with The Good Guys' Price Check button · $549 otherwise"},
  {r:"The Good Guys",n:"Philips 5000 Series 9L Dual Basket Steam Airfryer",now:234,cat:"Home",end:"Free click & collect",note:"Price shown with The Good Guys' Price Check button · $248 otherwise"},
  {r:"The Good Guys",n:"Westinghouse 496L Quad Door Fridge WQE4900BA",now:989,cat:"Home",end:"$59 delivery",note:"Price shown with The Good Guys' Price Check button · $999 otherwise"},
  {r:"The Good Guys",n:"Philips 5000 Series Kettle (black)",now:39,was:59,cat:"Home",end:"Free click & collect or in-store",note:"Price shown with The Good Guys' Price Check button"},
  {r:"The Good Guys",n:"PlayStation 5 DualSense Wireless Controller",now:69,cat:"Gaming",end:"Free click & collect",note:"Price shown with The Good Guys' Price Check button"},
- {r:"The Good Guys",n:"Philips 3000 Series Dual Basket Airfryer 9L",now:113,cat:"Home",end:"Free click & collect",note:"Price shown with The Good Guys' Price Check button"},
  {r:"The Good Guys",n:"JBL Go 5 Mini Bluetooth Speaker",now:59,cat:"Electronics",end:"Free click & collect or in-store"},
  {r:"The Good Guys",n:"Durapres DPZ800 Electric 12\" Pizza Oven",now:214,cat:"Home",end:"Free click & collect",note:"Price shown with The Good Guys' Price Check button"},
+ {r:"The Good Guys",n:"Breville The Dual Boiler Coffee Machine",now:875,cat:"Home",end:"Free click & collect or in-store",note:"Price shown with The Good Guys' Price Check button · Harvey Norman $949"},
+ {r:"The Good Guys",n:"Samsung Galaxy Tab A11+ 6GB/128GB Wi-Fi",now:239,cat:"Electronics",end:"Free click & collect or in-store",note:"Price shown with The Good Guys' Price Check button"},
+ {r:"The Good Guys",n:"Hisense 58\" 4K Hi-QLED Smart TV",now:552,cat:"Electronics",end:"Free click & collect or in-store",note:"Price shown with The Good Guys' Price Check button"},
  // ---- IKEA (IKEA Family prices)
  {r:"IKEA",n:"MEDGÅNG Fridge/Freezer 219/83L",now:599,was:1099,cat:"Home",end:"IKEA Family price · Kidman Park",note:"IKEA Family is free to join"},
  {r:"IKEA",n:"KIVIK 3-Seat Sofa with Chaise",now:899.1,was:999,cat:"Furniture",end:"Ends 30 Nov · Kidman Park"},
@@ -1677,7 +1674,7 @@ const PROMOS = [
  {r:"Woolworths",where:"Adelaide stores & woolworths.com.au",items:[
    ["½","100 items at half price or better this week","Wed 25 Nov – Tue 1 Dec · basmati rice 5kg, soft drinks, toiletries & Christmas chocolates","none"]]},
  {r:"The Good Guys",where:"Adelaide stores & thegoodguys.com.au",items:[
-   ["$30", "Off a $150+ in-store spend with the voucher", "Until 29 Nov · exclusions apply"],
+   ["$60", "Off a $400+ spend, or $40 off $250–$399", "Black Friday offer · e.g. Breville Barista Express $458", "none"],
    ["Check", "Tap the Price Check button on a product page: it can show a lower price", "Several deals above came from it"],
    ["Free", "Click & collect or in-store pickup", ""]]},
  {r:"IKEA",where:"Kidman Park · ikea.com/au",items:[
@@ -1759,7 +1756,7 @@ const PROMOS = [
    ["$100","Monthly shopping voucher draw for mailing-list members","Sign up at indianplaza.com.au · stores also at Firle, Torrensville & Plympton (Indian Traders)"]]},
  {r:"Ekam Indian Groceries",where:"Blair Athol (492 Main North Rd) & Enfield Plaza · ekamindiangroceries.com.au",items:[
    ["≤50%","Weekly specials on atta, dal, chickpeas, Maggi noodles & more","Same prices in-store and online"],
-   ["Sale","Black Friday sale announced on Facebook","Posted Fri 27 Nov as a video · ask in store for what's included","none"],
+   ["Sale","Black Friday sale announced on Facebook","Posted Fri 27 Nov as a video · ask in store for what's included","none"],["Draw","Buy Royal Gold atta, rice, besan, ghee or mustard oil and register the coupon for a prize draw","Prizes include a Mitsubishi Outlander · draw live on YouTube Sat 19 Dec, 7pm · posted 29 Nov","none"],
    ["Delivery","Click & collect and local delivery are back after Diwali","Resumed 10 Nov · order at ekamindiangroceries.com.au"]]},
  {r:"THE ICONIC",where:"theiconic.com.au · delivered to Adelaide",items:[
    ["Hack Friday","Black Friday hot offers and Spend & Save, all November","Prices as marked · savings tiers shown at the sale page","none"],
@@ -1817,7 +1814,6 @@ const PROMOS = [
    ["Free","Delivery with OnePass, or click & collect",""],
    ["Price","Lowest price guarantee — beats competitors' prices by 10%","Bring proof of the cheaper price"]]},
  {r:"Chemist Warehouse",where:"All SA stores",items:[
-   ["+10%","Extra 10% off selected products","Black Friday · online & in-store","sel"],
    ["50%","Off RRP on Pillar Performance supplements",""],
    ["+10%","Price match plus 10% off the difference",""],
    ["Free","Shipping on prescriptions",""]]},
@@ -1838,6 +1834,12 @@ const PROMOS = [
    ["$99","Clarks footwear frenzy, $99 and under","In-store"],
    ["$149.99","Connor full-price suits, save $50","Limited time"]]},
  {r:"Rundle Mall",where:"Adelaide CBD",items:[
+   ["20–50%","Platypus, storewide","Black Friday","store"],
+   ["30%","Sportsgirl, storewide","Black Friday","store"],
+   ["25%","H&M full-price items","Black Friday · in-store","sel"],
+   ["≤60%","Strand selected styles","Black Friday"],
+   ["≤50%","Sunglass Hut selected sunglasses","Black Friday · limited time"],
+   ["25%","Kidstuff, storewide for Clubhouse members","Black Friday & Cyber Monday · up to 60% off selected items for everyone","store"],
    ["50%", "Specsavers lens options", "Until 5 Dec"]]},
  {r:"Burnside Village",where:"Glynde/Burnside · Portrush Rd",items:[
    ["≤50%", "Hype DC selected styles", ""],
@@ -1861,10 +1863,10 @@ const PROMOS = [
    ["2 for $89", "Selected PS5 games", "Astro Bot, Ghost of Yōtei, Spider-Man 2 and more"],
    ["$10", "Off a $75+ online order with Inner Circle sign-up", ""]]},
  {r:"JB Hi-Fi",where:"Rundle Mall, Marion, Tea Tree Plaza & more",items:[
-   ["30%", "Off DVDs, Blu-rays and 4K movies", "Until 29 Nov · excludes pre-orders", "sel"],
    ["$10", "Voucher for joining JB Perks", ""],
    ["$10", "Off a $100+ spend for JB Perks members", "Exclusions apply"]]},
  {r:"H&M",where:"Rundle Mall, Marion, Tea Tree Plaza · hm.com/au",items:[
+   ["25%","Off full-price items for Black Friday","Seen on Rundle Mall's offers page","sel"],
    ["≤60%","H&M sale, 1000s of styles","As reported by Marie Claire's deals page"],
    ["20–50%","Cardigans & jumpers",""],
    ["10%","Off your first order when you join (free)",""]]},
@@ -1903,15 +1905,17 @@ const PROMOS = [
    ["≤30%", "Kids' clothing & swimwear; up to 20% off toys", ""],
    ["Free", "Delivery on orders $99+ or click & collect", ""]]},
  {r:"Harbour Town",where:"727 Tapleys Hill Rd, Adelaide Airport · late night Thu 9pm",items:[
-   ["50%","Russell Athletic, storewide","Excludes New Era caps"],
-   ["≤50%","Bed Bath N' Table mid-season sale",""],
-   ["≤40%","Oroton selected styles","Members take an extra 20% off"],
-   ["30%","Fila new-season footwear","Also 2 for $60 polos, tanks, tees & shorts"],
-   ["25%","Johnny Bigg full-price suits, blazers & footwear",""],
-   ["$99","Tarocash sale suits from",""],
-   ["$15","Billabong adult tees & kids' apparel","$30 boardies, $40 jackets"],
-   ["50%","Calvin Klein, storewide","","store"],
-   ["50%","Under Armour, storewide off RRP","","store"]]},
+   ["50%","Russell Athletic, storewide","Black Friday","store"],
+   ["60%","Michael Kors, storewide","Until 2 Dec","store"],
+   ["50%","Oroton, storewide, plus an extra 10% off","Black Friday","store"],
+   ["≤70%","Portmans, storewide","Up to 70% off","upto"],
+   ["20–60%","Bed Bath N' Table Black Friday sale",""],
+   ["+20%","Kate Spade: an extra 20% off outlet styles already at 60% off","Black Friday · 30% off full-price items"],
+   ["50%","Calvin Klein full-price styles","Black Friday","sel"],
+   ["50%","Asics outlet selected footwear, apparel & accessories off RRP","Black Friday · while stocks last","sel"],
+   ["30%","Guess, storewide including sale","","store"],
+   ["+40%","M.J. Bale: a further 40% off markdown styles","Black Friday"],
+   ["$15","Billabong adult tees & kids' apparel","$30 boardies, $40 jackets"]]},
  {r:"Costco",where:"Kilburn warehouse · membership required",items:[
    ["4 for 3", "Selected Bridgestone Ecopia tyres, plus a $200 Costco shop card", "Membership required"],
    ["Note", "Members-only deals are listed above", ""]]},
@@ -1919,9 +1923,9 @@ const PROMOS = [
 
 const CAL = [
  ["Fri 27 – Mon 30 Nov","Black Friday to Cyber Monday"],
- ["Sat 28 Nov","ALDI pool & summer fun, kids' books (Bestway water park $279, pool lounges $14.99)"],
  ["Wed 2 Dec","New Coles & Woolworths ½-price week; ALDI Christmas entertaining & drinks (prawn platter 800g $29.99, AA/AAA batteries 50 pack $14.99)"],
  ["Until 30 Nov","Nike Black Friday, Priceline Pink Friday, eBay 15–20% off codes, IKEA 10% off"],
+ ["Sat 5 Dec","ALDI beauty, budget gifts, pets & tech (Visage cordless hair clippers $27.99, magnetic tiles 40 pieces $19.99)"],
  ["Sat 26 Dec","Boxing Day sales"],
 ];
 
@@ -1929,14 +1933,14 @@ const CAL = [
 const PICKS = [
  ["Woolworths","$17.50","SunRice Basmati or Jasmine Rice 5kg","Half price at $3.50 a kilo. Indian PLAZA's Daawat basmati is cheaper still at $9.95.","🍚"],
  ["Indian PLAZA","$9.95","Daawat Devaaya Basmati Rice 5kg","Under $2 a kilo, a Black Friday special posted today.","🍚"],
- ["BIG W","$649","Nintendo Switch 2 + Mario Kart World Bundle","Delivered, $20 under JB Hi-Fi and Harvey Norman. Kmart's $629 is in-store only.","🎮"],
+ ["Amazon","$22.65","Quilton 3-Ply Toilet Tissue 48 rolls","47c a roll, a little under BIG W's $23. Free delivery with Prime or $59+.","🧻"],
  ["Kmart","$79","Philips Air Fryer 2000 Series 6.2L","A big-name 6.2L air fryer delivered for $79, same at Target.","🍟"],
  ["Coles","$17","Golden Fields Vegetable or Canola Oil 4L","Half price, $4.25 a litre.","🫒"],
  ["Ekam Indian Groceries","$7.95","Sher Chakki Atta Fresh Atta Flour 10kg","80c a kilo, 20% off at Ekam.","🌾"],
 ];
 
 const PICS = [
- [/huggies baby wipes 72/i,"🧻"],[/ipad mini/i,"📱"],[/video doorbell/i,"🔔"],[/rascals premium wipes/i,"🧻"],[/brie or camembert/i,"🧀"],[/filled pasta/i,"🍝"],[/powerade/i,"🥤"],[/ritz crackers|quatro bars/i,"🍪"],[/twisties/i,"🍿"],[/millie moon/i,"👶"],[/icy poles/i,"🍦"],[/cake mixes/i,"🎂"],[/velour jacquard beach towel/i,"🏖️"],[/floss picks/i,"🦷"],[/stain remover pen/i,"🧼"],[/playstation 5 slim/i,"🎮"],[/havaianas/i,"🩴"],[/miracle scrubber/i,"🧽"],[/catan/i,"🎲"],[/fiction books/i,"📚"],[/powered pitcher/i,"💧"],[/artisan stand mixer/i,"🥣"],[/nubia neo/i,"📱"],[/insect bite healer/i,"🦟"],[/compact combo kit/i,"🔧"],[/garden care kit/i,"🌿"],[/musashi energy/i,"⚡"],[/ninja swirl/i,"🍦"],[/steamglide iron/i,"👕"],[/laser printer/i,"🖨️"],[/storage shelves/i,"🗄️"],[/peanut chikki/i,"🥜"],[/paw paw/i,"🍈"],[/soundbar/i,"🔊"],[/switch oled/i,"🎮"],[/nest cam/i,"📷"],
+ [/work light/i,"🔦"],[/smart plug|surge protection/i,"🔌"],[/galaxy tab|lenovo tab pro|omnipad/i,"📱"],[/pressure washer/i,"💦"],[/wet & dry vacuum/i,"🧹"],[/garment steamer/i,"👔"],[/huggies baby wipes 72/i,"🧻"],[/ipad mini/i,"📱"],[/video doorbell/i,"🔔"],[/rascals premium wipes/i,"🧻"],[/brie or camembert/i,"🧀"],[/filled pasta/i,"🍝"],[/powerade/i,"🥤"],[/ritz crackers|quatro bars/i,"🍪"],[/twisties/i,"🍿"],[/millie moon/i,"👶"],[/icy poles/i,"🍦"],[/cake mixes/i,"🎂"],[/velour jacquard beach towel/i,"🏖️"],[/floss picks/i,"🦷"],[/stain remover pen/i,"🧼"],[/playstation 5 slim/i,"🎮"],[/havaianas/i,"🩴"],[/miracle scrubber/i,"🧽"],[/catan/i,"🎲"],[/fiction books/i,"📚"],[/powered pitcher/i,"💧"],[/artisan stand mixer/i,"🥣"],[/nubia neo/i,"📱"],[/insect bite healer/i,"🦟"],[/compact combo kit/i,"🔧"],[/garden care kit/i,"🌿"],[/musashi energy/i,"⚡"],[/ninja swirl/i,"🍦"],[/steamglide iron/i,"👕"],[/laser printer/i,"🖨️"],[/storage shelves/i,"🗄️"],[/peanut chikki/i,"🥜"],[/paw paw/i,"🍈"],[/soundbar/i,"🔊"],[/switch oled/i,"🎮"],[/nest cam/i,"📷"],
  [/bladeless fan/i,"🌀"],[/paddle board|body board/i,"🏄"],[/beach shelter|beach chair|beach trolley/i,"🏖️"],[/bonds briefs/i,"🩲"],[/deebot|robot vacuum/i,"🤖"],[/gaming chair/i,"🪑"],[/nutella/i,"🍫"],[/capsule machine/i,"☕"],[/slot car/i,"🏎️"],[/water park/i,"💦"],[/stoneware baker/i,"🥧"],[/smart scale/i,"⚖️"],[/hot wheels/i,"🚗"],[/trike/i,"🚲"],[/ankle pants/i,"👖"],[/mini tool box/i,"🧰"],[/clothes dryer|front load washer/i,"🧺"],[/beauty case/i,"👜"],[/meat thermometer/i,"🌡️"],[/drink bottle/i,"🥤"],[/sunkist/i,"🥤"],[/pedal bin/i,"🗑️"],[/microfibre towel/i,"🧽"],[/\bsalt\b/i,"🧂"],[/jaggery/i,"🍯"],[/apple pencil/i,"✏️"],[/split system/i,"❄️"],[/razr|moto g37|galaxy s25/i,"📱"],[/apple airtag/i,"📍"],[/kirks/i,"🥤"],[/maggi/i,"🍜"],[/stud finder/i,"🧰"],[/tv streamer|fire tv stick/i,"📺"],
  [/cordial/i,"🧃"],[/maxibon/i,"🍦"],[/ketchup|barbecue sauce/i,"🍅"],[/pasta sauce/i,"🍝"],[/tuna with beans|john west salmon/i,"🐟"],[/baby gentle wash/i,"🧴"],
  [/mr kipling/i,"🍰"],[/sparkling water/i,"💧"],[/shower gel/i,"🧴"],[/uncle tobys (quick or traditional )?oats/i,"🥣"],[/airpods/i,"🎧"],[/\bdji\b|drone/i,"🚁"],[/wrecking bar/i,"🔨"],[/swift air/i,"💻"],[/old el paso/i,"🌮"],[/dry dog food/i,"🐕"],
@@ -2050,26 +2054,20 @@ const STAPLES = [
 // ---- trending now: new, viral or much-talked-about items worth knowing about (t = tag, s = date spotted, w = word to watch)
 const TR_TAGS = {lights:["Christmas lights & decor","#B91C1C"], viral:["Selling out","#C2410C"], gift:["Gift idea","#6D28D9"], trend:["Trend","#0F766E"]};
 const TRENDING = [
+ {n:"Pixel Watch 3 LTE for $147",t:"viral",r:"JB Hi-Fi",p:"$147",why:"One of the most-voted deals of the week: JB Hi-Fi cut the Pixel Watch 3 LTE to $147 and the Pixel Watch 2 LTE to $47, which sold out fast. Free click & collect.",s:"2026-11-28",u:"https://www.jbhifi.com.au/search?query=pixel%20watch%203",w:"Pixel Watch"},
+ {n:"Breville Dual Boiler under $900",t:"viral",r:"The Good Guys & Amazon",p:"$875–$935",why:"A favourite home espresso machine hit $875 at The Good Guys with its Price Check button and $935 delivered at Amazon. Breville's own $899 deal sold out.",s:"2026-11-30",u:"https://www.thegoodguys.com.au/search?q=breville%20dual%20boiler",w:"Dual Boiler"},
+ {n:"Gerni pressure washer for $99",t:"viral",r:"Bunnings",p:"$99",why:"A 2030PSI Gerni 3100 pressure washer for $99, delivered or click & collect, and one of the most-voted Bunnings deals this weekend. Handy before summer.",s:"2026-11-29",u:"https://www.bunnings.com.au/search/products?q=gerni%203100",w:"Gerni"},
+ {n:"Quilton 48 rolls for $22.65",t:"viral",r:"Amazon",p:"$22.65",why:"47c a roll for Quilton 3-ply, or $20.38 with Subscribe & Save. A stock-up buy that's popular this Cyber Monday.",s:"2026-11-30",u:"https://www.amazon.com.au/s?k=quilton+48",w:"Quilton"},
  {n:"Philips 6.2L air fryer for $79",t:"viral",r:"Kmart & Target",p:"$79",why:"The Philips 2000 Series 6.2L air fryer dropped to $79 delivered at both Kmart and Target for Black Friday, one of the most-voted kitchen deals this week.",s:"2026-11-25",u:"https://www.kmart.com.au/search/?searchTerm=philips%20air%20fryer",w:"Philips Air Fryer 2000"},
- {n:"Pokémon Legends: Z-A for $39",t:"gift",r:"Target",p:"$39",why:"Target's Black Friday price on the newest Pokémon game for Switch and Switch 2. Free click & collect or $8 delivery.",s:"2026-11-26",u:"https://www.target.com.au/search?text=pokemon%20legends%20z-a",w:"Pokémon Legends"},
  {n:"Ninja CREAMi under $200",t:"gift",r:"Kmart, Amazon & Harvey Norman",p:"$198–$199",why:"The ice-cream maker everyone wants for summer is under $200 at several stores this Black Friday: Kmart's 7-in-1 NC302 $199, Amazon NC300 $198.67, and the Ninja Swirl $199 at Harvey Norman.",s:"2026-11-27",u:"https://www.kmart.com.au/search/?searchTerm=ninja%20creami",w:"CREAMi"},
  {n:"Finish Powerball Quantum 100 pack for $18",t:"viral",r:"Kmart",p:"$18",why:"100 dishwasher tablets for 18c each, one of the most-voted deals of the week. Free delivery with OnePass or on $65+ orders, or click & collect.",s:"2026-11-16",u:"https://www.kmart.com.au/search/?searchTerm=finish%20powerball%20quantum",w:"Powerball"},
  {n:"Hot Wheels 10-pack for $9",t:"gift",r:"Target",p:"$9",why:"Ten Hot Wheels cars for $9 (usually $19), a cheap stocking filler that shoppers are grabbing in bulk.",s:"2026-11-23",u:"https://www.target.com.au/search?text=hot%20wheels%2010%20pack",w:"Hot Wheels"},
  {n:"Anko Mini Digital Camera",t:"gift",r:"Target & Kmart",p:"$10",why:"A keychain-size digital camera that takes real photos, talked up on OzBargain this week as a cheap stocking filler. Comes with a memory card and charging cable.",s:"2026-11-11",u:"https://www.target.com.au/p/mini-digital-camera-black-anko/71406503",w:"Mini Digital Camera"},
- {n:"ALDI Christmas lights & trees drop",t:"lights",r:"ALDI",p:"$8.99–$149",why:"On sale Sat 7 Nov: prelit trees ($89.99 for 6ft, $149 for 7ft) and solar lights from $8.99 for 250 fairy lights. Go early, these sell out fast.",s:"2026-11-02",u:"https://www.aldi.com.au/special-buys/2026-11-07",w:"Prelit Christmas Tree"},
- {n:"Nintendo Switch 2 + Mario Kart World bundle",t:"viral",r:"Kmart",p:"$629",why:"Kmart's $629 bundle is now in-store only. BIG W and Officeworks have it delivered for $649; JB Hi-Fi and Harvey Norman charge $698–$699.",s:"2026-11-27",u:"https://www.kmart.com.au/search/?searchTerm=nintendo%20switch%202",w:"Switch 2 + Mario Kart"},
- {n:"ALDI advent calendars",t:"gift",r:"ALDI",p:"$4.49–$24.99",why:"On sale now: Cadbury Dairy Milk $4.99, Kinder $9.99, Bluey $24.99, plus gingerbread houses for $12.99.",s:"2026-11-02",u:"https://www.aldi.com.au/special-buys/2026-11-04",w:"Advent Calendar"},
- {n:"ALDI '90s nostalgia toy drop",t:"viral",r:"ALDI",p:"$3.99–$69.99",why:"Troll Dolls ($9.99), Mr & Mrs Potato Head ($12.99), Strawberry Shortcake dolls ($19.99), Goosebumps and Baby-Sitters Club books ($3.99) and Mario Kart remote-control cars ($69.99). TikTok haul videos are clearing shelves, so go early if you want one.",s:"2026-10-30",u:"https://www.aldi.com.au/special-buys",w:"Troll"},
 ];
 
 // ---- What's on: Adelaide events for the coming weeks (c = category key, t = time, w = where, f = free)
 const WO_CATS = {motor:["Motorsport","#C2410C"], cricket:["Cricket","#15803D"], football:["Football","#1D4ED8"], basket:["Basketball","#B45309"], racing:["Horse racing","#7C3AED"], fest:["Festivals","#BE185D"], music:["Concerts & shows","#6D28D9"], xmas:["Christmas","#B91C1C"], market:["Markets & fairs","#0F766E"]};
 const WHATSON = [
- {n:"Feast Festival",c:"fest",s:"2026-11-01",e:"2026-11-22",t:"",w:"Venues across Adelaide",x:"Queer arts festival: drag, cabaret, theatre, film. Free Picnic in the Park closes it on Sun 22 Nov",u:"https://feast.org.au/"},
- {n:"Adelaide Italian Festival",c:"fest",s:"2026-11-01",e:"2026-11-22",t:"",w:"Venues across Adelaide",x:"Three weeks, 60+ events: food, wine, music, film",u:"https://southaustralia.com/whats-on"},
- {n:"Adelaide Strikers v Melbourne Renegades (WBBL)",c:"cricket",s:"2026-11-20",e:"2026-11-20",t:"",w:"Adelaide Oval",x:"Women's Big Bash League, played at Adelaide Oval",u:"https://www.adelaidestrikers.com.au/"},
- {n:"Feast Picnic in the Park",c:"fest",s:"2026-11-22",e:"2026-11-22",t:"11:00am",w:"Whitmore Square / Iparrityi",x:"Closing day of Feast Festival",u:"https://feast.org.au/",f:1},
- {n:"Dermot Kennedy",c:"music",s:"2026-11-22",e:"2026-11-22",t:"",w:"Adelaide Entertainment Centre",x:"",u:"https://www.adelaideentertainmentcentre.com.au/events"},
  {n:"Supercars parade",c:"motor",s:"2026-11-25",e:"2026-11-25",t:"",w:"City streets",x:"The race cars drive through the city the day before the Grand Final starts",u:"https://southaustralia.com/whats-on",f:1},
  {n:"bp Adelaide Grand Final (Supercars)",c:"motor",s:"2026-11-26",e:"2026-11-29",t:"Races Fri 4:20pm · Sat 3:20pm · Sun 3:15pm",w:"Adelaide Street Circuit, East Parklands",x:"Supercars season finale with GT World Challenge, Porsche Carrera Cup, V8 SuperUtes and Super2 support races",u:"https://www.supercars.com/calendar"},
  {n:"AFLW Grand Final",c:"football",s:"2026-11-27",e:"2026-11-27",t:"Night",w:"Norwood Oval or Alberton Oval, if the Crows or Port host",x:"Played in Adelaide only if the Crows or Port are the higher-ranked grand finalist. Check after the preliminary finals",u:"https://www.afl.com.au/aflw"},
@@ -2082,6 +2080,7 @@ const WHATSON = [
  {n:"Vegan Festival Adelaide",c:"fest",s:"2026-12-05",e:"2026-12-05",t:"",w:"Adelaide",x:"Food stalls and family activities · $5",u:"https://southaustralia.com/whats-on"},
  {n:"Glitter Pines",c:"xmas",s:"2026-12-05",e:"2026-12-24",t:"",w:"Adelaide",x:"Christmas light walk · $16",u:"https://southaustralia.com/whats-on"},
  {n:"Ebenezer Night Markets",c:"market",s:"2026-12-05",e:"2027-03-20",t:"Evenings",w:"Ebenezer Place, East End",x:"Summer night market: street food, bars, makers. Runs into March",u:"https://southaustralia.com/whats-on",f:1},
+ {n:"Lights of Lobethal Festival",c:"xmas",s:"2026-12-09",e:"2026-12-23",t:"Evenings",w:"Lobethal, Adelaide Hills",x:"The town lights up for Christmas, with events through the festival and the pageant on 23 Dec",u:"https://lightsoflobethal.com.au/"},
  {n:"Air Supply",c:"music",s:"2026-12-10",e:"2026-12-10",t:"",w:"Adelaide Entertainment Centre",x:"",u:"https://www.adelaideentertainmentcentre.com.au/events"},
  {n:"Adelaide United v Macarthur FC",c:"football",s:"2026-12-11",e:"2026-12-11",t:"7:10pm",w:"Coopers Stadium, Hindmarsh",x:"A-League Men",u:"https://www.adelaideunited.com.au/"},
  {n:"Adelaide United v Newcastle Jets",c:"football",s:"2026-12-20",e:"2026-12-20",t:"4:30pm",w:"Coopers Stadium, Hindmarsh",x:"A-League Men",u:"https://www.austadiums.com/sport/event/35041"},
