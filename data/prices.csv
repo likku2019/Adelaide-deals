@@ -2916,6 +2916,11 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-02,indian-plaza--fresh-tomatoes-1kg-bag,Indian PLAZA,Indian grocers,Fresh Tomatoes 1kg Bag,Pantry,2.99,,,From the store's Facebook specials
 2026-12-02,indian-plaza--paw-paw-1kg,Indian PLAZA,Indian grocers,Paw Paw 1kg,Pantry,3.99,,,From the store's Facebook specials · price per kg
 2026-12-02,ikea--bla-haj-soft-toy-shark-100cm,IKEA,"Home, hardware & tech",BLÅHAJ Soft Toy Shark 100cm,Kids & toys,17.99,35.99,50,12 Days of Festive Faves · IKEA Family is free to join
+2026-12-02,costco--tcl-65-qled-google-4k-tv-65p7ls,Costco,Groceries,"TCL 65"" QLED Google 4K TV 65P7LS",Electronics,699.99,999.99,30,Day 4 deal · membership required
+2026-12-02,amazon--logitech-g502-hero-wired-gaming-mouse,Amazon,Online,Logitech G502 Hero Wired Gaming Mouse,Gaming,44.99,,,Free delivery with Prime or $59+ orders
+2026-12-02,amazon--colgate-slim-soft-advanced-toothbrush-3-pack,Amazon,Online,Colgate Slim Soft Advanced Toothbrush 3 pack,Health & beauty,6,,,$5.40 with Subscribe & Save
+2026-12-02,amazon--lexar-play-x-1tb-nvme-ssd,Amazon,Online,Lexar Play X 1TB NVMe SSD,Electronics,189,299,37,
+2026-12-02,amazon--kenwood-titanium-chef-baker-stand-mixer-kvc65,Amazon,Online,Kenwood Titanium Chef Baker Stand Mixer KVC65,Home,469,,,Delivered · $459 with Mastercard code MCAMZ10
 2026-12-02,coles--huggies-baby-wipes-70-80-pack,Coles,Groceries,Huggies Baby Wipes 70–80 pack,Baby,2.75,5.5,50,
 2026-12-02,coles--golden-crumpet-rounds-6-pack-300g,Coles,Groceries,Golden Crumpet Rounds 6 Pack 300g,Pantry,2.6,5.2,50,
 2026-12-02,coles--finish-ultimate-dishwashing-tablets-46-pack,Coles,Groceries,Finish Ultimate Dishwashing Tablets 46 pack,Household,24.5,49,50,
@@ -3052,7 +3057,6 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-02,costco--tcl-75-c6l-qd-mini-led-google-tv,Costco,Groceries,"TCL 75"" C6L QD-Mini LED Google TV",Electronics,1299.99,1899.99,32,Day 3 deal · membership required
 2026-12-02,costco--miele-guard-s1-junior-bagged-cylinder-vacuum,Costco,Groceries,Miele Guard S1 Junior Bagged Cylinder Vacuum,Home,269.99,389.99,31,Day 3 deal · Terra Red · membership required
 2026-12-02,costco--surf-professional-laundry-powder-rose-fresh-9kg,Costco,Groceries,Surf Professional Laundry Powder Rose Fresh 9kg,Household,27.99,34.99,20,"150 washes, about 19c a wash · membership required"
-2026-12-02,costco--tcl-65-qled-google-4k-tv-65p7ls,Costco,Groceries,"TCL 65"" QLED Google 4K TV 65P7LS",Electronics,699.99,999.99,30,Day 4 deal · membership required
 2026-12-02,costco--bestway-hydro-force-adventure-elite-x4-raft-set,Costco,Groceries,Bestway Hydro Force Adventure Elite X4 Raft Set,Sport,99.99,249.99,60,Day 4 deal · membership required
 2026-12-02,costco--igloo-maxcold-58l-wheeled-cooler,Costco,Groceries,Igloo Maxcold 58L Wheeled Cooler,Sport,99.99,149.99,33,Day 4 deal · membership required
 2026-12-02,costco--de-longhi-eletta-explore-automatic-coffee-machine-ecam45055g,Costco,Groceries,De'Longhi Eletta Explore Automatic Coffee Machine ECAM45055G,Home,899.99,1299.99,31,Day 5 deal · membership required
@@ -3060,6 +3064,9 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-02,costco--caterpillar-46cm-high-velocity-outdoor-pedestal-fan,Costco,Groceries,Caterpillar 46cm High Velocity Outdoor Pedestal Fan,Home,149.99,249.99,40,Day 6 deal · membership required
 2026-12-02,costco--philips-sonicare-3100-electric-toothbrush-2-pack,Costco,Groceries,Philips Sonicare 3100 Electric Toothbrush 2 pack,Health & beauty,99.99,149.99,33,Day 6 deal · black & white bundle · membership required
 2026-12-02,costco--dyson-v16-piston-animal-submarine-vacuum,Costco,Groceries,Dyson V16 Piston Animal Submarine Vacuum,Home,1049.98,1549.99,32,Day 6 deal · membership required
+2026-12-02,costco--hisense-m2-pro-tri-chroma-4k-laser-mini-projector,Costco,Groceries,Hisense M2 Pro Tri-Chroma 4K Laser Mini Projector,Electronics,1399.99,2199.99,36,Day 7 deal · delivered · membership required
+2026-12-02,costco--narwal-freo-z10-ultra-robot-vacuum-mop,Costco,Groceries,Narwal Freo Z10 Ultra Robot Vacuum & Mop,Home,899.99,1299.99,31,Day 7 deal · delivered · membership required
+2026-12-02,costco--reolink-argus-eco-ultra-security-camera-solar-panel-2-pack,Costco,Groceries,Reolink Argus Eco Ultra Security Camera + Solar Panel 2 pack,Electronics,269.99,469.99,43,Day 7 deal · delivered · membership required
 2026-12-02,nike--nike-free-metcon-7-women-s,Nike,Shoes & sportswear,Nike Free Metcon 7 Women's,Footwear,152,190,20,
 2026-12-02,nike--nike-vomero-18-se-men-s-road-running-shoes,Nike,Shoes & sportswear,Nike Vomero 18 SE Men's Road Running Shoes,Footwear,161,230,30,
 2026-12-02,nike--air-jordan-1-low-women-s-shoes,Nike,Shoes & sportswear,Air Jordan 1 Low Women's Shoes,Footwear,112,160,30,
@@ -3086,6 +3093,7 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-02,myer--lego-star-wars-smart-play-yoda-s-hut-jedi-training-75422,Myer,Department stores,LEGO Star Wars SMART Play Yoda's Hut & Jedi Training 75422,Kids & toys,59,99.99,41,Needs a SMART Brick from an All-In-One set · $85 at BIG W
 2026-12-02,myer--lego-star-wars-smart-play-mos-eisley-cantina-75425,Myer,Department stores,LEGO Star Wars SMART Play Mos Eisley Cantina 75425,Kids & toys,77,129.99,41,Needs a SMART Brick from an All-In-One set · free delivery on $99+
 2026-12-02,myer--lego-jurassic-world-triceratops-skull-76969,Myer,Department stores,LEGO Jurassic World Triceratops Skull 76969,Kids & toys,38.5,,,Clearance price after an extra 30% off
+2026-12-02,myer--myer-2026-christmas-charity-bear-40cm,Myer,Department stores,Myer 2026 Christmas Charity Bear 40cm,Kids & toys,15,34.99,57,$9.95 delivery under $99
 2026-12-02,kmart--women-s-backstrap-clogs,Kmart,Department stores,Women's Backstrap Clogs,Footwear,3,15,80,
 2026-12-02,kmart--greenlife-6-piece-ceramic-coated-bakeware-set,Kmart,Department stores,GreenLife 6-Piece Ceramic-Coated Bakeware Set,Home,49,79,38,
 2026-12-02,kmart--collapsible-pop-up-clothes-airer,Kmart,Department stores,Collapsible Pop Up Clothes Airer,Home,15,39,62,Also at Target
@@ -3108,6 +3116,9 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-02,kmart--compact-espresso-machine,Kmart,Department stores,Compact Espresso Machine,Home,59,79,25,Burr coffee grinder $49
 2026-12-02,kmart--air-x-gps-drone-combo-set,Kmart,Department stores,Air-X GPS Drone Combo Set,Electronics,89,,,"Beginner GPS drone with return-to-home, 2 batteries and a storage box"
 2026-12-02,kmart--hot-wheels-basic-car-assorted,Kmart,Department stores,Hot Wheels Basic Car (assorted),Kids & toys,1,2,50,A cheap stocking filler
+2026-12-02,kmart--philips-1000-series-air-fryer-4-2l,Kmart,Department stores,Philips 1000 Series Air Fryer 4.2L,Home,49,,,
+2026-12-02,kmart--samsung-galaxy-buds4-pro,Kmart,Department stores,Samsung Galaxy Buds4 Pro,Electronics,179,,,Galaxy Watch8 40mm LTE also $229
+2026-12-02,kmart--dyson-cyclone-v10-stick-vacuum,Kmart,Department stores,Dyson Cyclone V10 Stick Vacuum,Home,399,,,
 2026-12-02,target--jinxo-board-game,Target,Department stores,JinxO Board Game,Kids & toys,39,,,
 2026-12-02,target--nintendo-talking-flower,Target,Department stores,Nintendo Talking Flower,Gaming,25,,,Down from $29 last week
 2026-12-02,target--anko-mini-digital-camera-black,Target,Department stores,Anko Mini Digital Camera (black),Electronics,10,,,"Keychain-size camera, a popular stocking filler"
@@ -3258,12 +3269,9 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-02,harvey-norman--bambu-lab-p2s-combo-3d-printer,Harvey Norman,"Home, hardware & tech",Bambu Lab P2S Combo 3D Printer,Electronics,999,,,
 2026-12-02,harvey-norman--acer-swift-air-14-laptop-core-5-8gb-512gb-pink,Harvey Norman,"Home, hardware & tech","Acer Swift Air 14"" Laptop Core 5 8GB/512GB (Pink)",Electronics,788,,,
 2026-12-02,harvey-norman--jisulife-ultra2-handheld-fan,Harvey Norman,"Home, hardware & tech",JisuLife Ultra2 Handheld Fan,Home,89,140,36,
-2026-12-02,amazon--logitech-g502-hero-wired-gaming-mouse,Amazon,Online,Logitech G502 Hero Wired Gaming Mouse,Gaming,44.99,,,Free delivery with Prime or $59+ orders
 2026-12-02,amazon--belkin-8-outlet-surge-protector-powerboard-2-usb-2m,Amazon,Online,Belkin 8-Outlet Surge Protector Powerboard 2 USB 2m,Electronics,35.16,69.95,50,
-2026-12-02,amazon--colgate-slim-soft-advanced-toothbrush-3-pack,Amazon,Online,Colgate Slim Soft Advanced Toothbrush 3 pack,Health & beauty,6,,,$5.40 with Subscribe & Save
-2026-12-02,amazon--lexar-play-x-1tb-nvme-ssd,Amazon,Online,Lexar Play X 1TB NVMe SSD,Electronics,189,299,37,
 2026-12-02,amazon--doritos-or-smith-s-chips-380g,Amazon,Online,Doritos or Smith's Chips 380g,Snacks,4.25,,,"Original or Cheese Doritos, Original or Salt & Vinegar Smith's · $3.82 with Subscribe & Save · Prime 2 for $7.22 · same as Coles ½ price"
-2026-12-02,amazon--tostitos-salsa-chips-165g,Amazon,Online,Tostitos Salsa Chips 165g,Snacks,2.6,,,Mexican Salsa or Lime Salsa · $2.34 with Subscribe & Save
+2026-12-02,amazon--tostitos-salsa-chips-165g,Amazon,Online,Tostitos Salsa Chips 165g,Snacks,2.6,,,Lime Salsa (Mexican Salsa sold out) · $2.34 with Subscribe & Save
 2026-12-02,amazon--bundaberg-diet-ginger-beer-12-375ml,Amazon,Online,Bundaberg Diet Ginger Beer 12 × 375mL,Drinks,14.99,,,$1.25 a can · free delivery with Prime or $59+
 2026-12-02,amazon--belkin-connect-8-outlet-surge-protector-with-dual-usb-c-30w,Amazon,Online,Belkin Connect 8-Outlet Surge Protector with Dual USB-C 30W,Electronics,51.96,99.95,48,Free delivery with Prime or $59+
 2026-12-02,amazon--haldiram-s-bhujia-200g,Amazon,Online,Haldiram's Bhujia 200g,Snacks,2,4,50,"Boondi also $2 (was $4), Bhelpuri with Chutney $2.20 (was $4.40) · Aloo Bhujia, Navrattan, Khatta Meetha and All in One $2 (were $3.20) · free delivery with Prime or $59+"
@@ -3271,7 +3279,6 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-02,amazon--san-remo-fettuccine-pasta-500g,Amazon,Online,San Remo Fettuccine Pasta 500g,Pantry,2.3,2.95,22,No. 1 Linguine and No. 6 Tubular Spaghetti also $2.30 · Instant Lasagna 375g $3 (was $3.90)
 2026-12-02,amazon--philips-air-fryer-5000-series-dual-basket-with-steam-9l,Amazon,Online,Philips Air Fryer 5000 Series Dual Basket with Steam 9L,Home,198,499,60,Delivered · was-price is the RRP · The Good Guys is $234 with Price Check
 2026-12-02,amazon--sony-wh-1000xm6-noise-cancelling-headphones,Amazon,Online,Sony WH-1000XM6 Noise Cancelling Headphones,Electronics,412.99,,,Delivered · $402.99 with Mastercard code MCAMZ10
-2026-12-02,amazon--kenwood-titanium-chef-baker-stand-mixer-kvc65,Amazon,Online,Kenwood Titanium Chef Baker Stand Mixer KVC65,Home,469,,,Delivered · $459 with Mastercard code MCAMZ10
 2026-12-02,amazon--smith-s-thinly-cut-thins-or-grain-waves-share-pack-170-175g,Amazon,Online,"Smith's Thinly Cut, Thins or Grain Waves Share Pack 170–175g",Snacks,2.5,5,50,Smith's Crinkle Cut 380g party bags $4.25 · free delivery with Prime or $59+
 2026-12-02,amazon--heinz-seriously-good-mayonnaise-or-aioli-295ml,Amazon,Online,Heinz Seriously Good Mayonnaise or Aioli 295ml,Pantry,2.9,5.8,50,"Garlic aioli, original mayo, peri peri or tartare · Heinz tomato or BBQ sauce 500ml $4"
 2026-12-02,amazon--kellogg-s-cereal-crunchy-nut-380g-froot-loops-285g-nutri-grain-290g-or-sultana-bran-420g,Amazon,Online,"Kellogg's Cereal (Crunchy Nut 380g, Froot Loops 285g, Nutri-Grain 290g or Sultana Bran 420g)",Pantry,3.5,7,50,LCMs 5-packs $2.25 · Pop-Tarts 8-pack $4.20 · free delivery with Prime or $59+
@@ -3279,6 +3286,10 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-02,amazon--amazon-fire-tv-stick-4k-plus,Amazon,Online,Amazon Fire TV Stick 4K Plus,Electronics,49,139,65,Limited-time deal · was-price is the RRP
 2026-12-02,amazon--oral-b-io-advanced-clean-brush-heads-8-pack,Amazon,Online,Oral-B iO Advanced Clean Brush Heads 8 pack,Health & beauty,64,,,"$57.60 with Subscribe & Save, $7.20 a head · less with code UBANK10 and a ubank Visa Debit card"
 2026-12-02,amazon--sony-wh-1000xm4c-noise-cancelling-headphones-2026,Amazon,Online,Sony WH-1000XM4C Noise Cancelling Headphones (2026),Electronics,298,448,33,Silver · $288 with Mastercard code MCAMZ10 · delivered
+2026-12-02,amazon--huggies-ultra-dry-nappies-sizes-3-5-128-180-pack,Amazon,Online,Huggies Ultra Dry Nappies Sizes 3–5 128–180 pack,Baby,53.98,,,$48.58 with Subscribe & Save · free delivery with Prime or $59+
+2026-12-02,amazon--logitech-mx-keys-s-wireless-illuminated-keyboard,Amazon,Online,Logitech MX Keys S Wireless Illuminated Keyboard,Electronics,126.35,,,Graphite · delivered
+2026-12-02,amazon--xiaomi-17t-5g-smartphone-256gb,Amazon,Online,Xiaomi 17T 5G Smartphone 256GB,Phone & SIM,697,906.37,23,Australian model · delivered · was-price is the RRP
+2026-12-02,amazon--lego-star-wars-smart-play-throne-room-duel-a-wing-75427,Amazon,Online,LEGO Star Wars SMART Play Throne Room Duel & A-Wing 75427,Kids & toys,129,249.99,48,Delivered · same price at Kmart · was-price is the RRP
 2026-12-02,kogan--samsung-galaxy-s25-ultra-256gb,Kogan,Online,Samsung Galaxy S25 Ultra 256GB,Electronics,1399,,,Free delivery with Kogan First
 2026-12-02,kogan--kogan-mobile-family-bundle-2-365-day-prepaid-900gb,Kogan,Online,Kogan Mobile Family Bundle 2 × 365-day Prepaid 900GB,Phone & SIM,394.5,,,$197.25 per plan · eSIM · delivered
 2026-12-02,kogan--kogan-mobile-365-day-prepaid-sim-900gb,Kogan,Online,Kogan Mobile 365-day Prepaid SIM 900GB,Phone & SIM,199,,,"400GB plan $159, 240GB $149 · 365 days"
