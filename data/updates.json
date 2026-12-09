@@ -1,8 +1,8 @@
 {
  "ALDI": {
-  "checked": "2026-12-07",
-  "changed": "2026-12-07",
-  "note": "Sat 5 Dec Special Buys now on sale; 25 Nov items dropped"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "Wed 9 Dec Christmas Special Buys added; 28 Nov items dropped"
  },
  "Amart": {
   "checked": "2026-12-07",
@@ -10,14 +10,14 @@
   "note": "No change"
  },
  "Amazon": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-08",
-  "note": "Kenwood mixer expired; 3 deals over 10 days old dropped; Huggies nappies, MX Keys S, Xiaomi 17T, LEGO Throne Room added"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "Oral-B brush heads expired; Ring camera, Tapo lock, Anker charger, Sunbeam Barista Max, LEGO Rayquaza, iPad Air added; Haul offer now $10 off $20"
  },
  "BIG W": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-07",
-  "note": "No change"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "PS5 2 for $89 offer ended"
  },
  "Best&Less": {
   "checked": "2026-12-07",
@@ -25,9 +25,9 @@
   "note": "No change"
  },
  "Bunnings": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-07",
-  "note": "No change"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "Nespresso Inissia added"
  },
  "Burnside Village": {
   "checked": "2026-11-24",
@@ -35,14 +35,14 @@
   "note": "Sunglass Hut offer ended"
  },
  "Chemist Warehouse": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-07",
-  "note": "No change"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "Issey Miyake deal expired"
  },
  "Coles": {
-  "checked": "2026-12-02",
-  "changed": "2026-12-02",
-  "note": "New ½-price week 2–8 Dec: 45 items"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "New ½-price week 9–15 Dec: 41 items"
  },
  "Converse": {
   "checked": "2026-12-02",
@@ -50,9 +50,9 @@
   "note": "No change"
  },
  "Costco": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-08",
-  "note": "Day 4 TCL 65\" sold out; Day 7 projector, Narwal Z10 Ultra, Reolink solar cameras added"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "Day 8 rice cooker and LG OLED monitor added; Day 1 Sony TV, fan and MSI monitor expired"
  },
  "Cotton On / Typo": {
   "checked": "2026-12-07",
@@ -85,24 +85,24 @@
   "note": "No change"
  },
  "Harvey Norman": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-04",
-  "note": "No change"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "Pixel 9 Pro XL added"
  },
  "IKEA": {
-  "checked": "2026-12-07",
-  "changed": "2026-12-07",
-  "note": "BLÅHAJ day passed; TEGELÖN outdoor set added"
- },
- "JB Hi-Fi": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "changed": "2026-12-07",
   "note": "No change"
  },
+ "JB Hi-Fi": {
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "Perks 20% off event; Roborock now $475.20; LG B6 48\" and TCL 75\" added"
+ },
  "Kmart": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-08",
-  "note": "Philips 1000 air fryer $49, Galaxy Buds4 Pro $179, Dyson V10 $399 added"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "Garmin scale expired, Finish 100 pack sold out"
  },
  "Lovisa": {
   "checked": "2026-12-04",
@@ -120,9 +120,9 @@
   "note": ""
  },
  "Myer": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-08",
-  "note": "Christmas Charity Bear $15 added"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "Triceratops Skull sold out"
  },
  "New Balance": {
   "checked": "2026-12-04",
@@ -140,9 +140,9 @@
   "note": "No change"
  },
  "Officeworks": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-04",
-  "note": "No change"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "AirPods Pro 3 deal expired"
  },
  "Onitsuka Tiger": {
   "checked": "2026-10-22",
@@ -150,7 +150,7 @@
   "note": ""
  },
  "Priceline": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "changed": "2026-12-01",
   "note": "No change"
  },
@@ -190,9 +190,9 @@
   "note": "No change"
  },
  "Target": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-07",
-  "note": "No change"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "HORI Ocarina sold out"
  },
  "TerryWhite Chemmart": {
   "checked": "2026-12-03",
@@ -200,9 +200,9 @@
   "note": "No change"
  },
  "The Good Guys": {
-  "checked": "2026-12-08",
-  "changed": "2026-12-07",
-  "note": "No change"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "15% off with StoreCash sign-up; Theragun Relief added"
  },
  "The Reject Shop": {
   "checked": "2026-12-07",
@@ -210,7 +210,7 @@
   "note": "No change"
  },
  "Uniqlo": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-09",
   "changed": "2026-11-30",
   "note": "No change"
  },
@@ -230,9 +230,9 @@
   "note": "Win offer ended 31 Oct"
  },
  "Woolworths": {
-  "checked": "2026-12-02",
-  "changed": "2026-12-02",
-  "note": "New ½-price week 2–8 Dec: 44 items"
+  "checked": "2026-12-09",
+  "changed": "2026-12-09",
+  "note": "New ½-price week 9–15 Dec: 42 items"
  },
  "Zara": {
   "checked": "2026-12-02",
@@ -240,27 +240,27 @@
   "note": "No change"
  },
  "adidas": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-09",
   "changed": "2026-12-02",
   "note": "No change"
  },
  "Kogan": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "changed": "2026-12-01",
   "note": "No change"
  },
  "eBay": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "changed": "2026-12-07",
   "note": "No change"
  },
  "THE ICONIC": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-09",
   "changed": "2026-12-01",
   "note": "No change"
  },
  "Appliances Online": {
-  "checked": "2026-12-07",
+  "checked": "2026-12-09",
   "changed": "2026-12-04",
   "note": "No change"
  },
@@ -270,17 +270,17 @@
   "note": "No change"
  },
  "Golden Star Spices Supermarket": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "changed": "2026-11-24",
   "note": "No change"
  },
  "Indian PLAZA": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "changed": "2026-12-07",
   "note": "No change"
  },
  "Ekam Indian Groceries": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "changed": "2026-12-07",
   "note": "No change"
  },
