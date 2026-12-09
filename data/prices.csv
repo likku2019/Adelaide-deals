@@ -3567,6 +3567,10 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,costco--narwal-freo-z10-ultra-robot-vacuum-mop,Costco,Groceries,Narwal Freo Z10 Ultra Robot Vacuum & Mop,Home,899.99,1299.99,31,Day 7 deal · delivered · membership required
 2026-12-09,costco--reolink-argus-eco-ultra-security-camera-solar-panel-2-pack,Costco,Groceries,Reolink Argus Eco Ultra Security Camera + Solar Panel 2 pack,Electronics,269.99,469.99,43,Day 7 deal · delivered · membership required
 2026-12-09,costco--cuckoo-ih-rice-cooker,Costco,Groceries,Cuckoo IH Rice Cooker,Home,439.99,549.99,20,Day 8 deal · membership required
+2026-12-09,costco--roborock-saros-20-robot-vacuum-black,Costco,Groceries,Roborock Saros 20 Robot Vacuum (black),Home,1679.98,2799.98,40,Day 9 deal · membership required
+2026-12-09,costco--narwal-s30-wet-dry-vacuum-and-mop,Costco,Groceries,Narwal S30 Wet & Dry Vacuum and Mop,Home,249.99,499.99,50,Day 9 deal · membership required
+2026-12-09,costco--tcl-55-c6l-qd-mini-led-144hz-4k-google-tv,Costco,Groceries,"TCL 55"" C6L QD-Mini LED 144Hz 4K Google TV",Electronics,849.99,1299.99,35,Day 9 deal · membership required
+2026-12-09,costco--essteele-nonstick-grill-plate-large-42x27cm,Costco,Groceries,Essteele Nonstick Grill Plate Large 42x27cm,Home,49.99,89.99,44,Day 9 deal · membership required
 2026-12-09,costco--lg-ultragear-gx7-27-240hz-oled-qhd-gaming-monitor,Costco,Groceries,"LG UltraGear GX7 27"" 240Hz OLED QHD Gaming Monitor",Electronics,399.99,,,Membership required
 2026-12-09,nike--nike-free-metcon-7-women-s,Nike,Shoes & sportswear,Nike Free Metcon 7 Women's,Footwear,152,190,20,
 2026-12-09,nike--nike-vomero-18-se-men-s-road-running-shoes,Nike,Shoes & sportswear,Nike Vomero 18 SE Men's Road Running Shoes,Footwear,161,230,30,
@@ -3617,6 +3621,7 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,kmart--philips-1000-series-air-fryer-4-2l,Kmart,Department stores,Philips 1000 Series Air Fryer 4.2L,Home,49,,,
 2026-12-09,kmart--samsung-galaxy-buds4-pro,Kmart,Department stores,Samsung Galaxy Buds4 Pro,Electronics,179,,,Galaxy Watch8 40mm LTE also $229
 2026-12-09,kmart--dyson-cyclone-v10-stick-vacuum,Kmart,Department stores,Dyson Cyclone V10 Stick Vacuum,Home,399,,,
+2026-12-09,kmart--nintendo-switch-2-console,Kmart,Department stores,Nintendo Switch 2 Console,Gaming,679,,,Console only · the Mario Kart World bundle is $699 at JB Hi-Fi
 2026-12-09,target--jinxo-board-game,Target,Department stores,JinxO Board Game,Kids & toys,39,,,
 2026-12-09,target--nintendo-talking-flower,Target,Department stores,Nintendo Talking Flower,Gaming,25,,,Down from $29 last week
 2026-12-09,target--anko-mini-digital-camera-black,Target,Department stores,Anko Mini Digital Camera (black),Electronics,10,,,"Keychain-size camera, a popular stocking filler"
@@ -3663,6 +3668,7 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,jb-hi-fi--motorola-edge-60-fusion-5g-256gb,JB Hi-Fi,"Home, hardware & tech",Motorola Edge 60 Fusion 5G 256GB,Phone & SIM,399,,,12GB RAM · Slipstream colour
 2026-12-09,jb-hi-fi--lg-48-b6-oled-4k-smart-tv,JB Hi-Fi,"Home, hardware & tech","LG 48"" B6 OLED 4K Smart TV",Electronics,1030.4,,,JB Perks price (free to join)
 2026-12-09,jb-hi-fi--tcl-75-p8ls-qd-mini-led-4k-google-tv-2026,JB Hi-Fi,"Home, hardware & tech","TCL 75"" P8LS QD Mini-LED 4K Google TV (2026)",Electronics,957.6,,,JB Perks price (free to join)
+2026-12-09,jb-hi-fi--rooftops-alleys-the-parkour-game-dual-pack-edition-switch,JB Hi-Fi,"Home, hardware & tech",Rooftops & Alleys: The Parkour Game Dual Pack Edition (Switch),Gaming,19,58,67,
 2026-12-09,uniqlo--men-s-pufftech-parka,Uniqlo,Clothes & fashion,Men's PUFFTECH Parka,Clothing,59.9,99.9,40,Free click & collect or $75+ delivery
 2026-12-09,uniqlo--dry-v-neck-t-shirt,Uniqlo,Clothes & fashion,Dry V-Neck T-Shirt,Clothing,7.9,,,"Many colours, up to XXL"
 2026-12-09,cotton-on-typo--typo-metro-tote-river-gum,Cotton On / Typo,Clothes & fashion,Typo Metro Tote (River Gum),Home,25,59.99,58,
@@ -3699,6 +3705,8 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,bunnings--white-king-power-clean-in-bowl-toilet-cleaner-5-pack,Bunnings,"Home, hardware & tech",White King Power Clean In-Bowl Toilet Cleaner 5 pack,Household,5,11,55,
 2026-12-09,bunnings--click-5000mah-power-bank-usb-c-or-lightning,Bunnings,"Home, hardware & tech",Click 5000mAh Power Bank (USB-C or Lightning),Electronics,6.98,,,Built-in phone stand
 2026-12-09,bunnings--de-longhi-inissia-nespresso-capsule-coffee-machine-white,Bunnings,"Home, hardware & tech",De'Longhi Inissia Nespresso Capsule Coffee Machine (white),Home,109,,,
+2026-12-09,bunnings--ozito-pxc-18v-15l-wet-dry-vacuum-kit,Bunnings,"Home, hardware & tech",Ozito PXC 18V 15L Wet & Dry Vacuum Kit,Tools & garden,99,,,Battery and charger included
+2026-12-09,bunnings--jumbuck-5-in-1-foldable-bbq-tool,Bunnings,"Home, hardware & tech",Jumbuck 5-in-1 Foldable BBQ Tool,Tools & garden,5,,,A cheap stocking filler
 2026-12-09,chemist-warehouse--olay-eyes-pro-retinol-eye-treatment-15ml,Chemist Warehouse,Beauty & pharmacy,Olay Eyes Pro-Retinol Eye Treatment 15ml,Health & beauty,18,59.99,70,
 2026-12-09,chemist-warehouse--bvlgari-le-gemme-tygar-eau-de-parfum-60ml,Chemist Warehouse,Beauty & pharmacy,Bvlgari Le Gemme Tygar Eau de Parfum 60ml,Health & beauty,349.99,487,28,
 2026-12-09,chemist-warehouse--burberry-brit-for-her-eau-de-parfum-100ml,Chemist Warehouse,Beauty & pharmacy,Burberry Brit for Her Eau de Parfum 100ml,Health & beauty,69.99,230,70,Clinique Aromatics Elixir 45ml $39.99 (was $108)
@@ -3795,6 +3803,8 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,amazon--sunbeam-barista-max-coffee-machine-black,Amazon,Online,Sunbeam Barista Max Coffee Machine (black),Home,377.91,494,24,Was-price is the RRP · delivered
 2026-12-09,amazon--lego-poke-mon-rayquaza-72168,Amazon,Online,LEGO Pokémon Rayquaza 72168,Kids & toys,149,229.99,35,Was-price is the RRP · delivered
 2026-12-09,amazon--apple-ipad-air-11-m4-wi-fi-128gb,Amazon,Online,"Apple iPad Air 11"" M4 Wi-Fi 128GB",Electronics,988,,,"256GB $1,188 · delivered"
+2026-12-09,amazon--jbl-tune-buds-2-ghost-edition-earbuds,Amazon,Online,JBL Tune Buds 2 Ghost Edition Earbuds,Electronics,79.95,169.95,53,Was-price is the RRP · delivered
+2026-12-09,amazon--ugreen-7-in-1-usb-c-docking-station-dual-monitor,Amazon,Online,UGREEN 7-in-1 USB-C Docking Station Dual Monitor,Electronics,39.99,,,Sold by UGREEN on Amazon · free delivery with Prime or $59+
 2026-12-09,kogan--samsung-galaxy-s25-ultra-256gb,Kogan,Online,Samsung Galaxy S25 Ultra 256GB,Electronics,1399,,,Free delivery with Kogan First
 2026-12-09,kogan--kogan-mobile-family-bundle-2-365-day-prepaid-900gb,Kogan,Online,Kogan Mobile Family Bundle 2 × 365-day Prepaid 900GB,Phone & SIM,394.5,,,$197.25 per plan · eSIM · delivered
 2026-12-09,kogan--kogan-mobile-365-day-prepaid-sim-900gb,Kogan,Online,Kogan Mobile 365-day Prepaid SIM 900GB,Phone & SIM,199,,,"400GB plan $159, 240GB $149 · 365 days"

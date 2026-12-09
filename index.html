@@ -1106,7 +1106,7 @@ h1.mark a{gap:12px}
 
 <script>
 // ---- this week (the Wednesday-to-Tuesday catalogue week)
-const WEEK = {start:"2026-12-09", end:"2026-12-15", label:"Wed 9 Dec – Tue 15 Dec 2026", ends:"Tue 15 Dec", updated:"Wed 9 Dec 2026"};
+const WEEK = {start:"2026-12-09", end:"2026-12-15", label:"Wed 9 Dec – Tue 15 Dec 2026", ends:"Tue 15 Dec", updated:"Thu 10 Dec 2026"};
 
 const RETAILERS = {
   "Coles":{c:"var(--coles)"}, "Woolworths":{c:"var(--woolies)"}, "ALDI":{c:"var(--aldi)"},
@@ -1271,6 +1271,10 @@ const DEALS = [
 {r:"Costco",n:"Narwal Freo Z10 Ultra Robot Vacuum & Mop",now:899.99,was:1299.99,cat:"Home",end:"Ends Fri 11 Dec",note:"Day 7 deal · delivered · membership required"},
 {r:"Costco",n:"Reolink Argus Eco Ultra Security Camera + Solar Panel 2 pack",now:269.99,was:469.99,cat:"Electronics",end:"Ends Sat 12 Dec",note:"Day 7 deal · delivered · membership required"},
  {r:"Costco",n:"Cuckoo IH Rice Cooker",now:439.99,was:549.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 8 deal · membership required"},
+ {r:"Costco",n:"Roborock Saros 20 Robot Vacuum (black)",now:1679.98,was:2799.98,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
+ {r:"Costco",n:"Narwal S30 Wet & Dry Vacuum and Mop",now:249.99,was:499.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
+ {r:"Costco",n:"TCL 55\" C6L QD-Mini LED 144Hz 4K Google TV",now:849.99,was:1299.99,cat:"Electronics",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
+ {r:"Costco",n:"Essteele Nonstick Grill Plate Large 42x27cm",now:49.99,was:89.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
  {r:"Costco",n:"LG UltraGear GX7 27\" 240Hz OLED QHD Gaming Monitor",now:399.99,cat:"Electronics",end:"Delivered · while stocks last",note:"Membership required"},
  // ---- Nike (online sale, 20–30% off)
  {r:"Nike",n:"Nike Free Metcon 7 Women's",now:152,was:190,cat:"Footwear",end:"Online sale · while stocks last"},
@@ -1325,6 +1329,7 @@ const DEALS = [
 {r:"Kmart",n:"Philips 1000 Series Air Fryer 4.2L",now:49,cat:"Home",end:"Free click & collect or $65+ delivery"},
 {r:"Kmart",n:"Samsung Galaxy Buds4 Pro",now:179,cat:"Electronics",end:"Delivered · while stocks last",note:"Galaxy Watch8 40mm LTE also $229"},
 {r:"Kmart",n:"Dyson Cyclone V10 Stick Vacuum",now:399,cat:"Home",end:"Delivered · while stocks last"},
+{r:"Kmart",n:"Nintendo Switch 2 Console",now:679,cat:"Gaming",end:"Delivered · while stocks last",note:"Console only · the Mario Kart World bundle is $699 at JB Hi-Fi"},
  // ---- Target
  {r:"Target",n:"JinxO Board Game",now:39,cat:"Kids & toys",end:"While stocks last"},
  {r:"Target",n:"Nintendo Talking Flower",now:25,cat:"Gaming",end:"Click & collect · while stocks last",note:"Down from $29 last week"},
@@ -1374,6 +1379,7 @@ const DEALS = [
 {r:"JB Hi-Fi",n:"Motorola Edge 60 Fusion 5G 256GB",now:399,cat:"Phone & SIM",end:"Online · price can change any time",note:"12GB RAM · Slipstream colour"},
  {r:"JB Hi-Fi",n:"LG 48\" B6 OLED 4K Smart TV",now:1030.4,cat:"Electronics",end:"Free click & collect",note:"JB Perks price (free to join)"},
  {r:"JB Hi-Fi",n:"TCL 75\" P8LS QD Mini-LED 4K Google TV (2026)",now:957.6,cat:"Electronics",end:"Free click & collect or in-store",note:"JB Perks price (free to join)"},
+ {r:"JB Hi-Fi",n:"Rooftops & Alleys: The Parkour Game Dual Pack Edition (Switch)",now:19,was:58,cat:"Gaming",end:"While stocks last"},
  // ---- Uniqlo
  {r:"Uniqlo",n:"Men's PUFFTECH Parka",now:59.9,was:99.9,cat:"Clothing",end:"While stocks last",note:"Free click & collect or $75+ delivery"},
  {r:"Uniqlo",n:"Dry V-Neck T-Shirt",now:7.9,cat:"Clothing",end:"Free click & collect",note:"Many colours, up to XXL"},
@@ -1413,6 +1419,8 @@ const DEALS = [
  {r:"Bunnings",n:"White King Power Clean In-Bowl Toilet Cleaner 5 pack",now:5,was:11,cat:"Household",end:"Free click & collect, OnePass or in-store"},
 {r:"Bunnings",n:"Click 5000mAh Power Bank (USB-C or Lightning)",now:6.98,cat:"Electronics",end:"Free click & collect, OnePass or in-store",note:"Built-in phone stand"},
  {r:"Bunnings",n:"De'Longhi Inissia Nespresso Capsule Coffee Machine (white)",now:109,cat:"Home",end:"Free click & collect, OnePass or in-store"},
+ {r:"Bunnings",n:"Ozito PXC 18V 15L Wet & Dry Vacuum Kit",now:99,cat:"Tools & garden",end:"Free click & collect or in-store",note:"Battery and charger included"},
+ {r:"Bunnings",n:"Jumbuck 5-in-1 Foldable BBQ Tool",now:5,cat:"Tools & garden",end:"Free click & collect, OnePass or in-store",note:"A cheap stocking filler"},
  // ---- Chemist Warehouse
  {r:"Chemist Warehouse",n:"Olay Eyes Pro-Retinol Eye Treatment 15ml",now:18,was:59.99,cat:"Health & beauty",end:"In-store or click & collect"},
  {r:"Chemist Warehouse",n:"Bvlgari Le Gemme Tygar Eau de Parfum 60ml",now:349.99,was:487,cat:"Health & beauty",end:"In-store or click & collect"},
@@ -1520,6 +1528,8 @@ const DEALS = [
  {r:"Amazon",n:"Sunbeam Barista Max Coffee Machine (black)",now:377.91,was:494,cat:"Home",end:"Online · price can change any time",note:"Was-price is the RRP · delivered"},
  {r:"Amazon",n:"LEGO Pokémon Rayquaza 72168",now:149,was:229.99,cat:"Kids & toys",end:"Online · price can change any time",note:"Was-price is the RRP · delivered"},
  {r:"Amazon",n:"Apple iPad Air 11\" M4 Wi-Fi 128GB",now:988,cat:"Electronics",end:"Online · price can change any time",note:"256GB $1,188 · delivered"},
+ {r:"Amazon",n:"JBL Tune Buds 2 Ghost Edition Earbuds",now:79.95,was:169.95,cat:"Electronics",end:"Online · price can change any time",note:"Was-price is the RRP · delivered"},
+ {r:"Amazon",n:"UGREEN 7-in-1 USB-C Docking Station Dual Monitor",now:39.99,cat:"Electronics",end:"Online · price can change any time",note:"Sold by UGREEN on Amazon · free delivery with Prime or $59+"},
  // ---- Kogan
  {r:"Kogan",n:"Samsung Galaxy S25 Ultra 256GB",now:1399,cat:"Electronics",end:"Online · price can change any time",note:"Free delivery with Kogan First"},
  {r:"Kogan",n:"Kogan Mobile Family Bundle 2 × 365-day Prepaid 900GB",now:394.5,cat:"Phone & SIM",end:"Ends 31 Dec",note:"$197.25 per plan · eSIM · delivered"},
@@ -1747,6 +1757,7 @@ const PROMOS = [
  {r:"eBay",where:"ebay.com.au · delivered to Adelaide",items:[
    ["5%", "Price match promise on new fixed-price items", "Capped at $150; claim within 48 hours with a lower price from an approved retailer"],
    ["$5", "Off a $50 order every month for eBay Plus members", "Annual membership; 30-day free trial available"],
+   ["10%", "Off eligible items (12% for eBay Plus members)", "Code DEC12OFF · until 20 Dec", "sel"],
    ["25%", "Off eligible items, up to $25 off", "Code NEW25 · until 31 Dec · up to 5 uses", "sel"]]},
  {r:"Golden Star Spices Supermarket",where:"Clovelly Park (1156 South Rd) · Facebook page",items:[
    ["None", "No current specials posted", "Latest post 24 Nov: Elite Christmas cakes now in at Golden Star and Golden India (no prices shown)"]]},
@@ -1778,6 +1789,7 @@ const PROMOS = [
    ["$10", "Off $200 spend on eligible items with Mastercard", "Code MCAMZ10 · one per customer · until 31 Dec"],
    ["10%", "Off $50+ with a ubank Visa Debit card (max $10 off)", "Code UBANK10 · until 23 Dec", "sel"],
    ["Free", "2 years of DoorDash DashPass for Prime members", "New and returning Prime members · limited time"],
+   ["15%", "Off $100 Netflix eGift cards", "Max 3 per customer · limited time", "none"],
    ["$20", "Promo credit with $200 of Apple eGift cards", ""],
    ["Free", "Delivery for Prime members, or on $59+ orders", ""]]},
  {r:"Harvey Norman",where:"Marion, Mile End, Gepps Cross & more · harveynorman.com.au",items:[
@@ -1852,6 +1864,7 @@ const PROMOS = [
    ["20%", "OPSM frames, lenses, sunglasses & accessories", "Conditions apply"],
    ["30%", "Wilson selected items", "In-store", "sel"]]},
  {r:"Kmart",where:"Online + stores (e.g. Firle, Marion, Tea Tree Plaza)",items:[
+   ["20x","Flybuys points on selected gift cards (Ultimate Kids, Teens, Her, Uber, Endota, Event & Village)","In-store only · limited time","none"],
    ["Free","Click & collect, or delivery on $65+ orders","OnePass members get free delivery"]]},
  {r:"Target",where:"Online + stores",items:[
    ["$10", "Off when you sign up to the Target newsletter", "Works on the LEGO and game deals"]]},
@@ -1906,7 +1919,7 @@ const PROMOS = [
    ["30%","Guess, storewide including sale","","store"],
    ["$15","Billabong adult tees & kids' apparel","$30 boardies & dresses, $40 jackets"]]},
  {r:"Costco",where:"Kilburn warehouse · membership required",items:[
-   ["New", "12 Days of Deals: new online deals each day", "Started Wed 2 Dec · delivered · Day 8 (Wed 9 Dec): Cuckoo IH rice cooker $439.99 (was $549.99); Day 7 projector, robot vacuum and solar cameras until 11–12 Dec", "none"],
+   ["New", "12 Days of Deals: new online deals each day", "Started Wed 2 Dec · delivered · Day 9 (Thu 10 Dec): Roborock Saros 20 $1,679.98 (was $2,799.98), Narwal S30 $249.99 (was $499.99), TCL 55-inch C6L TV $849.99; Day 8 Cuckoo rice cooker $439.99; Day 7 projector, robot vacuum and solar cameras until 11–12 Dec", "none"],
    ["$15", "Off when you buy 3 selected vitamins & supplements (Kirkland Signature, Webber Naturals)", "4–13 Dec · taken off in the cart · while stocks last", "none"],
    ["4 for 3", "Selected Bridgestone Ecopia tyres, plus a $200 Costco shop card", "Membership required"],
    ["Note", "Members-only deals are listed above", ""]]},
@@ -1929,7 +1942,7 @@ const PICKS = [
 ];
 
 const PICS = [
- [/panettone/i,"🍞"],[/holiday selection|toffifee/i,"🍪"],[/chicken patties/i,"🍔"],[/porchetta/i,"🥩"],[/barbie/i,"🪆"],[/spirograph/i,"🎨"],[/mixed nuts/i,"🥜"],[/construction bricks/i,"🧱"],[/door lock/i,"🔐"],[/ipad air/i,"📱"],[/multipurpose wipes|shower power/i,"🧽"],[/duracell|coppertop/i,"🔋"],[/berocca/i,"💊"],[/action brief/i,"🩲"],[/teevee/i,"🍪"],[/retinol24/i,"🧴"],[/fish fillets/i,"🐟"],[/rice cooker/i,"🍚"],[/reed diffuser/i,"🌸"],[/tim tam/i,"🍪"],[/wet cat food/i,"🐱"],[/dog food/i,"🐶"],[/foil trays/i,"📦"],[/drink bottle/i,"🥤"],[/rim block/i,"🚽"],
+ [/grill plate/i,"🍳"],[/parkour game/i,"🎮"],[/bbq tool/i,"🍖"],[/panettone/i,"🍞"],[/holiday selection|toffifee/i,"🍪"],[/chicken patties/i,"🍔"],[/porchetta/i,"🥩"],[/barbie/i,"🪆"],[/spirograph/i,"🎨"],[/mixed nuts/i,"🥜"],[/construction bricks/i,"🧱"],[/door lock/i,"🔐"],[/ipad air/i,"📱"],[/multipurpose wipes|shower power/i,"🧽"],[/duracell|coppertop/i,"🔋"],[/berocca/i,"💊"],[/action brief/i,"🩲"],[/teevee/i,"🍪"],[/retinol24/i,"🧴"],[/fish fillets/i,"🐟"],[/rice cooker/i,"🍚"],[/reed diffuser/i,"🌸"],[/tim tam/i,"🍪"],[/wet cat food/i,"🐱"],[/dog food/i,"🐶"],[/foil trays/i,"📦"],[/drink bottle/i,"🥤"],[/rim block/i,"🚽"],
  [/nappies/i,"👶"],[/keyboard/i,"⌨️"],[/xiaomi 17t/i,"📱"],[/galaxy buds/i,"🎧"],[/charity bear/i,"🧸"],[/projector/i,"📽️"],[/argus eco ultra/i,"📹"],
  [/triceratops skull/i,"🦕"],[/outdoor conversation set/i,"🪑"],[/raft set/i,"🛶"],[/wheeled cooler/i,"🧊"],[/hand truck/i,"🛒"],[/massage gun/i,"💆"],[/le male/i,"🌸"],[/gravy/i,"🍲"],
  [/kettle ridge cut potato chips/i,"🥔"],[/morum .*rug/i,"🧶"],[/inflatable water hammock/i,"🏝️"],[/anchor and hardware kit/i,"🔩"],[/cylinder vacuum/i,"🧹"],[/haldiram.*bhujia|bhujia/i,"🥨"],[/san remo .*pasta|fettuccine/i,"🍝"],[/chef baker stand mixer/i,"🥣"],
