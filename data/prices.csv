@@ -3571,6 +3571,11 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,costco--narwal-s30-wet-dry-vacuum-and-mop,Costco,Groceries,Narwal S30 Wet & Dry Vacuum and Mop,Home,249.99,499.99,50,Day 9 deal · membership required
 2026-12-09,costco--tcl-55-c6l-qd-mini-led-144hz-4k-google-tv,Costco,Groceries,"TCL 55"" C6L QD-Mini LED 144Hz 4K Google TV",Electronics,849.99,1299.99,35,Day 9 deal · membership required
 2026-12-09,costco--essteele-nonstick-grill-plate-large-42x27cm,Costco,Groceries,Essteele Nonstick Grill Plate Large 42x27cm,Home,49.99,89.99,44,Day 9 deal · membership required
+2026-12-09,costco--logitech-mx-keys-s-combo-wireless-keyboard-mouse-graphite,Costco,Groceries,Logitech MX Keys S Combo Wireless Keyboard & Mouse (Graphite),Electronics,189.98,249.99,24,Day 10 deal · with MX Master 3S mouse and palm rest · membership required
+2026-12-09,costco--dyson-cool-purifying-tower-fan-tp07-black,Costco,Groceries,Dyson Cool Purifying Tower Fan TP07 (black),Home,499.99,899.99,44,Day 10 deal · membership required
+2026-12-09,costco--ring-battery-video-doorbell-2k-plus-with-chime-plus,Costco,Groceries,Ring Battery Video Doorbell 2K Plus with Chime Plus,Electronics,189.99,289.99,34,Day 10 deal · quick-release battery pack included · membership required
+2026-12-09,costco--pyrex-simply-store-round-storage-set-4-pieces,Costco,Groceries,Pyrex Simply Store Round Storage Set 4 pieces,Home,19.99,29.99,33,Day 10 deal · membership required
+2026-12-09,costco--eko-47l-step-bin,Costco,Groceries,EKO 47L Step Bin,Home,79.99,109.99,27,Day 10 deal · membership required
 2026-12-09,costco--lg-ultragear-gx7-27-240hz-oled-qhd-gaming-monitor,Costco,Groceries,"LG UltraGear GX7 27"" 240Hz OLED QHD Gaming Monitor",Electronics,399.99,,,Membership required
 2026-12-09,nike--nike-free-metcon-7-women-s,Nike,Shoes & sportswear,Nike Free Metcon 7 Women's,Footwear,152,190,20,
 2026-12-09,nike--nike-vomero-18-se-men-s-road-running-shoes,Nike,Shoes & sportswear,Nike Vomero 18 SE Men's Road Running Shoes,Footwear,161,230,30,
@@ -3668,6 +3673,8 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,jb-hi-fi--motorola-edge-60-fusion-5g-256gb,JB Hi-Fi,"Home, hardware & tech",Motorola Edge 60 Fusion 5G 256GB,Phone & SIM,399,,,12GB RAM · Slipstream colour
 2026-12-09,jb-hi-fi--lg-48-b6-oled-4k-smart-tv,JB Hi-Fi,"Home, hardware & tech","LG 48"" B6 OLED 4K Smart TV",Electronics,1030.4,,,JB Perks price (free to join)
 2026-12-09,jb-hi-fi--tcl-75-p8ls-qd-mini-led-4k-google-tv-2026,JB Hi-Fi,"Home, hardware & tech","TCL 75"" P8LS QD Mini-LED 4K Google TV (2026)",Electronics,957.6,,,JB Perks price (free to join)
+2026-12-09,jb-hi-fi--marley-roots-bluetooth-speaker-black,JB Hi-Fi,"Home, hardware & tech",Marley Roots Bluetooth Speaker (black),Electronics,29,59,51,
+2026-12-09,jb-hi-fi--samsung-galaxy-ring,JB Hi-Fi,"Home, hardware & tech",Samsung Galaxy Ring,Electronics,299,,,
 2026-12-09,jb-hi-fi--rooftops-alleys-the-parkour-game-dual-pack-edition-switch,JB Hi-Fi,"Home, hardware & tech",Rooftops & Alleys: The Parkour Game Dual Pack Edition (Switch),Gaming,19,58,67,
 2026-12-09,uniqlo--men-s-pufftech-parka,Uniqlo,Clothes & fashion,Men's PUFFTECH Parka,Clothing,59.9,99.9,40,Free click & collect or $75+ delivery
 2026-12-09,uniqlo--dry-v-neck-t-shirt,Uniqlo,Clothes & fashion,Dry V-Neck T-Shirt,Clothing,7.9,,,"Many colours, up to XXL"
@@ -3705,7 +3712,9 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,bunnings--white-king-power-clean-in-bowl-toilet-cleaner-5-pack,Bunnings,"Home, hardware & tech",White King Power Clean In-Bowl Toilet Cleaner 5 pack,Household,5,11,55,
 2026-12-09,bunnings--click-5000mah-power-bank-usb-c-or-lightning,Bunnings,"Home, hardware & tech",Click 5000mAh Power Bank (USB-C or Lightning),Electronics,6.98,,,Built-in phone stand
 2026-12-09,bunnings--de-longhi-inissia-nespresso-capsule-coffee-machine-white,Bunnings,"Home, hardware & tech",De'Longhi Inissia Nespresso Capsule Coffee Machine (white),Home,109,,,
-2026-12-09,bunnings--ozito-pxc-18v-15l-wet-dry-vacuum-kit,Bunnings,"Home, hardware & tech",Ozito PXC 18V 15L Wet & Dry Vacuum Kit,Tools & garden,99,,,Battery and charger included
+2026-12-09,bunnings--ozito-pxc-18v-15l-wet-dry-vacuum-kit,Bunnings,"Home, hardware & tech",Ozito PXC 18V 15L Wet & Dry Vacuum Kit,Tools & garden,49,,,Battery and charger included · down from $99 earlier this week · price may vary by store
+2026-12-09,bunnings--ryobi-18v-one-150mm-circular-saw-4ah-kit,Bunnings,"Home, hardware & tech",Ryobi 18V ONE+ 150mm Circular Saw 4Ah Kit,Tools & garden,99,,,4Ah battery and charger included
+2026-12-09,bunnings--de-longhi-stilosa-manual-pump-or-nespresso-capsule-coffee-machine,Bunnings,"Home, hardware & tech",De'Longhi Stilosa Manual Pump or Nespresso Capsule Coffee Machine,Home,49,,,"Reported in select SA, Victorian and Tasmanian stores · check stock at your local Bunnings"
 2026-12-09,bunnings--jumbuck-5-in-1-foldable-bbq-tool,Bunnings,"Home, hardware & tech",Jumbuck 5-in-1 Foldable BBQ Tool,Tools & garden,5,,,A cheap stocking filler
 2026-12-09,chemist-warehouse--olay-eyes-pro-retinol-eye-treatment-15ml,Chemist Warehouse,Beauty & pharmacy,Olay Eyes Pro-Retinol Eye Treatment 15ml,Health & beauty,18,59.99,70,
 2026-12-09,chemist-warehouse--bvlgari-le-gemme-tygar-eau-de-parfum-60ml,Chemist Warehouse,Beauty & pharmacy,Bvlgari Le Gemme Tygar Eau de Parfum 60ml,Health & beauty,349.99,487,28,
@@ -3839,6 +3848,7 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,ekam-indian-groceries--tata-salt-1kg,Ekam Indian Groceries,Indian grocers,Tata Salt 1kg,Pantry,1.5,,,
 2026-12-09,ekam-indian-groceries--arjun-jaggery-900g,Ekam Indian Groceries,Indian grocers,Arjun Jaggery 900g,Pantry,6.99,,,
 2026-12-09,ekam-indian-groceries--india-gate-rozzana-basmati-rice-1kg,Ekam Indian Groceries,Indian grocers,India Gate Rozzana Basmati Rice 1kg,Pantry,3.95,,,
+2026-12-09,ekam-indian-groceries--fresh-bananas-1kg,Ekam Indian Groceries,Indian grocers,Fresh Bananas 1kg,Pantry,0.99,,,From the store's Facebook specials · 99c a kilo or $10 a box · Enfield & Blair Athol
 2026-12-09,ekam-indian-groceries--indya-vermicelli-800g,Ekam Indian Groceries,Indian grocers,Indya Vermicelli 800g,Pantry,2.48,4.95,50,
 2026-12-09,officeworks--samsung-galaxy-watch-ultra-2025-lte-47mm,Officeworks,"Home, hardware & tech",Samsung Galaxy Watch Ultra (2025) LTE 47mm,Electronics,697,,,LTE model
 2026-12-09,officeworks--sandisk-extreme-64gb-sdxc-card,Officeworks,"Home, hardware & tech",SanDisk Extreme 64GB SDXC Card,Electronics,20,,,

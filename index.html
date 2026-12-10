@@ -1106,7 +1106,7 @@ h1.mark a{gap:12px}
 
 <script>
 // ---- this week (the Wednesday-to-Tuesday catalogue week)
-const WEEK = {start:"2026-12-09", end:"2026-12-15", label:"Wed 9 Dec – Tue 15 Dec 2026", ends:"Tue 15 Dec", updated:"Thu 10 Dec 2026"};
+const WEEK = {start:"2026-12-09", end:"2026-12-15", label:"Wed 9 Dec – Tue 15 Dec 2026", ends:"Tue 15 Dec", updated:"Fri 11 Dec 2026"};
 
 const RETAILERS = {
   "Coles":{c:"var(--coles)"}, "Woolworths":{c:"var(--woolies)"}, "ALDI":{c:"var(--aldi)"},
@@ -1275,6 +1275,11 @@ const DEALS = [
  {r:"Costco",n:"Narwal S30 Wet & Dry Vacuum and Mop",now:249.99,was:499.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
  {r:"Costco",n:"TCL 55\" C6L QD-Mini LED 144Hz 4K Google TV",now:849.99,was:1299.99,cat:"Electronics",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
  {r:"Costco",n:"Essteele Nonstick Grill Plate Large 42x27cm",now:49.99,was:89.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
+ {r:"Costco",n:"Logitech MX Keys S Combo Wireless Keyboard & Mouse (Graphite)",now:189.98,was:249.99,cat:"Electronics",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · with MX Master 3S mouse and palm rest · membership required"},
+ {r:"Costco",n:"Dyson Cool Purifying Tower Fan TP07 (black)",now:499.99,was:899.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · membership required"},
+ {r:"Costco",n:"Ring Battery Video Doorbell 2K Plus with Chime Plus",now:189.99,was:289.99,cat:"Electronics",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · quick-release battery pack included · membership required"},
+ {r:"Costco",n:"Pyrex Simply Store Round Storage Set 4 pieces",now:19.99,was:29.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · membership required"},
+ {r:"Costco",n:"EKO 47L Step Bin",now:79.99,was:109.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · membership required"},
  {r:"Costco",n:"LG UltraGear GX7 27\" 240Hz OLED QHD Gaming Monitor",now:399.99,cat:"Electronics",end:"Delivered · while stocks last",note:"Membership required"},
  // ---- Nike (online sale, 20–30% off)
  {r:"Nike",n:"Nike Free Metcon 7 Women's",now:152,was:190,cat:"Footwear",end:"Online sale · while stocks last"},
@@ -1379,6 +1384,8 @@ const DEALS = [
 {r:"JB Hi-Fi",n:"Motorola Edge 60 Fusion 5G 256GB",now:399,cat:"Phone & SIM",end:"Online · price can change any time",note:"12GB RAM · Slipstream colour"},
  {r:"JB Hi-Fi",n:"LG 48\" B6 OLED 4K Smart TV",now:1030.4,cat:"Electronics",end:"Free click & collect",note:"JB Perks price (free to join)"},
  {r:"JB Hi-Fi",n:"TCL 75\" P8LS QD Mini-LED 4K Google TV (2026)",now:957.6,cat:"Electronics",end:"Free click & collect or in-store",note:"JB Perks price (free to join)"},
+ {r:"JB Hi-Fi",n:"Marley Roots Bluetooth Speaker (black)",now:29,was:59,cat:"Electronics",end:"Free click & collect or in-store"},
+ {r:"JB Hi-Fi",n:"Samsung Galaxy Ring",now:299,cat:"Electronics",end:"Delivery only"},
  {r:"JB Hi-Fi",n:"Rooftops & Alleys: The Parkour Game Dual Pack Edition (Switch)",now:19,was:58,cat:"Gaming",end:"While stocks last"},
  // ---- Uniqlo
  {r:"Uniqlo",n:"Men's PUFFTECH Parka",now:59.9,was:99.9,cat:"Clothing",end:"While stocks last",note:"Free click & collect or $75+ delivery"},
@@ -1419,7 +1426,9 @@ const DEALS = [
  {r:"Bunnings",n:"White King Power Clean In-Bowl Toilet Cleaner 5 pack",now:5,was:11,cat:"Household",end:"Free click & collect, OnePass or in-store"},
 {r:"Bunnings",n:"Click 5000mAh Power Bank (USB-C or Lightning)",now:6.98,cat:"Electronics",end:"Free click & collect, OnePass or in-store",note:"Built-in phone stand"},
  {r:"Bunnings",n:"De'Longhi Inissia Nespresso Capsule Coffee Machine (white)",now:109,cat:"Home",end:"Free click & collect, OnePass or in-store"},
- {r:"Bunnings",n:"Ozito PXC 18V 15L Wet & Dry Vacuum Kit",now:99,cat:"Tools & garden",end:"Free click & collect or in-store",note:"Battery and charger included"},
+ {r:"Bunnings",n:"Ozito PXC 18V 15L Wet & Dry Vacuum Kit",now:49,cat:"Tools & garden",end:"Free click & collect or in-store",note:"Battery and charger included · down from $99 earlier this week · price may vary by store"},
+ {r:"Bunnings",n:"Ryobi 18V ONE+ 150mm Circular Saw 4Ah Kit",now:99,cat:"Tools & garden",end:"Delivered, click & collect or in-store",note:"4Ah battery and charger included"},
+ {r:"Bunnings",n:"De'Longhi Stilosa Manual Pump or Nespresso Capsule Coffee Machine",now:49,cat:"Home",end:"Select stores · click & collect or in-store",note:"Reported in select SA, Victorian and Tasmanian stores · check stock at your local Bunnings"},
  {r:"Bunnings",n:"Jumbuck 5-in-1 Foldable BBQ Tool",now:5,cat:"Tools & garden",end:"Free click & collect, OnePass or in-store",note:"A cheap stocking filler"},
  // ---- Chemist Warehouse
  {r:"Chemist Warehouse",n:"Olay Eyes Pro-Retinol Eye Treatment 15ml",now:18,was:59.99,cat:"Health & beauty",end:"In-store or click & collect"},
@@ -1565,6 +1574,7 @@ const DEALS = [
  {r:"Ekam Indian Groceries",n:"Tata Salt 1kg",now:1.5,cat:"Pantry",end:"Ekam weekly special · in-store & online"},
  {r:"Ekam Indian Groceries",n:"Arjun Jaggery 900g",now:6.99,cat:"Pantry",end:"Ekam weekly special · in-store & online"},
  {r:"Ekam Indian Groceries",n:"India Gate Rozzana Basmati Rice 1kg",now:3.95,cat:"Pantry",end:"Ekam weekly special · in-store & online"},
+{r:"Ekam Indian Groceries",n:"Fresh Bananas 1kg",now:0.99,cat:"Pantry",end:"Posted 10 Dec · while stocks last",note:"From the store's Facebook specials · 99c a kilo or $10 a box · Enfield & Blair Athol"},
 {r:"Ekam Indian Groceries",n:"Indya Vermicelli 800g",now:2.48,was:4.95,cat:"Pantry",end:"Ekam weekly special · in-store & online"},
  // ---- Officeworks
  {r:"Officeworks",n:"Samsung Galaxy Watch Ultra (2025) LTE 47mm",now:697,cat:"Electronics",end:"Free delivery metro, OnePass or click & collect",note:"LTE model"},
@@ -1919,7 +1929,7 @@ const PROMOS = [
    ["30%","Guess, storewide including sale","","store"],
    ["$15","Billabong adult tees & kids' apparel","$30 boardies & dresses, $40 jackets"]]},
  {r:"Costco",where:"Kilburn warehouse · membership required",items:[
-   ["New", "12 Days of Deals: new online deals each day", "Started Wed 2 Dec · delivered · Day 9 (Thu 10 Dec): Roborock Saros 20 $1,679.98 (was $2,799.98), Narwal S30 $249.99 (was $499.99), TCL 55-inch C6L TV $849.99; Day 8 Cuckoo rice cooker $439.99; Day 7 projector, robot vacuum and solar cameras until 11–12 Dec", "none"],
+   ["New", "12 Days of Deals: new online deals each day", "Started Wed 2 Dec · delivered · Day 10 (Fri 11 Dec): Dyson TP07 purifying fan $499.99 (was $899.99), Ring doorbell $189.99, Logitech MX Keys S combo $189.98; Day 9: Roborock Saros 20 $1,679.98 (was $2,799.98), Narwal S30 $249.99 (was $499.99), TCL 55-inch C6L TV $849.99; Day 8 Cuckoo rice cooker $439.99; Day 7 projector, robot vacuum and solar cameras until 11–12 Dec", "none"],
    ["$15", "Off when you buy 3 selected vitamins & supplements (Kirkland Signature, Webber Naturals)", "4–13 Dec · taken off in the cart · while stocks last", "none"],
    ["4 for 3", "Selected Bridgestone Ecopia tyres, plus a $200 Costco shop card", "Membership required"],
    ["Note", "Members-only deals are listed above", ""]]},
@@ -1942,7 +1952,7 @@ const PICKS = [
 ];
 
 const PICS = [
- [/grill plate/i,"🍳"],[/parkour game/i,"🎮"],[/bbq tool/i,"🍖"],[/panettone/i,"🍞"],[/holiday selection|toffifee/i,"🍪"],[/chicken patties/i,"🍔"],[/porchetta/i,"🥩"],[/barbie/i,"🪆"],[/spirograph/i,"🎨"],[/mixed nuts/i,"🥜"],[/construction bricks/i,"🧱"],[/door lock/i,"🔐"],[/ipad air/i,"📱"],[/multipurpose wipes|shower power/i,"🧽"],[/duracell|coppertop/i,"🔋"],[/berocca/i,"💊"],[/action brief/i,"🩲"],[/teevee/i,"🍪"],[/retinol24/i,"🧴"],[/fish fillets/i,"🐟"],[/rice cooker/i,"🍚"],[/reed diffuser/i,"🌸"],[/tim tam/i,"🍪"],[/wet cat food/i,"🐱"],[/dog food/i,"🐶"],[/foil trays/i,"📦"],[/drink bottle/i,"🥤"],[/rim block/i,"🚽"],
+ [/purifying tower fan/i,"🌀"],[/pyrex/i,"🥡"],[/galaxy ring/i,"💍"],[/step bin/i,"🗑️"],[/circular saw/i,"🪚"],[/grill plate/i,"🍳"],[/parkour game/i,"🎮"],[/bbq tool/i,"🍖"],[/panettone/i,"🍞"],[/holiday selection|toffifee/i,"🍪"],[/chicken patties/i,"🍔"],[/porchetta/i,"🥩"],[/barbie/i,"🪆"],[/spirograph/i,"🎨"],[/mixed nuts/i,"🥜"],[/construction bricks/i,"🧱"],[/door lock/i,"🔐"],[/ipad air/i,"📱"],[/multipurpose wipes|shower power/i,"🧽"],[/duracell|coppertop/i,"🔋"],[/berocca/i,"💊"],[/action brief/i,"🩲"],[/teevee/i,"🍪"],[/retinol24/i,"🧴"],[/fish fillets/i,"🐟"],[/rice cooker/i,"🍚"],[/reed diffuser/i,"🌸"],[/tim tam/i,"🍪"],[/wet cat food/i,"🐱"],[/dog food/i,"🐶"],[/foil trays/i,"📦"],[/drink bottle/i,"🥤"],[/rim block/i,"🚽"],
  [/nappies/i,"👶"],[/keyboard/i,"⌨️"],[/xiaomi 17t/i,"📱"],[/galaxy buds/i,"🎧"],[/charity bear/i,"🧸"],[/projector/i,"📽️"],[/argus eco ultra/i,"📹"],
  [/triceratops skull/i,"🦕"],[/outdoor conversation set/i,"🪑"],[/raft set/i,"🛶"],[/wheeled cooler/i,"🧊"],[/hand truck/i,"🛒"],[/massage gun/i,"💆"],[/le male/i,"🌸"],[/gravy/i,"🍲"],
  [/kettle ridge cut potato chips/i,"🥔"],[/morum .*rug/i,"🧶"],[/inflatable water hammock/i,"🏝️"],[/anchor and hardware kit/i,"🔩"],[/cylinder vacuum/i,"🧹"],[/haldiram.*bhujia|bhujia/i,"🥨"],[/san remo .*pasta|fettuccine/i,"🍝"],[/chef baker stand mixer/i,"🥣"],
@@ -1974,7 +1984,7 @@ const PICS = [
  [/hydralyte|electrolyte/i,"💧"],[/cockroach/i,"🪳"],[/coco pops|nutri-grain/i,"🥣"],[/real stock/i,"🍲"],[/micellar/i,"🧴"],[/hipster briefs/i,"🩲"],
  [/cleaning brushes/i,"🧽"],[/legion tab|hmd skyline/i,"📱"],[/homeview/i,"🏠"],[/isolate/i,"💪"],[/parfum/i,"🌸"],[/playset/i,"🧸"],[/air duster/i,"💨"],
  [/pillow/i,"🛏️"],[/sneakers/i,"👟"],[/daily mug/i,"☕"],[/pitted dates/i,"🌴"],[/ragi flour/i,"🌾"],[/mango pulp/i,"🥭"],[/toor dal/i,"🫘"],[/mx keys/i,"⌨️"],[/thermoflask/i,"🥤"],
- [/horn banana|banana flower/i,"🍌"],[/mango/i,"🥭"],[/tomato/i,"🍅"],[/coriander/i,"🌿"],[/chick ?peas|kidney beans|chana/i,"🫘"],[/vermicelli/i,"🍝"],[/ginger paste/i,"🫚"],[/rusk/i,"🍞"],[/gulab jamun|rasmalai/i,"🍮"],[/cookies/i,"🍪"],
+ [/horn banana|banana flower|fresh bananas/i,"🍌"],[/mango/i,"🥭"],[/tomato/i,"🍅"],[/coriander/i,"🌿"],[/chick ?peas|kidney beans|chana/i,"🫘"],[/vermicelli/i,"🍝"],[/ginger paste/i,"🫚"],[/rusk/i,"🍞"],[/gulab jamun|rasmalai/i,"🍮"],[/cookies/i,"🍪"],
  [/basmati|rice/i,"🍚"],[/\bdal\b|lentil/i,"🫘"],[/atta|flour/i,"🌾"],[/ghee/i,"🧈"],[/paneer/i,"🧀"],[/masala|spice/i,"🌶️"],
  [/meta quest|vr headset/i,"🥽"],[/rust remover/i,"🧽"],[/wine/i,"🍷"],[/connector pens/i,"🖍️"],[/iphone 17 pro max/i,"📱"],
  [/power bank/i,"🔋"],
@@ -2074,7 +2084,6 @@ const TRENDING = [
 // ---- What's on: Adelaide events for the coming weeks (c = category key, t = time, w = where, f = free)
 const WO_CATS = {motor:["Motorsport","#C2410C"], cricket:["Cricket","#15803D"], football:["Football","#1D4ED8"], basket:["Basketball","#B45309"], racing:["Horse racing","#7C3AED"], fest:["Festivals","#BE185D"], music:["Concerts & shows","#6D28D9"], xmas:["Christmas","#B91C1C"], market:["Markets & fairs","#0F766E"]};
 const WHATSON = [
- {n:"Adelaide 36ers v South East Melbourne Phoenix",c:"basket",s:"2026-12-02",e:"2026-12-02",t:"7:00pm",w:"Adelaide Entertainment Centre",x:"NBL",u:"https://www.adelaide36ers.com.au/"},
  {n:"Adelaide 36ers v Tasmania JackJumpers",c:"basket",s:"2026-12-05",e:"2026-12-05",t:"7:00pm",w:"Adelaide Entertainment Centre",x:"NBL",u:"https://www.adelaide36ers.com.au/"},
  {n:"Vegan Festival Adelaide",c:"fest",s:"2026-12-05",e:"2026-12-05",t:"",w:"Adelaide",x:"Food stalls and family activities · $5",u:"https://southaustralia.com/whats-on"},
  {n:"Glitter Pines",c:"xmas",s:"2026-12-05",e:"2026-12-24",t:"",w:"Adelaide",x:"Christmas light walk · $16",u:"https://southaustralia.com/whats-on"},
