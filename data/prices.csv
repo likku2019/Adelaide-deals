@@ -3988,3 +3988,547 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,lovisa--gold-textured-brown-resin-bangles-4-pack,Lovisa,Bags & accessories,Gold Textured & Brown Resin Bangles 4 pack,Jewellery,5,32.99,85,
 2026-12-09,lovisa--gold-neutral-acrylic-large-bangles-3-pack,Lovisa,Bags & accessories,Gold & Neutral Acrylic Large Bangles 3 pack,Jewellery,5,34.99,86,
 2026-12-09,lovisa--waterproof-gold-plated-large-bubble-letter-necklace,Lovisa,Bags & accessories,Waterproof Gold Plated Large Bubble Letter Necklace,Jewellery,5,29.99,83,Letters A and M seen on sale
+2026-12-16,coles--cold-power-laundry-liquid-2l-or-capsules-29-pack,Coles,Groceries,Cold Power Laundry Liquid 2L or Capsules 29 pack,Household,13,26,50,
+2026-12-16,coles--fairy-platinum-dishwashing-tablets-52-pack,Coles,Groceries,Fairy Platinum Dishwashing Tablets 52 pack,Household,23,46,50,44c a tablet
+2026-12-16,coles--morning-fresh-dishwashing-liquid-900ml,Coles,Groceries,Morning Fresh Dishwashing Liquid 900mL,Household,5,10,50,
+2026-12-16,coles--viva-paper-towel-2-pack,Coles,Groceries,Viva Paper Towel 2 pack,Household,2.25,4.5,50,
+2026-12-16,coles--multix-non-stick-baking-paper-50m,Coles,Groceries,Multix Non-Stick Baking Paper 50m,Household,6,12,50,
+2026-12-16,coles--bref-in-the-bowl-42-50g-or-liquid-toilet-cleaner-600-700ml,Coles,Groceries,Bref In The Bowl 42–50g or Liquid Toilet Cleaner 600–700mL,Household,3.5,7,50,
+2026-12-16,coles--mortein-powergard-diy-professional-surface-spray-2l,Coles,Groceries,Mortein PowerGard DIY Professional Surface Spray 2L,Household,20,40,50,
+2026-12-16,coles--bosisto-s-hand-wash-refill-1l,Coles,Groceries,Bosisto's Hand Wash Refill 1L,Health & beauty,8.5,17,50,
+2026-12-16,coles--tasmanian-heritage-double-cream-brie-or-camembert-200g,Coles,Groceries,Tasmanian Heritage Double Cream Brie or Camembert 200g,Pantry,6,12.5,52,
+2026-12-16,coles--coles-thawed-prawn-plate-200g,Coles,Groceries,Coles Thawed Prawn Plate 200g,Meat & seafood,5,10,50,
+2026-12-16,coles--i-j-raw-peeled-prawns-tail-off-500g,Coles,Groceries,I&J Raw Peeled Prawns Tail Off 500g,Meat & seafood,12,24,50,
+2026-12-16,coles--kb-s-crispy-fish-tenders-karaage-style-1kg,Coles,Groceries,KB's Crispy Fish Tenders Karaage Style 1kg,Frozen,13.75,27.5,50,
+2026-12-16,coles--hong-kong-dim-sim-kitchen-pork-chive-dumplings-or-bbq-pork-buns-300g,Coles,Groceries,Hong Kong Dim Sim Kitchen Pork & Chive Dumplings or BBQ Pork Buns 300g,Frozen,4.25,8.5,50,
+2026-12-16,coles--cobram-estate-ultra-premium-olive-oil-500ml,Coles,Groceries,Cobram Estate Ultra-Premium Olive Oil 500mL,Pantry,15,30,50,
+2026-12-16,coles--la-espan-ola-olive-oil-1l,Coles,Groceries,La Española Olive Oil 1L,Pantry,13,26,50,
+2026-12-16,coles--sunrice-jasmine-rice-5kg,Coles,Groceries,SunRice Jasmine Rice 5kg,Pantry,17.5,35,50,$3.50 a kilo
+2026-12-16,coles--heinz-seriously-good-aioli-or-mayonnaise-295ml,Coles,Groceries,Heinz Seriously Good Aioli or Mayonnaise 295mL,Pantry,2.9,5.8,50,
+2026-12-16,coles--coca-cola-fanta-or-sprite-12-300ml,Coles,Groceries,"Coca-Cola, Fanta or Sprite 12 × 300mL",Drinks,12,24,50,
+2026-12-16,coles--kirks-soft-drink-10-375ml,Coles,Groceries,Kirks Soft Drink 10 × 375mL,Drinks,8,16,50,
+2026-12-16,coles--monster-energy-drink-4-500ml,Coles,Groceries,Monster Energy Drink 4 × 500mL,Drinks,8.75,17.5,50,
+2026-12-16,coles--cottee-s-cordial-1l,Coles,Groceries,Cottee's Cordial 1L,Drinks,2.95,5.9,50,
+2026-12-16,coles--powerade-sports-drink-600ml,Coles,Groceries,Powerade Sports Drink 600mL,Drinks,2.3,4.6,50,
+2026-12-16,coles--moccona-cafe-classics-coffee-sachets-10-pack,Coles,Groceries,Moccona Café Classics Coffee Sachets 10 pack,Drinks,3.95,7.9,50,
+2026-12-16,coles--coles-mobile-30-prepaid-sim,Coles,Groceries,Coles Mobile $30 Prepaid SIM,Phone & SIM,10,30,67,
+2026-12-16,coles--telstra-44-sim-kit,Coles,Groceries,Telstra $44 SIM Kit,Phone & SIM,14,44,68,
+2026-12-16,coles--boost-39-sim-pack,Coles,Groceries,Boost $39 SIM Pack,Phone & SIM,12,39,69,
+2026-12-16,coles--duracell-coppertop-aa-16-pack-or-aaa-14-pack,Coles,Groceries,Duracell Coppertop AA 16 pack or AAA 14 pack,Household,14,28,50,
+2026-12-16,coles--banana-boat-kids-sunscreen-pump-spf50-400g,Coles,Groceries,Banana Boat Kids Sunscreen Pump SPF50+ 400g,Health & beauty,15,30,50,
+2026-12-16,coles--cancer-council-everyday-sunscreen-spf50-250ml,Coles,Groceries,Cancer Council Everyday Sunscreen SPF50 250mL,Health & beauty,11,22,50,
+2026-12-16,coles--cancer-council-kids-sunscreen-pump-spf50-500ml,Coles,Groceries,Cancer Council Kids Sunscreen Pump SPF50+ 500mL,Health & beauty,17,34,50,
+2026-12-16,coles--blackmores-odourless-fish-oil-200-capsules,Coles,Groceries,Blackmores Odourless Fish Oil 200 capsules,Health & beauty,20,40,50,
+2026-12-16,coles--blackmores-bio-c-1000mg-tablets-150-pack,Coles,Groceries,Blackmores Bio C 1000mg Tablets 150 pack,Health & beauty,25,50,50,
+2026-12-16,coles--blackmores-super-magnesium-180-tablets,Coles,Groceries,Blackmores Super Magnesium+ 180 tablets,Health & beauty,22.5,45,50,
+2026-12-16,coles--colgate-total-active-prevention-deep-clean-or-whitening-toothpaste-115g,Coles,Groceries,Colgate Total Active Prevention Deep Clean or Whitening Toothpaste 115g,Health & beauty,3.5,7,50,
+2026-12-16,coles--listerine-freshburst-or-freshburst-zero-mouthwash-500ml,Coles,Groceries,Listerine Freshburst or Freshburst Zero Mouthwash 500mL,Health & beauty,4,8,50,
+2026-12-16,coles--rexona-48hr-aerosol-deodorant-250ml,Coles,Groceries,Rexona 48hr Aerosol Deodorant 250mL,Health & beauty,4.25,8.5,50,
+2026-12-16,coles--cadbury-favourites-470g,Coles,Groceries,Cadbury Favourites 470g,Snacks,10,24,58,58% off · ALDI has it for $11.99
+2026-12-16,coles--cadbury-roses-380g,Coles,Groceries,Cadbury Roses 380g,Snacks,10,20,50,
+2026-12-16,coles--lindt-lindor-cornet-268-272g,Coles,Groceries,Lindt Lindor Cornet 268–272g,Snacks,15,30,50,
+2026-12-16,coles--ferrero-rocher-diamond-gift-box-300g,Coles,Groceries,Ferrero Rocher Diamond Gift Box 300g,Snacks,17.5,35,50,
+2026-12-16,coles--nestle-quality-street-tub-500g,Coles,Groceries,Nestlé Quality Street Tub 500g,Snacks,15,30,50,
+2026-12-16,coles--toblerone-340g,Coles,Groceries,Toblerone 340g,Snacks,10,20,50,
+2026-12-16,coles--smith-s-crinkle-cut-chips-150-170g,Coles,Groceries,Smith's Crinkle Cut Chips 150–170g,Snacks,2.5,5,50,
+2026-12-16,woolworths--fairy-ultra-platinum-plus-dishwasher-tablets-52-pack,Woolworths,Groceries,Fairy Ultra Platinum Plus Dishwasher Tablets 52 pack,Household,26,56,54,Better than half price · 50c a tablet
+2026-12-16,woolworths--quilton-classic-3-ply-toilet-paper-8-pack,Woolworths,Groceries,Quilton Classic 3 Ply Toilet Paper 8 pack,Household,4.3,8.6,50,54c a roll
+2026-12-16,woolworths--palmolive-ultra-dishwashing-liquid-950ml,Woolworths,Groceries,Palmolive Ultra Dishwashing Liquid 950mL,Household,4.75,9.5,50,
+2026-12-16,woolworths--biozet-attack-laundry-liquid-2l-or-powder-2kg,Woolworths,Groceries,Biozet Attack Laundry Liquid 2L or Powder 2kg,Household,12,24,50,
+2026-12-16,woolworths--dynamo-professional-laundry-liquid-2l-or-capsules-29-pack,Woolworths,Groceries,Dynamo Professional Laundry Liquid 2L or Capsules 29 pack,Household,14.5,29,50,
+2026-12-16,woolworths--sard-laundry-soaker-900g-1kg,Woolworths,Groceries,Sard Laundry Soaker 900g–1kg,Household,5.5,11,50,
+2026-12-16,woolworths--willow-cooler-25l,Woolworths,Groceries,Willow Cooler 25L,Home,23.5,47,50,
+2026-12-16,woolworths--christmas-festive-bon-bons-10-pack,Woolworths,Groceries,Christmas Festive Bon Bons 10 pack,Home,3,6,50,
+2026-12-16,woolworths--christmas-wrap-5m,Woolworths,Groceries,Christmas Wrap 5m,Home,1.75,3.5,50,
+2026-12-16,woolworths--just-caught-fish-portions-450g,Woolworths,Groceries,Just Caught Fish Portions 450g,Meat & seafood,6.5,13,50,
+2026-12-16,woolworths--tasmanian-heritage-brie-or-camembert-200g,Woolworths,Groceries,Tasmanian Heritage Brie or Camembert 200g,Pantry,6,12.5,52,
+2026-12-16,woolworths--golden-crumpet-rounds-6-pack,Woolworths,Groceries,Golden Crumpet Rounds 6 pack,Pantry,2.6,5.2,50,
+2026-12-16,woolworths--tip-top-english-muffins-6-pack,Woolworths,Groceries,Tip Top English Muffins 6 pack,Pantry,3.4,6.8,50,
+2026-12-16,woolworths--nescafe-coffee-sachets-8-10-pack,Woolworths,Groceries,Nescafé Coffee Sachets 8–10 pack,Drinks,4,8,50,
+2026-12-16,woolworths--lipton-ice-tea-1-5l,Woolworths,Groceries,Lipton Ice Tea 1.5L,Drinks,2.95,5.9,50,
+2026-12-16,woolworths--kirks-soft-drink-12-300ml,Woolworths,Groceries,Kirks Soft Drink 12 × 300ml,Drinks,10,20,50,
+2026-12-16,woolworths--coca-cola-or-sprite-12-300ml,Woolworths,Groceries,Coca-Cola or Sprite 12 × 300mL,Drinks,12,24,50,
+2026-12-16,woolworths--pepsi-solo-mountain-dew-or-schweppes-lemonade-10-375ml,Woolworths,Groceries,"Pepsi, Solo, Mountain Dew or Schweppes Lemonade 10 × 375mL",Drinks,10,20,50,
+2026-12-16,woolworths--v-energy-drink-4-250ml,Woolworths,Groceries,V Energy Drink 4 × 250mL,Drinks,6,12,50,
+2026-12-16,woolworths--schweppes-mixers-or-soda-water-4-300ml,Woolworths,Groceries,Schweppes Mixers or Soda Water 4 × 300mL,Drinks,4,8,50,
+2026-12-16,woolworths--raw-c-coconut-water-1l,Woolworths,Groceries,Raw C Coconut Water 1L,Drinks,2.75,5.5,50,
+2026-12-16,woolworths--thins-potato-chips-175g,Woolworths,Groceries,Thins Potato Chips 175g,Snacks,2.5,5,50,
+2026-12-16,woolworths--ritz-crackers-217-227g,Woolworths,Groceries,Ritz Crackers 217–227g,Snacks,1.75,3.5,50,
+2026-12-16,woolworths--arnott-s-shapes-crackers-160-190g,Woolworths,Groceries,Arnott's Shapes Crackers 160–190g,Snacks,2,4,50,
+2026-12-16,woolworths--mcvitie-s-digestives-original-355g,Woolworths,Groceries,McVitie's Digestives Original 355g,Snacks,2.75,5.5,50,
+2026-12-16,woolworths--lindt-lindor-cornet-268-272g,Woolworths,Groceries,Lindt Lindor Cornet 268–272g,Snacks,15,30,50,
+2026-12-16,woolworths--toblerone-340-360g,Woolworths,Groceries,Toblerone 340–360g,Snacks,10,20,50,
+2026-12-16,woolworths--cadbury-favourites-686-700g,Woolworths,Groceries,Cadbury Favourites 686–700g,Snacks,15,30,50,
+2026-12-16,woolworths--cadbury-christmas-mix-gift-box-471g,Woolworths,Groceries,Cadbury Christmas Mix Gift Box 471g,Snacks,12,24,50,
+2026-12-16,woolworths--maltesers-or-celebrations-gift-box-290-360g,Woolworths,Groceries,Maltesers or Celebrations Gift Box 290–360g,Snacks,7.75,15.5,50,
+2026-12-16,woolworths--energizer-max-aa-or-aaa-batteries-16-pack,Woolworths,Groceries,Energizer Max AA or AAA Batteries 16 pack,Household,14.25,28.5,50,
+2026-12-16,woolworths--liquid-ears-true-wireless-stem-earphones,Woolworths,Groceries,Liquid Ears True Wireless Stem Earphones,Electronics,25,50,50,
+2026-12-16,woolworths--optus-54-sim,Woolworths,Groceries,Optus $54 SIM,Phone & SIM,17,54,69,
+2026-12-16,woolworths--amaysim-40-starter-pack,Woolworths,Groceries,amaysim $40 Starter Pack,Phone & SIM,13,40,68,
+2026-12-16,woolworths--nivea-shower-cream-1l,Woolworths,Groceries,Nivea Shower Cream 1L,Health & beauty,8.5,17,50,
+2026-12-16,woolworths--nivea-72h-aerosol-antiperspirant-deodorant-250ml,Woolworths,Groceries,Nivea 72H Aerosol Antiperspirant Deodorant 250mL,Health & beauty,5.25,10.5,50,
+2026-12-16,woolworths--banana-boat-spf50-sunscreen-400g,Woolworths,Groceries,Banana Boat SPF50+ Sunscreen 400g,Health & beauty,15,30,50,
+2026-12-16,woolworths--cancer-council-spf50-kids-sunscreen-spray-300ml,Woolworths,Groceries,Cancer Council SPF50+ Kids Sunscreen Spray 300mL,Health & beauty,14,28,50,
+2026-12-16,woolworths--pantene-pro-v-shampoo-or-conditioner-800-900ml,Woolworths,Groceries,Pantene Pro-V Shampoo or Conditioner 800–900mL,Health & beauty,10.5,21,50,
+2026-12-16,woolworths--sukin-shampoo-or-conditioner-1l,Woolworths,Groceries,Sukin Shampoo or Conditioner 1L,Health & beauty,16,32,50,
+2026-12-16,woolworths--blackmores-fish-oil-1000mg-400-capsules,Woolworths,Groceries,Blackmores Fish Oil 1000mg 400 capsules,Health & beauty,30,60,50,
+2026-12-16,woolworths--blackmores-magnesium-glycinate-tablets-100-pack,Woolworths,Groceries,Blackmores Magnesium Glycinate Tablets 100 pack,Health & beauty,20,40,50,
+2026-12-16,woolworths--oral-b-vitality-pro-electric-toothbrush,Woolworths,Groceries,Oral-B Vitality Pro Electric Toothbrush,Health & beauty,34.5,69,50,
+2026-12-16,woolworths--bonds-boys-trunk-3-pack,Woolworths,Groceries,Bonds Boys' Trunk 3 pack,Clothing,9.5,19,50,
+2026-12-16,aldi--stirling-portable-air-conditioner-2-05kw,ALDI,Groceries,Stirling Portable Air Conditioner 2.05kW,Home,229,,,
+2026-12-16,aldi--adventuridge-multi-purpose-table,ALDI,Groceries,Adventuridge Multi-Purpose Table,Furniture,39.99,,,
+2026-12-16,aldi--intex-headboard-air-mattress,ALDI,Groceries,Intex Headboard Air Mattress,Home,99.99,,,
+2026-12-16,aldi--forresters-roasted-salted-cashews-1kg,ALDI,Groceries,Forresters Roasted & Salted Cashews 1kg,Snacks,16.99,,,
+2026-12-16,aldi--forresters-roasted-salted-pistachios-1kg,ALDI,Groceries,Forresters Roasted & Salted Pistachios 1kg,Snacks,22.99,,,
+2026-12-16,aldi--lyttos-olive-medley-gift-jar-1-6kg,ALDI,Groceries,Lyttos Olive Medley Gift Jar 1.6kg,Pantry,12.99,,,$8.12 a kilo
+2026-12-16,aldi--specially-selected-beef-garlic-parsley-sausages-1kg,ALDI,Groceries,Specially Selected Beef Garlic & Parsley Sausages 1kg,Meat & seafood,13.99,,,
+2026-12-16,aldi--arnott-s-cheeseboard-crackers-250g,ALDI,Groceries,Arnott's Cheeseboard Crackers 250g,Snacks,5.99,,,
+2026-12-16,aldi--mumm-cordon-rouge-nv-champagne-twin-flute-pack-750ml,ALDI,Groceries,Mumm Cordon Rouge NV Champagne Twin Flute Pack 750mL,Liquor,59.99,,,
+2026-12-16,aldi--ambiano-multifunctional-air-fryer,ALDI,Groceries,Ambiano Multifunctional Air Fryer,Home,119,,,
+2026-12-16,aldi--stilosa-espresso-machine,ALDI,Groceries,Stilosa Espresso Machine,Home,99.99,,,
+2026-12-16,aldi--kenwood-multipro-compact-all-in-one-food-processor,ALDI,Groceries,Kenwood MultiPro Compact All-in-One Food Processor,Home,89.99,,,
+2026-12-16,aldi--ambiano-vacuum-food-sealer,ALDI,Groceries,Ambiano Vacuum Food Sealer,Home,19.99,,,
+2026-12-16,aldi--ambiano-ice-cube-maker-1-5l,ALDI,Groceries,Ambiano Ice Cube Maker 1.5L,Home,89.99,,,
+2026-12-16,aldi--havaianas-women-s-or-men-s-thongs,ALDI,Groceries,Havaianas Women's or Men's Thongs,Footwear,11.99,,,
+2026-12-16,aldi--coconut-grove-wooden-lawn-games-large,ALDI,Groceries,Coconut Grove Wooden Lawn Games Large,Sport,39.99,,,Small set $19.99
+2026-12-16,aldi--nivea-sun-ultra-sport-cooling-spf50-sunscreen-trigger-300ml,ALDI,Groceries,Nivea Sun Ultra Sport Cooling SPF50+ Sunscreen Trigger 300mL,Health & beauty,11.99,,,$4 per 100mL
+2026-12-16,aldi--lily-dan-kids-rash-set,ALDI,Groceries,Lily & Dan Kids' Rash Set,Clothing,14.99,,,Infant swimsuit & hat set also $14.99
+2026-12-16,aldi--lambertz-german-holiday-selection-500g,ALDI,Groceries,Lambertz German Holiday Selection 500g,Snacks,16.99,,,
+2026-12-16,aldi--toffifee-3-pack-375g,ALDI,Groceries,Toffifee 3 pack 375g,Snacks,9.99,,,
+2026-12-16,aldi--duca-riserva-handwrapped-panettone-1kg,ALDI,Groceries,Duca Riserva Handwrapped Panettone 1kg,Snacks,19.99,,,Mantovani tin panettone 1kg $24.99
+2026-12-16,aldi--cadbury-favourites-470g,ALDI,Groceries,Cadbury Favourites 470g,Snacks,11.99,,,Half price at Coles this week for $10
+2026-12-16,aldi--the-happy-nut-honey-roasted-mixed-nuts-gift-tin-600g,ALDI,Groceries,The Happy Nut Honey Roasted Mixed Nuts Gift Tin 600g,Snacks,9.99,,,$16.65 a kilo
+2026-12-16,aldi--perfecto-marinated-butter-chicken-tenderloins-800g,ALDI,Groceries,Perfecto Marinated Butter Chicken Tenderloins 800g,Meat & seafood,11.99,,,RSPCA Approved · $14.99 a kilo
+2026-12-16,aldi--ready-set-cook-rspca-approved-chicken-patties-500g,ALDI,Groceries,"Ready, Set…Cook! RSPCA Approved Chicken Patties 500g",Meat & seafood,5.49,,,$10.98 a kilo
+2026-12-16,aldi--bruemar-porchetta-loin-approx-1-4kg,ALDI,Groceries,Bruemar Porchetta Loin approx 1.4kg,Meat & seafood,25.19,,,$17.99 a kilo
+2026-12-16,aldi--mattel-aldi-exclusive-barbie-doll,ALDI,Groceries,Mattel ALDI Exclusive Barbie Doll,Kids & toys,19.99,,,
+2026-12-16,aldi--goliath-kids-board-games,ALDI,Groceries,Goliath Kids Board Games,Kids & toys,17.99,,,
+2026-12-16,aldi--spirograph-set,ALDI,Groceries,Spirograph Set,Kids & toys,16.99,,,
+2026-12-16,aldi--findon-foam-construction-bricks,ALDI,Groceries,Findon Foam Construction Bricks,Kids & toys,29.99,,,
+2026-12-16,aldi--power-force-aluminium-foil-150m,ALDI,Groceries,Power Force Aluminium Foil 150m,Household,15.99,,,11c a metre
+2026-12-16,aldi--power-force-baking-paper-90m,ALDI,Groceries,Power Force Baking Paper 90m,Household,8.99,,,10c a metre
+2026-12-16,aldi--power-force-cling-wrap-600m,ALDI,Groceries,Power Force Cling Wrap 600m,Household,11.99,,,2c a metre
+2026-12-16,aldi--fairy-dishwasher-tablets-lemon-40-pack,ALDI,Groceries,Fairy Dishwasher Tablets Lemon 40 pack,Household,19.99,,,50c a tablet
+2026-12-16,aldi--palmolive-dishwashing-liquid-black-cherry-1-3l,ALDI,Groceries,Palmolive Dishwashing Liquid Black Cherry 1.3L,Household,5.49,,,42c per 100mL
+2026-12-16,aldi--bauhn-active-noise-cancelling-wireless-headphones,ALDI,Groceries,Bauhn Active Noise Cancelling Wireless Headphones,Electronics,39.99,,,
+2026-12-16,aldi--bauhn-15-6-smart-digital-calendar,ALDI,Groceries,"Bauhn 15.6"" Smart Digital Calendar",Electronics,169,,,
+2026-12-16,aldi--crofton-smashed-burger-kit,ALDI,Groceries,Crofton Smashed Burger Kit,Home,29.99,,,
+2026-12-16,aldi--belavi-rocking-garden-chair,ALDI,Groceries,Belavi Rocking Garden Chair,Furniture,129,,,
+2026-12-16,aldi--sandy-cape-australian-cotton-beach-towel-1-0m-x-1-8m,ALDI,Groceries,Sandy Cape Australian Cotton Beach Towel 1.0m x 1.8m,Home,22.99,,,
+2026-12-16,costco--adidas-originals-project-two-strap-watch,Costco,Groceries,adidas Originals Project Two Strap Watch,Clothing,49.97,,,
+2026-12-16,costco--thermoflask-insulated-bottle-950ml-2-pack,Costco,Groceries,ThermoFlask Insulated Bottle 950mL 2 pack,Home,27,,,$37.99 delivered
+2026-12-16,costco--roborock-qrevo-c-pro-robot-vacuum,Costco,Groceries,Roborock Qrevo C Pro Robot Vacuum,Home,599.99,,,Down from $699.99 in October · membership required
+2026-12-16,costco--supagas-swap-n-go-8-5kg-gas-bottle,Costco,Groceries,Supagas Swap n Go 8.5kg Gas Bottle,Tools & garden,26.99,,,"Spotted at Costco Adelaide on 10 Nov · a swap, not a refill · membership required"
+2026-12-16,costco--mophie-powerstation-go-rugged-compact-jump-starter,Costco,Groceries,mophie Powerstation Go Rugged Compact Jump Starter,Tools & garden,69.99,119.99,42,
+2026-12-16,costco--olympia-folding-shopping-cart,Costco,Groceries,Olympia Folding Shopping Cart,Home,29.99,64.99,54,
+2026-12-16,costco--narwal-freo-z10-robot-vacuum-mop,Costco,Groceries,Narwal Freo Z10 Robot Vacuum & Mop,Home,579.99,999.99,42,Day 6 deal · membership required
+2026-12-16,costco--hisense-634l-pureflat-french-door-fridge-hrfd634bw,Costco,Groceries,Hisense 634L PureFlat French Door Fridge HRFD634BW,Home,1399.99,,,Delivered · membership required
+2026-12-16,costco--sony-wh-1000xm4-noise-cancelling-headphones,Costco,Groceries,Sony WH-1000XM4 Noise Cancelling Headphones,Electronics,289.99,,,Membership required
+2026-12-16,costco--apple-macbook-air-13-m5-16gb-512gb,Costco,Groceries,"Apple MacBook Air 13"" M5 16GB/512GB",Electronics,1799.99,,,Starlight · membership required
+2026-12-16,costco--grand-theft-auto-vi-ps5,Costco,Groceries,Grand Theft Auto VI (PS5),Gaming,114.99,,,
+2026-12-16,costco--breville-barista-express-bes875-stainless-steel,Costco,Groceries,Breville Barista Express BES875 Stainless Steel,Home,549.99,,,
+2026-12-16,costco--dyson-r1-nurovi-dry-robot-vacuum,Costco,Groceries,Dyson r1 Nurovi Dry Robot Vacuum,Home,549.99,899.99,39,Day 2 deal · membership required
+2026-12-16,costco--bestway-steel-pro-max-above-ground-pool-set-3-96m-x-76cm,Costco,Groceries,Bestway Steel Pro Max Above Ground Pool Set 3.96m x 76cm,Sport,199.99,349.99,43,Day 2 deal · membership required
+2026-12-16,costco--rubbermaid-3-step-aluminium-stool,Costco,Groceries,Rubbermaid 3 Step Aluminium Stool,Home,49.99,89.99,44,Day 2 deal · membership required
+2026-12-16,costco--roughneck-e-z-read-tape-measure-3-piece-set,Costco,Groceries,Roughneck E-Z Read Tape Measure 3 Piece Set,Tools & garden,11.99,26.99,56,Day 2 deal · membership required
+2026-12-16,costco--kitchenaid-salad-spinner,Costco,Groceries,KitchenAid Salad Spinner,Home,24.99,39.99,38,Day 2 deal · membership required
+2026-12-16,costco--dewalt-50-piece-socket-set,Costco,Groceries,DeWalt 50 Piece Socket Set,Tools & garden,39.98,59.98,33,Day 2 deal · membership required
+2026-12-16,costco--tommy-bahama-inflatable-water-hammock-2-44m,Costco,Groceries,Tommy Bahama Inflatable Water Hammock 2.44m,Sport,99.99,299.99,67,Day 3 deal · membership required
+2026-12-16,costco--richelieu-household-anchor-and-hardware-kit-700-piece,Costco,Groceries,Richelieu Household Anchor and Hardware Kit 700 Piece,Tools & garden,19.99,39.99,50,Day 3 deal · membership required
+2026-12-16,costco--tcl-75-c6l-qd-mini-led-google-tv,Costco,Groceries,"TCL 75"" C6L QD-Mini LED Google TV",Electronics,1299.99,1899.99,32,Day 3 deal · membership required
+2026-12-16,costco--miele-guard-s1-junior-bagged-cylinder-vacuum,Costco,Groceries,Miele Guard S1 Junior Bagged Cylinder Vacuum,Home,269.99,389.99,31,Day 3 deal · Terra Red · membership required
+2026-12-16,costco--surf-professional-laundry-powder-rose-fresh-9kg,Costco,Groceries,Surf Professional Laundry Powder Rose Fresh 9kg,Household,27.99,34.99,20,"150 washes, about 19c a wash · membership required"
+2026-12-16,costco--bestway-hydro-force-adventure-elite-x4-raft-set,Costco,Groceries,Bestway Hydro Force Adventure Elite X4 Raft Set,Sport,99.99,249.99,60,Day 4 deal · membership required
+2026-12-16,costco--igloo-maxcold-58l-wheeled-cooler,Costco,Groceries,Igloo Maxcold 58L Wheeled Cooler,Sport,99.99,149.99,33,Day 4 deal · membership required
+2026-12-16,costco--de-longhi-eletta-explore-automatic-coffee-machine-ecam45055g,Costco,Groceries,De'Longhi Eletta Explore Automatic Coffee Machine ECAM45055G,Home,899.99,1299.99,31,Day 5 deal · membership required
+2026-12-16,costco--toolmaster-hand-truck-trolley,Costco,Groceries,Toolmaster Hand Truck Trolley,Tools & garden,49.99,79.99,38,Day 5 deal · membership required
+2026-12-16,costco--caterpillar-46cm-high-velocity-outdoor-pedestal-fan,Costco,Groceries,Caterpillar 46cm High Velocity Outdoor Pedestal Fan,Home,149.99,249.99,40,Day 6 deal · membership required
+2026-12-16,costco--philips-sonicare-3100-electric-toothbrush-2-pack,Costco,Groceries,Philips Sonicare 3100 Electric Toothbrush 2 pack,Health & beauty,99.99,149.99,33,Day 6 deal · black & white bundle · membership required
+2026-12-16,costco--dyson-v16-piston-animal-submarine-vacuum,Costco,Groceries,Dyson V16 Piston Animal Submarine Vacuum,Home,1049.98,1549.99,32,Day 6 deal · membership required
+2026-12-16,costco--cuckoo-ih-rice-cooker,Costco,Groceries,Cuckoo IH Rice Cooker,Home,439.99,549.99,20,Day 8 deal · membership required
+2026-12-16,costco--roborock-saros-20-robot-vacuum-black,Costco,Groceries,Roborock Saros 20 Robot Vacuum (black),Home,1679.98,2799.98,40,Day 9 deal · membership required
+2026-12-16,costco--narwal-s30-wet-dry-vacuum-and-mop,Costco,Groceries,Narwal S30 Wet & Dry Vacuum and Mop,Home,249.99,499.99,50,Day 9 deal · membership required
+2026-12-16,costco--tcl-55-c6l-qd-mini-led-144hz-4k-google-tv,Costco,Groceries,"TCL 55"" C6L QD-Mini LED 144Hz 4K Google TV",Electronics,849.99,1299.99,35,Day 9 deal · membership required
+2026-12-16,costco--essteele-nonstick-grill-plate-large-42x27cm,Costco,Groceries,Essteele Nonstick Grill Plate Large 42x27cm,Home,49.99,89.99,44,Day 9 deal · membership required
+2026-12-16,costco--logitech-mx-keys-s-combo-wireless-keyboard-mouse-graphite,Costco,Groceries,Logitech MX Keys S Combo Wireless Keyboard & Mouse (Graphite),Electronics,189.98,249.99,24,Day 10 deal · with MX Master 3S mouse and palm rest · membership required
+2026-12-16,costco--dyson-cool-purifying-tower-fan-tp07-black,Costco,Groceries,Dyson Cool Purifying Tower Fan TP07 (black),Home,499.99,899.99,44,Day 10 deal · membership required
+2026-12-16,costco--ring-battery-video-doorbell-2k-plus-with-chime-plus,Costco,Groceries,Ring Battery Video Doorbell 2K Plus with Chime Plus,Electronics,189.99,289.99,34,Day 10 deal · quick-release battery pack included · membership required
+2026-12-16,costco--pyrex-simply-store-round-storage-set-4-pieces,Costco,Groceries,Pyrex Simply Store Round Storage Set 4 pieces,Home,19.99,29.99,33,Day 10 deal · membership required
+2026-12-16,costco--eko-47l-step-bin,Costco,Groceries,EKO 47L Step Bin,Home,79.99,109.99,27,Day 10 deal · membership required
+2026-12-16,costco--dreame-mf10-bladeless-fan,Costco,Groceries,Dreame MF10 Bladeless Fan,Home,199.99,249.99,20,Day 11 deal · membership required
+2026-12-16,costco--narwal-flow-robot-vacuum-mop,Costco,Groceries,Narwal Flow Robot Vacuum & Mop,Home,999.99,1899.99,47,Day 12 deal · membership required
+2026-12-16,costco--lg-ultragear-gx7-27-240hz-oled-qhd-gaming-monitor,Costco,Groceries,"LG UltraGear GX7 27"" 240Hz OLED QHD Gaming Monitor",Electronics,399.99,,,Membership required
+2026-12-16,costco--apple-watch-ultra-2-gps-cellular-49mm-black-titanium,Costco,Groceries,Apple Watch Ultra 2 GPS + Cellular 49mm (Black Titanium),Electronics,999.99,,,Membership required
+2026-12-16,nike--nike-free-metcon-7-women-s,Nike,Shoes & sportswear,Nike Free Metcon 7 Women's,Footwear,152,190,20,
+2026-12-16,nike--nike-vomero-18-se-men-s-road-running-shoes,Nike,Shoes & sportswear,Nike Vomero 18 SE Men's Road Running Shoes,Footwear,161,230,30,
+2026-12-16,nike--air-jordan-1-low-women-s-shoes,Nike,Shoes & sportswear,Air Jordan 1 Low Women's Shoes,Footwear,112,160,30,
+2026-12-16,nike--nike-structure-26-women-s-road-running-shoes,Nike,Shoes & sportswear,Nike Structure 26 Women's Road Running Shoes,Footwear,176,220,20,
+2026-12-16,nike--nike-air-force-1-07-lv8-women-s-shoes,Nike,Shoes & sportswear,Nike Air Force 1 '07 LV8 Women's Shoes,Footwear,140,200,30,
+2026-12-16,nike--nike-air-max-phoenix-older-kids-shoes,Nike,Shoes & sportswear,Nike Air Max Phoenix Older Kids' Shoes,Footwear,119,170,30,
+2026-12-16,nike--nike-vomero-plus-men-s-road-running-shoes,Nike,Shoes & sportswear,Nike Vomero Plus Men's Road Running Shoes,Footwear,208,260,20,
+2026-12-16,nike--nike-sportswear-premium-essentials-men-s-t-shirt,Nike,Shoes & sportswear,Nike Sportswear Premium Essentials Men's T-Shirt,Clothing,42,60,30,
+2026-12-16,nike--nike-pro-365-women-s-13cm-shorts-plus-size,Nike,Shoes & sportswear,Nike Pro 365 Women's 13cm Shorts (plus size),Clothing,31.5,45,30,
+2026-12-16,adidas--adizero-evo-sl-shoes-men-s,adidas,Shoes & sportswear,Adizero EVO SL Shoes Men's,Footwear,120,240,50,
+2026-12-16,adidas--galaxy-7-men-s-running-shoes,adidas,Shoes & sportswear,Galaxy 7 Men's Running Shoes,Footwear,50,100,50,
+2026-12-16,adidas--galaxy-7-women-s-running-shoes,adidas,Shoes & sportswear,Galaxy 7 Women's Running Shoes,Footwear,50,100,50,
+2026-12-16,adidas--samba-og-shoes-white,adidas,Shoes & sportswear,Samba OG Shoes (white),Footwear,90,180,50,
+2026-12-16,adidas--handball-spezial-shoes-blue,adidas,Shoes & sportswear,Handball Spezial Shoes (blue),Footwear,90,180,50,
+2026-12-16,adidas--campus-00s-shoes-men-s,adidas,Shoes & sportswear,Campus 00s Shoes Men's,Footwear,85,170,50,
+2026-12-16,adidas--barreda-mary-jane-shoes-women-s,adidas,Shoes & sportswear,Barreda Mary Jane Shoes Women's,Footwear,60,120,50,
+2026-12-16,adidas--stadt-shoes-men-s,adidas,Shoes & sportswear,Stadt Shoes Men's,Footwear,70,140,50,
+2026-12-16,adidas--adilette-lite-slides,adidas,Shoes & sportswear,Adilette Lite Slides,Footwear,25,50,50,
+2026-12-16,myer--dyson-wash-g1-2-in-1-hard-floor-cleaner,Myer,Department stores,Dyson Wash G1 2-in-1 Hard Floor Cleaner,Home,399,999,60,
+2026-12-16,myer--scanpan-impact-3-piece-cookset-stainless-steel,Myer,Department stores,Scanpan Impact 3-Piece Cookset Stainless Steel,Home,229,579,60,Lowest price tracked by Click Frenzy
+2026-12-16,myer--kitchenaid-large-stoneware-baker,Myer,Department stores,KitchenAid Large Stoneware Baker,Home,15,,,$9.95 delivery under $99
+2026-12-16,myer--theragun-sense-2-0-massage-gun,Myer,Department stores,Theragun Sense 2.0 Massage Gun,Health & beauty,299,,,
+2026-12-16,myer--myer-2026-christmas-charity-bear-40cm,Myer,Department stores,Myer 2026 Christmas Charity Bear 40cm,Kids & toys,15,34.99,57,$9.95 delivery under $99
+2026-12-16,myer--personalised-kit-kat-box-146g,Myer,Department stores,Personalised Kit Kat Box 146g,Snacks,5,,,Add a name to the box · a cheap stocking filler
+2026-12-16,kmart--women-s-backstrap-clogs,Kmart,Department stores,Women's Backstrap Clogs,Footwear,3,15,80,
+2026-12-16,kmart--greenlife-6-piece-ceramic-coated-bakeware-set,Kmart,Department stores,GreenLife 6-Piece Ceramic-Coated Bakeware Set,Home,49,79,38,
+2026-12-16,kmart--collapsible-pop-up-clothes-airer,Kmart,Department stores,Collapsible Pop Up Clothes Airer,Home,15,39,62,Also at Target
+2026-12-16,kmart--carbon-fibre-badminton-racket-case,Kmart,Department stores,Carbon Fibre Badminton Racket + Case,Sport,29,,,
+2026-12-16,kmart--anko-shave-trim-set-ad-320r,Kmart,Department stores,anko Shave & Trim Set AD-320R,Health & beauty,29,,,
+2026-12-16,kmart--dad-cap,Kmart,Department stores,Dad Cap,Clothing,3,,,
+2026-12-16,kmart--set-of-3-cleaning-brushes,Kmart,Department stores,Set of 3 Cleaning Brushes,Household,1,1.5,33,
+2026-12-16,kmart--4-piece-cleaning-tool-set,Kmart,Department stores,4-Piece Cleaning Tool Set,Household,2,,,
+2026-12-16,kmart--fruit-cloth-set-12-piece,Kmart,Department stores,Fruit Cloth Set 12 piece,Household,3,,,
+2026-12-16,kmart--lego-star-wars-boba-fett-75455-or-imperial-remnant-at-at-75454,Kmart,Department stores,LEGO Star Wars Boba Fett 75455 or Imperial Remnant AT-AT 75454,Kids & toys,179,,,Same price for each set
+2026-12-16,kmart--he-man-and-the-masters-of-the-universe-action-figures,Kmart,Department stores,He-Man and the Masters of the Universe Action Figures,Kids & toys,10,,,$10 each · cartoon-style figures
+2026-12-16,kmart--roborock-h60-hub-ultra-cordless-vacuum-with-auto-empty-dock,Kmart,Department stores,Roborock H60 Hub Ultra Cordless Vacuum with Auto-Empty Dock,Home,279,,,
+2026-12-16,kmart--philips-air-fryer-2000-series-6-2l,Kmart,Department stores,Philips Air Fryer 2000 Series 6.2L,Home,79,,,
+2026-12-16,kmart--ninja-creami-7-in-1-ice-cream-maker-nc302,Kmart,Department stores,Ninja CREAMi 7-in-1 Ice Cream Maker NC302,Home,199,,,
+2026-12-16,kmart--dreame-a9-max-cordless-stick-vacuum,Kmart,Department stores,Dreame A9 Max Cordless Stick Vacuum,Home,99,,,
+2026-12-16,kmart--anko-retro-blender-1-75l,Kmart,Department stores,Anko Retro Blender 1.75L,Home,19,,,
+2026-12-16,kmart--the-pink-stuff-miracle-scrubber-kit,Kmart,Department stores,The Pink Stuff Miracle Scrubber Kit,Household,18,,,
+2026-12-16,kmart--compact-espresso-machine,Kmart,Department stores,Compact Espresso Machine,Home,59,79,25,Burr coffee grinder $49
+2026-12-16,kmart--air-x-gps-drone-combo-set,Kmart,Department stores,Air-X GPS Drone Combo Set,Electronics,89,,,"Beginner GPS drone with return-to-home, 2 batteries and a storage box"
+2026-12-16,kmart--hot-wheels-basic-car-assorted,Kmart,Department stores,Hot Wheels Basic Car (assorted),Kids & toys,1,2,50,A cheap stocking filler
+2026-12-16,kmart--philips-1000-series-air-fryer-4-2l,Kmart,Department stores,Philips 1000 Series Air Fryer 4.2L,Home,49,,,
+2026-12-16,kmart--samsung-galaxy-buds4-pro,Kmart,Department stores,Samsung Galaxy Buds4 Pro,Electronics,179,,,Galaxy Watch8 40mm LTE also $229
+2026-12-16,kmart--dyson-cyclone-v10-stick-vacuum,Kmart,Department stores,Dyson Cyclone V10 Stick Vacuum,Home,399,,,
+2026-12-16,kmart--nintendo-switch-2-console,Kmart,Department stores,Nintendo Switch 2 Console,Gaming,679,,,Console only · the Mario Kart World bundle is $699 at JB Hi-Fi
+2026-12-16,kmart--nutribullet-900w-essential-set,Kmart,Department stores,NutriBullet 900W Essential Set,Home,59,99,40,
+2026-12-16,kmart--cat-snuggle-bed-cloud,Kmart,Department stores,Cat Snuggle Bed Cloud,Pet,5,22,77,
+2026-12-16,kmart--urbanworx-20v-cordless-blower-kit,Kmart,Department stores,Urbanworx 20V Cordless Blower Kit,Tools & garden,39,,,
+2026-12-16,kmart--lego-speed-champions-audi-revolut-f1-team-r26-race-car-77259,Kmart,Department stores,LEGO Speed Champions Audi Revolut F1 Team R26 Race Car 77259,Kids & toys,23,,,More LEGO sets in the same sale
+2026-12-16,kmart--vtech-first-steps-baby-walker-sort-discover-activity-wagon-bundle,Kmart,Department stores,VTech First Steps Baby Walker & Sort & Discover Activity Wagon Bundle,Baby,59,,,
+2026-12-16,target--jinxo-board-game,Target,Department stores,JinxO Board Game,Kids & toys,39,,,
+2026-12-16,target--nintendo-talking-flower,Target,Department stores,Nintendo Talking Flower,Gaming,25,,,Down from $29 last week
+2026-12-16,target--anko-mini-digital-camera-black,Target,Department stores,Anko Mini Digital Camera (black),Electronics,10,,,"Keychain-size camera, a popular stocking filler"
+2026-12-16,target--pikmin-4-dandori-academy-switch-2,Target,Department stores,Pikmin 4 + Dandori Academy (Switch 2),Gaming,79,,,$69 with Target's $10 newsletter voucher
+2026-12-16,target--nintendo-switch-2-camera,Target,Department stores,Nintendo Switch 2 Camera,Gaming,19,,,Lowest price seen; was $25 in earlier deals
+2026-12-16,target--little-tikes-4-in-1-trike,Target,Department stores,Little Tikes 4-in-1 Trike,Kids & toys,54,199,73,Pink or teal
+2026-12-16,target--hot-wheels-the-hot-ones-cars-assorted,Target,Department stores,Hot Wheels The Hot Ones Cars (assorted),Kids & toys,3,6,50,
+2026-12-16,target--piglet-tigger-or-winnie-the-pooh-20-inch-plush,Target,Department stores,"Piglet, Tigger or Winnie the Pooh 20 Inch Plush",Kids & toys,19,38,50,
+2026-12-16,big-w--lego-77078-fortnite-mecha-team-leader,BIG W,Department stores,LEGO 77078 Fortnite Mecha Team Leader,Kids & toys,161,269,40,
+2026-12-16,big-w--skip-hop-silver-lining-cloud-activity-gym,BIG W,Department stores,Skip Hop Silver Lining Cloud Activity Gym,Baby,149,199,25,
+2026-12-16,big-w--kids-picture-books-various,BIG W,Department stores,Kids' Picture Books (various),Kids & toys,1.75,,,Selected titles
+2026-12-16,big-w--quilton-3-ply-toilet-tissue-48-rolls,BIG W,Department stores,Quilton 3-Ply Toilet Tissue 48 rolls,Household,20,23,13,42c a roll · The Reject Shop has 36 rolls for $19
+2026-12-16,big-w--final-fantasy-resonance-ps5,BIG W,Department stores,Final Fantasy Resonance (PS5),Gaming,69,,,
+2026-12-16,big-w--cadbury-favourites-489g-monopoly-edition,BIG W,Department stores,Cadbury Favourites 489g (Monopoly Edition),Snacks,12,,,Same price at Coles
+2026-12-16,big-w--poke-mon-go-plus,BIG W,Department stores,Pokémon GO Plus +,Gaming,69,,,
+2026-12-16,big-w--lego-editions-43018-lionel-messi-celebration,BIG W,Department stores,LEGO Editions 43018 Lionel Messi Celebration,Kids & toys,60,239,75,"Free delivery to metro areas, click & collect or in-store · 1,427 pieces"
+2026-12-16,big-w--somersault-rotating-craft-tray,BIG W,Department stores,Somersault Rotating Craft Tray,Kids & toys,4,16,75,Free click & collect or in-store
+2026-12-16,big-w--star-wars-9-millennium-falcon,BIG W,Department stores,"Star Wars 9"" Millennium Falcon",Kids & toys,20,,,Mandalorian & Grogu interactive Action Buddy $22.25
+2026-12-16,big-w--lavazza-a-modo-mio-tiny-coffee-machine-64-capsules,BIG W,Department stores,Lavazza A Modo Mio Tiny Coffee Machine + 64 Capsules,Home,39,,,Delivery free on $59+ metro orders
+2026-12-16,big-w--nintendo-switch-2-sports-resort-bundle,BIG W,Department stores,Nintendo Switch 2 Sports Resort Bundle,Gaming,739,,,Officeworks will Price Beat it to $702.05
+2026-12-16,big-w--shark-powerpro-cordless-stick-vacuum-iz370h,BIG W,Department stores,Shark PowerPro Cordless Stick Vacuum IZ370H,Home,199,,,Was $274 at BIG W in October
+2026-12-16,big-w--breville-nespresso-essenza-mini-coffee-machine,BIG W,Department stores,Breville Nespresso Essenza Mini Coffee Machine,Home,94,,,
+2026-12-16,big-w--laser-infinity-bluetooth-headphones,BIG W,Department stores,Laser Infinity Bluetooth Headphones,Electronics,14,29.95,53,
+2026-12-16,big-w--bluey-s-happy-snaps-switch-2,BIG W,Department stores,Bluey's Happy Snaps (Switch 2),Gaming,29,,,Deluxe Edition is $29 at Amazon too
+2026-12-16,big-w--lego-city-dump-truck-front-end-loader-60494,BIG W,Department stores,LEGO City Dump Truck & Front End Loader 60494,Kids & toys,99,,,Lowest price seen for this set
+2026-12-16,jb-hi-fi--blaupunkt-55-4k-uhd-smart-tv,JB Hi-Fi,"Home, hardware & tech","Blaupunkt 55"" 4K UHD Smart TV",Electronics,399,,,
+2026-12-16,jb-hi-fi--tcl-98-p7k-4k-qled-google-tv,JB Hi-Fi,"Home, hardware & tech","TCL 98"" P7K 4K QLED Google TV",Electronics,2488,,,
+2026-12-16,jb-hi-fi--jbl-tune-520bt-on-ear-headphones,JB Hi-Fi,"Home, hardware & tech",JBL Tune 520BT On-Ear Headphones,Electronics,39.95,,,
+2026-12-16,jb-hi-fi--helldivers-2-ps5,JB Hi-Fi,"Home, hardware & tech",Helldivers 2 (PS5),Gaming,24,,,
+2026-12-16,jb-hi-fi--battlefield-6-ps5-xbox-series-x,JB Hi-Fi,"Home, hardware & tech",Battlefield 6 (PS5 / Xbox Series X),Gaming,39,,,
+2026-12-16,jb-hi-fi--lenovo-legion-tab-8-8-12gb-256gb,JB Hi-Fi,"Home, hardware & tech","Lenovo Legion Tab 8.8"" 12GB/256GB",Electronics,499,,,
+2026-12-16,jb-hi-fi--philips-evnia-34-wqhd-180hz-gaming-monitor,JB Hi-Fi,"Home, hardware & tech","Philips Evnia 34"" WQHD 180Hz Gaming Monitor",Electronics,275,,,
+2026-12-16,jb-hi-fi--amazon-echo-dot-max-2-pack,JB Hi-Fi,"Home, hardware & tech",Amazon Echo Dot Max 2 pack,Electronics,229,458,50,"$114.50 each, down from $229 · discount applies in the cart with 2 added"
+2026-12-16,jb-hi-fi--mova-s70-pro-roller-robot-vacuum-mop,JB Hi-Fi,"Home, hardware & tech",MOVA S70 Pro Roller Robot Vacuum & Mop,Home,986,,,"Previous low was $1,097 a few weeks ago"
+2026-12-16,jb-hi-fi--blink-outdoor-4-security-camera-5-pack,JB Hi-Fi,"Home, hardware & tech",Blink Outdoor 4 Security Camera 5 pack,Electronics,95,,,$19 a camera
+2026-12-16,jb-hi-fi--roborock-qrevo-2-breeze-robot-vacuum,JB Hi-Fi,"Home, hardware & tech",Roborock Qrevo 2 Breeze Robot Vacuum,Home,475.2,,,JB Perks price (free to join) · was $594 last week
+2026-12-16,jb-hi-fi--ring-outdoor-security-camera-plus-2k-plug-in-black,JB Hi-Fi,"Home, hardware & tech",Ring Outdoor Security Camera Plus 2K Plug-In (black),Electronics,49,,,
+2026-12-16,jb-hi-fi--samsung-55-s90h-oled-4k-smart-tv-2026,JB Hi-Fi,"Home, hardware & tech","Samsung 55"" S90H OLED 4K Smart TV (2026)",Electronics,1895,,,
+2026-12-16,jb-hi-fi--garmin-vivoactive-5-smart-watch,JB Hi-Fi,"Home, hardware & tech",Garmin Vivoactive 5 Smart Watch,Electronics,248,,,
+2026-12-16,jb-hi-fi--shokz-openrun-open-ear-headphones,JB Hi-Fi,"Home, hardware & tech",Shokz OpenRun Open-Ear Headphones,Electronics,129,,,
+2026-12-16,jb-hi-fi--amazon-fire-tv-stick-4k-select,JB Hi-Fi,"Home, hardware & tech",Amazon Fire TV Stick 4K Select,Electronics,39,,,2025 model · was $59 at Officeworks last month
+2026-12-16,jb-hi-fi--sonos-ace-noise-cancelling-headphones,JB Hi-Fi,"Home, hardware & tech",Sonos Ace Noise Cancelling Headphones,Electronics,299,,,First time under $300 · The Good Guys may Price Check it to $294
+2026-12-16,jb-hi-fi--breville-barista-touch-impress-bes881-noir-black,JB Hi-Fi,"Home, hardware & tech",Breville Barista Touch Impress BES881 (Noir Black),Home,1488,,,Same price delivered at Amazon
+2026-12-16,jb-hi-fi--motorola-moto-g86-power-128gb,JB Hi-Fi,"Home, hardware & tech",Motorola moto g86 Power 128GB,Phone & SIM,299,,,
+2026-12-16,jb-hi-fi--samsung-galaxy-s25-ultra-256gb,JB Hi-Fi,"Home, hardware & tech",Samsung Galaxy S25 Ultra 256GB,Phone & SIM,1387,2137,35,"$750 off · Kogan has it for $1,399"
+2026-12-16,jb-hi-fi--motorola-edge-60-fusion-5g-256gb,JB Hi-Fi,"Home, hardware & tech",Motorola Edge 60 Fusion 5G 256GB,Phone & SIM,399,,,12GB RAM · Slipstream colour
+2026-12-16,jb-hi-fi--lg-48-b6-oled-4k-smart-tv,JB Hi-Fi,"Home, hardware & tech","LG 48"" B6 OLED 4K Smart TV",Electronics,1030.4,,,JB Perks price (free to join)
+2026-12-16,jb-hi-fi--tcl-75-p8ls-qd-mini-led-4k-google-tv-2026,JB Hi-Fi,"Home, hardware & tech","TCL 75"" P8LS QD Mini-LED 4K Google TV (2026)",Electronics,957.6,,,JB Perks price (free to join)
+2026-12-16,jb-hi-fi--marley-roots-bluetooth-speaker-black,JB Hi-Fi,"Home, hardware & tech",Marley Roots Bluetooth Speaker (black),Electronics,29,59,51,
+2026-12-16,jb-hi-fi--samsung-galaxy-ring,JB Hi-Fi,"Home, hardware & tech",Samsung Galaxy Ring,Electronics,299,,,
+2026-12-16,jb-hi-fi--rooftops-alleys-the-parkour-game-dual-pack-edition-switch,JB Hi-Fi,"Home, hardware & tech",Rooftops & Alleys: The Parkour Game Dual Pack Edition (Switch),Gaming,19,58,67,
+2026-12-16,jb-hi-fi--dreame-aqua10-roller-ae-robot-vacuum,JB Hi-Fi,"Home, hardware & tech",Dreame Aqua10 Roller AE Robot Vacuum,Home,959,2399,60,Was-price is the RRP
+2026-12-16,jb-hi-fi--poke-mon-pokopia-switch-2,JB Hi-Fi,"Home, hardware & tech",Pokémon Pokopia (Switch 2),Gaming,79,,,
+2026-12-16,jb-hi-fi--google-pixel-10-pro-fold-256gb,JB Hi-Fi,"Home, hardware & tech",Google Pixel 10 Pro Fold 256GB,Phone & SIM,1497,,,"512GB $1697, 1TB $2047 · Harvey Norman had the 256GB at $1597 last week"
+2026-12-16,uniqlo--men-s-pufftech-parka,Uniqlo,Clothes & fashion,Men's PUFFTECH Parka,Clothing,59.9,99.9,40,Free click & collect or $75+ delivery
+2026-12-16,uniqlo--dry-v-neck-t-shirt,Uniqlo,Clothes & fashion,Dry V-Neck T-Shirt,Clothing,7.9,,,"Many colours, up to XXL"
+2026-12-16,uniqlo--unisex-ultra-stretch-sweat-active-shorts,Uniqlo,Clothes & fashion,Unisex Ultra Stretch Sweat & Active Shorts,Clothing,19.9,29.9,33,Free click & collect or $75+ delivery
+2026-12-16,cotton-on-typo--typo-metro-tote-river-gum,Cotton On / Typo,Clothes & fashion,Typo Metro Tote (River Gum),Home,25,59.99,58,
+2026-12-16,cotton-on-typo--typo-cloud-lamp,Cotton On / Typo,Clothes & fashion,Typo Cloud Lamp,Home,30,69.99,57,
+2026-12-16,cotton-on-typo--typo-box-of-socks-stripes,Cotton On / Typo,Clothes & fashion,Typo Box of Socks (stripes),Clothing,20,39.99,50,
+2026-12-16,cotton-on-typo--typo-pro-14-laptop-case,Cotton On / Typo,Clothes & fashion,"Typo Pro 14"" Laptop Case",Home,20,39.99,50,
+2026-12-16,cotton-on-typo--typo-daily-mug,Cotton On / Typo,Clothes & fashion,Typo Daily Mug,Home,3,9.99,70,
+2026-12-16,bunnings--charbroil-outdoor-air-fryer,Bunnings,"Home, hardware & tech",Charbroil Outdoor Air Fryer,Tools & garden,99,195,49,
+2026-12-16,bunnings--dewalt-18v-xr-brushless-line-trimmer-5-0ah-kit,Bunnings,"Home, hardware & tech",DeWALT 18V XR Brushless Line Trimmer 5.0Ah Kit,Tools & garden,249,299,17,
+2026-12-16,bunnings--ozito-pxc-36v-brushless-410mm-lawn-mower-kit,Bunnings,"Home, hardware & tech",Ozito PXC 36V Brushless 410mm Lawn Mower Kit,Tools & garden,229,,,
+2026-12-16,bunnings--ozito-pxc-18v-4-0ah-battery-charger-pack,Bunnings,"Home, hardware & tech",Ozito PXC 18V 4.0Ah Battery & Charger Pack,Tools & garden,39.98,,,
+2026-12-16,bunnings--voltx-2400w-2240wh-lifepo4-power-station,Bunnings,"Home, hardware & tech",VoltX 2400W 2240Wh LiFePO4 Power Station,Electronics,1199.2,,,Sold via Bunnings Marketplace
+2026-12-16,bunnings--ryobi-36v-line-trimmer-blower-4ah-kit,Bunnings,"Home, hardware & tech",Ryobi 36V Line Trimmer & Blower 4Ah Kit,Tools & garden,399,,,
+2026-12-16,bunnings--pinnacle-4-tier-heavy-duty-shelving-unit-1830mm,Bunnings,"Home, hardware & tech",Pinnacle 4 Tier Heavy Duty Shelving Unit 1830mm,Tools & garden,199,,,
+2026-12-16,bunnings--ozito-pxc-4-0ah-compact-battery-3-pack,Bunnings,"Home, hardware & tech",Ozito PXC 4.0Ah Compact Battery 3 pack,Tools & garden,129,,,
+2026-12-16,bunnings--fiskars-plant-care-shears-or-pruner-with-holder,Bunnings,"Home, hardware & tech",Fiskars Plant Care Shears or Pruner with Holder,Tools & garden,19.95,39.95,50,
+2026-12-16,bunnings--oklahoma-joe-s-firecraft-barrel-grill,Bunnings,"Home, hardware & tech",Oklahoma Joe's Firecraft Barrel Grill,Tools & garden,299,499,40,
+2026-12-16,bunnings--gasmate-bbq-hood-handle-led-light,Bunnings,"Home, hardware & tech",Gasmate BBQ Hood Handle LED Light,Tools & garden,5,,,
+2026-12-16,bunnings--ryobi-18v-one-4-piece-kit-with-4ah-2ah-batteries,Bunnings,"Home, hardware & tech",Ryobi 18V ONE+ 4-Piece Kit with 4Ah & 2Ah Batteries,Tools & garden,249,,,
+2026-12-16,bunnings--ryobi-18v-one-twin-4ah-2ah-battery-charger-kit,Bunnings,"Home, hardware & tech",Ryobi 18V ONE+ Twin 4Ah + 2Ah Battery & Charger Kit,Tools & garden,149,,,
+2026-12-16,bunnings--ryobi-18v-one-random-orbital-sander-tool-only-with-20-sanding-pads,Bunnings,"Home, hardware & tech",Ryobi 18V ONE+ Random Orbital Sander (tool only) with 20 Sanding Pads,Tools & garden,64.99,,,
+2026-12-16,bunnings--click-memory-maker-mystery-box-camera,Bunnings,"Home, hardware & tech",Click Memory Maker Mystery Box Camera,Kids & toys,24.95,,,"6 designs, picked at random"
+2026-12-16,bunnings--craftright-18cm-mini-tool-box,Bunnings,"Home, hardware & tech",Craftright 18cm Mini Tool Box,Tools & garden,2,,,
+2026-12-16,bunnings--ozito-pxc-18v-brushless-chainsaw-radio-2-5ah-kit,Bunnings,"Home, hardware & tech",Ozito PXC 18V Brushless Chainsaw & Radio 2.5Ah Kit,Tools & garden,199,,,
+2026-12-16,bunnings--ryobi-18v-one-hp-brushless-compact-drill-driver-2ah-kit,Bunnings,"Home, hardware & tech",Ryobi 18V ONE+ HP Brushless Compact Drill Driver 2Ah Kit,Tools & garden,199,,,Plus a $30 Bunnings eGift card
+2026-12-16,bunnings--starlink-mini-kit,Bunnings,"Home, hardware & tech",Starlink Mini Kit,Electronics,197,289,32,Monthly service plan extra
+2026-12-16,bunnings--esatto-8kg-heat-pump-clothes-dryer,Bunnings,"Home, hardware & tech",Esatto 8kg Heat Pump Clothes Dryer,Home,499,,,
+2026-12-16,bunnings--omo-pro-touch-of-comfort-laundry-powder-8kg,Bunnings,"Home, hardware & tech",OMO Pro Touch of Comfort Laundry Powder 8kg,Household,39,,,
+2026-12-16,bunnings--ozito-pxc-18v-brushless-mower-trimmer-blower-kit,Bunnings,"Home, hardware & tech","Ozito PXC 18V Brushless Mower, Trimmer & Blower Kit",Tools & garden,249,,,
+2026-12-16,bunnings--ryobi-18v-one-3-piece-garden-care-kit,Bunnings,"Home, hardware & tech",Ryobi 18V ONE+ 3-Piece Garden Care Kit,Tools & garden,399,,,
+2026-12-16,bunnings--reolink-battery-video-doorbell-2k-with-chime,Bunnings,"Home, hardware & tech",Reolink Battery Video Doorbell 2K with Chime,Electronics,164,,,
+2026-12-16,bunnings--gerni-3100-high-pressure-washer-2030psi,Bunnings,"Home, hardware & tech",Gerni 3100 High Pressure Washer 2030PSI,Tools & garden,99,,,
+2026-12-16,bunnings--mistral-2-in-1-slushie-soft-serve-machine,Bunnings,"Home, hardware & tech",Mistral 2-in-1 Slushie & Soft Serve Machine,Home,98,139,29,
+2026-12-16,bunnings--white-king-power-clean-in-bowl-toilet-cleaner-5-pack,Bunnings,"Home, hardware & tech",White King Power Clean In-Bowl Toilet Cleaner 5 pack,Household,5,11,55,
+2026-12-16,bunnings--click-5000mah-power-bank-usb-c-or-lightning,Bunnings,"Home, hardware & tech",Click 5000mAh Power Bank (USB-C or Lightning),Electronics,6.98,,,Built-in phone stand
+2026-12-16,bunnings--de-longhi-inissia-nespresso-capsule-coffee-machine-white,Bunnings,"Home, hardware & tech",De'Longhi Inissia Nespresso Capsule Coffee Machine (white),Home,109,,,
+2026-12-16,bunnings--ozito-pxc-18v-15l-wet-dry-vacuum-kit,Bunnings,"Home, hardware & tech",Ozito PXC 18V 15L Wet & Dry Vacuum Kit,Tools & garden,49,,,Battery and charger included · down from $99 earlier this week · price may vary by store
+2026-12-16,bunnings--ryobi-18v-one-150mm-circular-saw-4ah-kit,Bunnings,"Home, hardware & tech",Ryobi 18V ONE+ 150mm Circular Saw 4Ah Kit,Tools & garden,99,,,4Ah battery and charger included
+2026-12-16,bunnings--de-longhi-stilosa-manual-pump-or-nespresso-capsule-coffee-machine,Bunnings,"Home, hardware & tech",De'Longhi Stilosa Manual Pump or Nespresso Capsule Coffee Machine,Home,49,,,"Reported in select SA, Victorian and Tasmanian stores · check stock at your local Bunnings"
+2026-12-16,bunnings--jumbuck-5-in-1-foldable-bbq-tool,Bunnings,"Home, hardware & tech",Jumbuck 5-in-1 Foldable BBQ Tool,Tools & garden,5,,,A cheap stocking filler
+2026-12-16,bunnings--campmaster-dualfuel-single-burner-stove,Bunnings,"Home, hardware & tech",Campmaster DualFuel Single Burner Stove,Sport,49,69,29,
+2026-12-16,bunnings--ryobi-18v-one-brushless-33cm-lawn-mower-4ah-kit,Bunnings,"Home, hardware & tech",Ryobi 18V ONE+ Brushless 33cm Lawn Mower 4Ah Kit,Tools & garden,279,,,R18XLMW74 · battery and charger included
+2026-12-16,bunnings--ryobi-36v-hp-brushless-1200psi-pressure-washer-tool-only,Bunnings,"Home, hardware & tech",Ryobi 36V HP Brushless 1200PSI Pressure Washer (tool only),Tools & garden,149,349,57,R36XPWS30 · battery & charger sold separately · plus a $60 Bunnings eGift card when you register it with My RYOBI (bought by 10 Jan)
+2026-12-16,chemist-warehouse--olay-eyes-pro-retinol-eye-treatment-15ml,Chemist Warehouse,Beauty & pharmacy,Olay Eyes Pro-Retinol Eye Treatment 15ml,Health & beauty,18,59.99,70,
+2026-12-16,chemist-warehouse--bvlgari-le-gemme-tygar-eau-de-parfum-60ml,Chemist Warehouse,Beauty & pharmacy,Bvlgari Le Gemme Tygar Eau de Parfum 60ml,Health & beauty,349.99,487,28,
+2026-12-16,chemist-warehouse--burberry-brit-for-her-eau-de-parfum-100ml,Chemist Warehouse,Beauty & pharmacy,Burberry Brit for Her Eau de Parfum 100ml,Health & beauty,69.99,230,70,Clinique Aromatics Elixir 45ml $39.99 (was $108)
+2026-12-16,chemist-warehouse--jean-paul-gaultier-le-male-125ml,Chemist Warehouse,Beauty & pharmacy,Jean Paul Gaultier Le Male 125ml,Health & beauty,79.99,,,
+2026-12-16,chemist-warehouse--jimmy-choo-rose-passion-eau-de-parfum-100ml,Chemist Warehouse,Beauty & pharmacy,Jimmy Choo Rose Passion Eau de Parfum 100ml,Health & beauty,29.99,191,84,Was-price is the RRP
+2026-12-16,harris-scarfe--my-genie-iq500-laser-smart-robotic-vacuum,Harris Scarfe,Department stores,My Genie IQ500 Laser Smart Robotic Vacuum,Home,249,1799.99,86,HS Friends price (free to join)
+2026-12-16,harris-scarfe--smith-nobel-deluxe-digital-slushie-maker,Harris Scarfe,Department stores,Smith + Nobel Deluxe Digital Slushie Maker,Home,179.99,499.99,64,HS Friends price
+2026-12-16,harris-scarfe--shark-cordless-pro-stick-vacuum-ir300,Harris Scarfe,Department stores,Shark Cordless Pro Stick Vacuum IR300,Home,289.99,749.99,61,
+2026-12-16,harris-scarfe--tefal-enhance-6-piece-induction-cookware-set,Harris Scarfe,Department stores,Tefal Enhance 6-Piece Induction Cookware Set,Home,199.99,399.99,50,HS Friends price
+2026-12-16,harris-scarfe--smith-nobel-10l-xl-stainless-air-fryer,Harris Scarfe,Department stores,Smith + Nobel 10L XL Stainless Air Fryer,Home,99.99,249.99,60,HS Friends price
+2026-12-16,harris-scarfe--nordic-portable-ice-maker,Harris Scarfe,Department stores,Nordic Portable Ice Maker,Home,99.99,199.99,50,HS Friends price
+2026-12-16,harris-scarfe--smith-nobel-digital-4-5l-air-fryer,Harris Scarfe,Department stores,Smith + Nobel Digital 4.5L Air Fryer,Home,39,139.99,72,HS Friends price
+2026-12-16,harris-scarfe--dunlopillo-latex-classic-profile-pillow,Harris Scarfe,Department stores,Dunlopillo Latex Classic Profile Pillow,Home,77,179.99,57,HS Friends price
+2026-12-16,harris-scarfe--ninja-double-stack-xl-air-fryer-9-5l,Harris Scarfe,Department stores,Ninja Double Stack XL Air Fryer 9.5L,Home,239,,,Advertised as 60% off · delivered
+2026-12-16,strandbags--laura-jones-scarf-tote-bag,Strandbags,Bags & accessories,Laura Jones Scarf Tote Bag,Bags,39.99,79.99,50,
+2026-12-16,strandbags--laura-jones-embossed-large-clutch-wallet,Strandbags,Bags & accessories,Laura Jones Embossed Large Clutch Wallet,Bags,24.99,34.99,29,Further markdown
+2026-12-16,strandbags--cabrelli-3-compartment-tote-bag,Strandbags,Bags & accessories,Cabrelli 3 Compartment Tote Bag,Bags,29.99,59.99,50,
+2026-12-16,strandbags--guess-matilda-shoulder-bag,Strandbags,Bags & accessories,Guess Matilda Shoulder Bag,Bags,89,149,40,
+2026-12-16,strandbags--antler-urban-light-large-backpack,Strandbags,Bags & accessories,Antler Urban Light Large Backpack,Bags,79,89.4,12,Further markdown
+2026-12-16,strandbags--samsonite-lite-geo-15-6-backpack,Strandbags,Bags & accessories,"Samsonite Lite-Geo 15.6"" Backpack",Bags,99,111,11,
+2026-12-16,strandbags--evity-noosa-travel-tote-bag,Strandbags,Bags & accessories,Evity Noosa Travel Tote Bag,Bags,71.2,89,20,
+2026-12-16,strandbags--colorado-rumi-large-crossbody-bag,Strandbags,Bags & accessories,Colorado Rumi Large Crossbody Bag,Bags,109,199,45,
+2026-12-16,strandbags--cabrelli-crossbody-bag,Strandbags,Bags & accessories,Cabrelli Crossbody Bag,Bags,19,39.99,52,
+2026-12-16,strandbags--antler-icon-collection-tote-backpack,Strandbags,Bags & accessories,Antler Icon Collection Tote Backpack,Bags,117,195,40,
+2026-12-16,guess--guess-levia-mini-satchel-bag-black,Guess,Bags & accessories,Guess Levia Mini Satchel Bag (black),Bags,72,179,60,
+2026-12-16,guess--guess-breana-crossbody-bag-black,Guess,Bags & accessories,Guess Breana Crossbody Bag (black),Bags,83,139,40,
+2026-12-16,guess--guess-francy-camera-crossbody-bag-black,Guess,Bags & accessories,Guess Francy Camera Crossbody Bag (black),Bags,100,199,50,
+2026-12-16,guess--guess-logo-tuana-backpack-black,Guess,Bags & accessories,Guess Logo Tuana Backpack (black),Bags,120,239,50,
+2026-12-16,guess--guess-lovide-small-wallet-stone,Guess,Bags & accessories,Guess Lovide Small Wallet (stone),Bags,36,89,60,
+2026-12-16,guess--guess-milano-logo-beauty-case-brown,Guess,Bags & accessories,GUESS Milano Logo Beauty Case (brown),Bags,90,149.95,40,
+2026-12-16,new-balance--new-balance-abzorb-2000-unisex,New Balance,Shoes & sportswear,New Balance ABZORB 2000 (unisex),Footwear,100,200,50,
+2026-12-16,new-balance--new-balance-ellipse-breathe-men-s,New Balance,Shoes & sportswear,New Balance Ellipse Breathe Men's,Footwear,120,240,50,
+2026-12-16,new-balance--new-balance-fresh-foam-x-880v15-men-s,New Balance,Shoes & sportswear,New Balance Fresh Foam X 880v15 Men's,Footwear,161,230,30,
+2026-12-16,new-balance--new-balance-fresh-foam-x-880v15-women-s,New Balance,Shoes & sportswear,New Balance Fresh Foam X 880v15 Women's,Footwear,161,230,30,
+2026-12-16,new-balance--new-balance-204l-unisex,New Balance,Shoes & sportswear,New Balance 204L (unisex),Footwear,114,190,40,
+2026-12-16,reebok--reebok-classic-az-women-s,Reebok,Shoes & sportswear,Reebok Classic AZ Women's,Footwear,99,140,29,Final Sale price
+2026-12-16,reebok--reebok-classic-leather-shoes,Reebok,Shoes & sportswear,Reebok Classic Leather Shoes,Footwear,48,160,70,
+2026-12-16,reebok--reebok-r400-shoes,Reebok,Shoes & sportswear,Reebok R400 Shoes,Footwear,48,160,70,
+2026-12-16,reebok--reebok-classic-nylon-women-s-shoes,Reebok,Shoes & sportswear,Reebok Classic Nylon Women's Shoes,Footwear,42,140,70,
+2026-12-16,reebok--reebok-princess-women-s-shoes,Reebok,Shoes & sportswear,Reebok Princess Women's Shoes,Footwear,20.7,69,70,
+2026-12-16,reebok--reebok-flip-charge-training-shoes-men-s-women-s,Reebok,Shoes & sportswear,Reebok Flip Charge Training Shoes (men's & women's),Footwear,69,100,31,$69 Kicks offer
+2026-12-16,reebok--reebok-split-flex-men-s-training-shoes,Reebok,Shoes & sportswear,Reebok Split Flex Men's Training Shoes,Footwear,69,140,51,$69 Kicks offer
+2026-12-16,reebok--reebok-floatzig-2-running-shoes-men-s-women-s,Reebok,Shoes & sportswear,Reebok Floatzig 2 Running Shoes (men's & women's),Footwear,129,220,41,$129 Floats offer
+2026-12-16,reebok--reebok-floatzig-double-running-shoes,Reebok,Shoes & sportswear,Reebok Floatzig Double Running Shoes,Footwear,129,240,46,$129 Floats offer
+2026-12-16,reebok--reebok-nanoflex-tr-3-shoes,Reebok,Shoes & sportswear,Reebok Nanoflex TR 3 Shoes,Footwear,99,150,34,
+2026-12-16,reebok--reebok-nano-gym-2-0-women-s-shoes,Reebok,Shoes & sportswear,Reebok Nano Gym 2.0 Women's Shoes,Footwear,99,180,45,
+2026-12-16,reebok--reebok-club-c-85-shoes,Reebok,Shoes & sportswear,Reebok Club C 85 Shoes,Footwear,99,160,38,
+2026-12-16,reebok--reebok-club-c-85-vintage-shoes,Reebok,Shoes & sportswear,Reebok Club C 85 Vintage Shoes,Footwear,119,170,30,
+2026-12-16,reebok--reebok-nano-x5-edge-training-shoes,Reebok,Shoes & sportswear,Reebok Nano X5 Edge Training Shoes,Footwear,109,220,50,
+2026-12-16,puma--puma-speedcat-og-sneakers,Puma,Shoes & sportswear,Puma Speedcat OG Sneakers,Footwear,126,180,30,
+2026-12-16,puma--puma-speedcat-venus-women-s-sneakers,Puma,Shoes & sportswear,Puma Speedcat Venus Women's Sneakers,Footwear,90,180,50,
+2026-12-16,puma--puma-milenio-tech-2000-sneakers,Puma,Shoes & sportswear,Puma Milenio Tech 2000 Sneakers,Footwear,75,150,50,
+2026-12-16,puma--puma-deviate-nitro-4-men-s-running-shoes,Puma,Shoes & sportswear,Puma Deviate NITRO 4 Men's Running Shoes,Footwear,182,260,30,
+2026-12-16,puma--puma-soft-enzo-5-kids-shoes,Puma,Shoes & sportswear,Puma Soft Enzo 5 Kids' Shoes,Footwear,40,80,50,
+2026-12-16,skechers--skechers-slip-ins-ultra-flex-3-0-pure-color-women-s,Skechers,Shoes & sportswear,Skechers Slip-ins Ultra Flex 3.0 – Pure Color (women's),Footwear,39.99,159.99,75,
+2026-12-16,skechers--skechers-slip-ins-go-walk-flex-illuminate-women-s,Skechers,Shoes & sportswear,Skechers Slip-ins GO Walk Flex – Illuminate (women's),Footwear,59.99,129.99,54,
+2026-12-16,skechers--skechers-slip-ins-work-max-cushioning-elite-eltra-women-s,Skechers,Shoes & sportswear,Skechers Slip-ins Work Max Cushioning Elite – Eltra (women's),Footwear,99.99,169.99,41,
+2026-12-16,skechers--skechers-go-walk-flex-sandal-holly-women-s,Skechers,Shoes & sportswear,Skechers GO Walk Flex Sandal – Holly (women's),Footwear,59.99,99.99,40,
+2026-12-16,skechers--skechers-slip-ins-go-walk-flex-sandal-enticing-women-s,Skechers,Shoes & sportswear,Skechers Slip-ins GO Walk Flex Sandal – Enticing (women's),Footwear,54.99,129.99,58,
+2026-12-16,skechers--skechers-slip-ins-go-walk-arch-fit-2-0-sandal-sasha,Skechers,Shoes & sportswear,Skechers Slip-ins GO Walk Arch Fit 2.0 Sandal – Sasha,Footwear,84.99,139.99,39,
+2026-12-16,otr--moe-s-bbq-bacon-hot-dog,OTR,Food & fuel,Moe's BBQ Bacon Hot Dog,Food & coffee,5,,,
+2026-12-16,otr--krispy-kreme-assorted-doughnuts-4-pack,OTR,Food & fuel,Krispy Kreme Assorted Doughnuts 4 pack,Food & coffee,10,,,
+2026-12-16,otr--eat-slice-with-any-c-coffee,OTR,Food & fuel,EAT Slice with any C Coffee,Food & coffee,2.5,,,
+2026-12-16,harvey-norman--dyson-v9-submarine-wet-dry-vacuum,Harvey Norman,"Home, hardware & tech",Dyson V9 Submarine Wet & Dry Vacuum,Home,444,,,
+2026-12-16,harvey-norman--lg-16kg-top-loading-washing-machine-wtx10-16g,Harvey Norman,"Home, hardware & tech",LG 16kg Top Loading Washing Machine WTX10-16G,Home,1392,,,Plus a $70 bonus gift card
+2026-12-16,harvey-norman--belkin-secure-holder-with-clip-for-airtag,Harvey Norman,"Home, hardware & tech",Belkin Secure Holder with Clip for AirTag,Electronics,5,,,
+2026-12-16,harvey-norman--tineco-one-cruiser-carpet-cleaner,Harvey Norman,"Home, hardware & tech",Tineco One Cruiser Carpet Cleaner,Home,498,,,
+2026-12-16,harvey-norman--bambu-lab-p2s-combo-3d-printer,Harvey Norman,"Home, hardware & tech",Bambu Lab P2S Combo 3D Printer,Electronics,999,,,
+2026-12-16,harvey-norman--acer-swift-air-14-laptop-core-5-8gb-512gb-pink,Harvey Norman,"Home, hardware & tech","Acer Swift Air 14"" Laptop Core 5 8GB/512GB (Pink)",Electronics,788,,,
+2026-12-16,harvey-norman--jisulife-ultra2-handheld-fan,Harvey Norman,"Home, hardware & tech",JisuLife Ultra2 Handheld Fan,Home,89,140,36,
+2026-12-16,harvey-norman--google-pixel-9-pro-xl-256gb-porcelain,Harvey Norman,"Home, hardware & tech",Google Pixel 9 Pro XL 256GB (Porcelain),Phone & SIM,997,,,
+2026-12-16,harvey-norman--lg-85-qned90b-evo-4k-mini-led-smart-tv,Harvey Norman,"Home, hardware & tech","LG 85"" QNED90B Evo 4K Mini LED Smart TV",Electronics,2891,,,
+2026-12-16,amazon--quilton-3-ply-toilet-tissue-48-rolls,Amazon,Online,Quilton 3-Ply Toilet Tissue 48 rolls,Household,22.99,,,48c a roll · $20.69 with Subscribe & Save · BIG W has the same pack for $20 in store · free delivery with Prime or $59+
+2026-12-16,amazon--soundcore-a40-noise-cancelling-earphones,Amazon,Online,Soundcore A40 Noise Cancelling Earphones,Electronics,69.99,129.99,46,Sold by AnkerDirect · was-price is the RRP · delivered
+2026-12-16,amazon--belkin-boostcharge-portable-usb-c-apple-watch-charger,Amazon,Online,Belkin BoostCharge Portable USB-C Apple Watch Charger,Electronics,29.99,69.95,57,Was-price is the RRP · free delivery with Prime or $59+
+2026-12-16,amazon--nautica-voyage-eau-de-toilette-100ml,Amazon,Online,Nautica Voyage Eau de Toilette 100ml,Health & beauty,19.99,,,$17.99 with Subscribe & Save · free delivery with Prime or $59+
+2026-12-16,amazon--renpho-digital-bathroom-scale,Amazon,Online,RENPHO Digital Bathroom Scale,Health & beauty,25.99,,,Sold by RENPHO on Amazon · free delivery with Prime or $59+
+2026-12-16,amazon--hp-27in-all-in-one-desktop-pc-ryzen-ai-7-350-512gb,Amazon,Online,HP 27in All-in-One Desktop PC Ryzen AI 7 350 512GB,Electronics,745,,,"8GB RAM, FHD IPS screen · delivered"
+2026-12-16,amazon--lego-speed-champions-ken-block-hoonigan-65-mustang,Amazon,Online,LEGO Speed Champions Ken Block Hoonigan 65 Mustang,Kids & toys,29,,,Free delivery with Prime or $59+
+2026-12-16,amazon--ugreen-7-in-1-usb-c-docking-station-dual-monitor,Amazon,Online,UGREEN 7-in-1 USB-C Docking Station Dual Monitor,Electronics,39.99,,,Sold by UGREEN on Amazon · free delivery with Prime or $59+
+2026-12-16,amazon--anker-prime-200w-6-port-gan-usb-c-charging-station,Amazon,Online,Anker Prime 200W 6-Port GaN USB-C Charging Station,Electronics,89.99,172.98,48,Prime members · sold by AnkerDirect · was-price is the RRP
+2026-12-16,amazon--ugreen-revodok-5-in-1-usb-c-hub-4k-hdmi-100w-pd,Amazon,Online,UGREEN Revodok 5-in-1 USB-C Hub 4K HDMI 100W PD,Electronics,23.97,49.99,52,Sold by UGREEN on Amazon · was-price is the RRP · free delivery with Prime or $59+
+2026-12-16,amazon--shark-powerdetect-cordless-vacuum-with-auto-empty-system,Amazon,Online,Shark PowerDetect Cordless Vacuum with Auto-Empty System,Home,598,999.99,40,Delivered · was-price is the RRP
+2026-12-16,amazon--dreame-r10-vacuum-cleaner,Amazon,Online,Dreame R10 Vacuum Cleaner,Home,109.99,399,72,LED display & light-up brush · sold by Dreame Official AU · delivered · was-price is the RRP
+2026-12-16,amazon--lego-city-fries-food-truck-60488,Amazon,Online,LEGO City Fries Food Truck 60488,Kids & toys,17.99,,,Recycling Truck 60495 $36 · same prices at Myer · free delivery with Prime or $59+
+2026-12-16,amazon--nivea-creme-moisturiser-150ml-2-pack,Amazon,Online,Nivea Creme Moisturiser 150ml 2 pack,Health & beauty,12.58,,,$11.32 with Subscribe & Save · free delivery with Prime or $59+
+2026-12-16,amazon--ecovacs-deebot-t30s-pro-robot-vacuum-mop,Amazon,Online,Ecovacs Deebot T30S Pro Robot Vacuum & Mop,Home,499,,,Sold by ECOVACS on Amazon · delivered
+2026-12-16,amazon--eufy-e28-matic-robot-vacuum-mop,Amazon,Online,eufy E28 Matic Robot Vacuum & Mop,Home,629,,,Prime members · sold by AnkerDirect · delivered
+2026-12-16,kogan--samsung-galaxy-s25-ultra-256gb,Kogan,Online,Samsung Galaxy S25 Ultra 256GB,Electronics,1399,,,Free delivery with Kogan First
+2026-12-16,kogan--kogan-mobile-family-bundle-2-365-day-prepaid-900gb,Kogan,Online,Kogan Mobile Family Bundle 2 × 365-day Prepaid 900GB,Phone & SIM,394.5,,,$197.25 per plan · eSIM · delivered
+2026-12-16,kogan--kogan-mobile-365-day-prepaid-sim-900gb,Kogan,Online,Kogan Mobile 365-day Prepaid SIM 900GB,Phone & SIM,199,,,"400GB plan $159, 240GB $149 · 365 days"
+2026-12-16,ebay--dyson-supersonic-travel-hair-dryer,eBay,Online,Dyson Supersonic Travel Hair Dryer,Health & beauty,389,,,Sold by Dyson's eBay store · $369 for some eBay Plus members
+2026-12-16,ebay--just-wines-red-white-mixed-wine-12-bottles,eBay,Online,Just Wines Red & White Mixed Wine 12 bottles,Liquor,89,235.94,62,Sold by Just Wines · plus delivery
+2026-12-16,ebay--maxell-aa-alkaline-batteries-144-pack,eBay,Online,Maxell AA Alkaline Batteries 144 pack,Household,28.45,,,Delivered · sold by Tapesplus
+2026-12-16,ebay--razer-basilisk-v4-hyperspeed-wireless-gaming-mouse,eBay,Online,Razer Basilisk V4 HyperSpeed Wireless Gaming Mouse,Gaming,152.15,,,Sold by Razer · $148.57 for eBay Plus
+2026-12-16,ebay--ottocast-mini-wireless-carplay-android-auto-adapter,eBay,Online,Ottocast Mini Wireless CarPlay & Android Auto Adapter,Electronics,36,,,Delivered · sold by Ottocast on eBay
+2026-12-16,ebay--gooloo-gt160-dual-cylinder-portable-tyre-inflator,eBay,Online,GOOLOO GT160 Dual Cylinder Portable Tyre Inflator,Tools & garden,80.74,,,Delivered · $78.84 with eBay Plus · sold by gooloo-direct
+2026-12-16,ebay--bowden-s-own-big-green-sucker-microfibre-towel,eBay,Online,Bowden's Own Big Green Sucker Microfibre Towel,Household,19.8,44,55,Delivered · sold by Repco
+2026-12-16,ebay--sennheiser-hd-660-s2-open-back-headphones,eBay,Online,Sennheiser HD 660 S2 Open-Back Headphones,Electronics,466.65,,,Delivered · $439.20 with eBay Plus · sold by Sennheiser
+2026-12-16,ebay--dyson-v8-cyclone-hair-screw-tool,eBay,Online,Dyson V8 Cyclone + Hair Screw Tool,Home,278,,,Sold by Dyson's eBay store
+2026-12-16,ebay--sony-wf-1000xm5-noise-cancelling-earbuds-seconds,eBay,Online,Sony WF-1000XM5 Noise Cancelling Earbuds (seconds),Electronics,144.5,,,Sony AU eBay store · $136 with eBay Plus
+2026-12-16,ebay--dji-neo-drone,eBay,Online,DJI Neo Drone,Electronics,149.25,,,eBay Plus price · sold by Allphones
+2026-12-16,ebay--ecoflow-river-3-230wh-portable-power-station,eBay,Online,EcoFlow River 3 230Wh Portable Power Station,Electronics,239.2,299,20,With 20% off code CBTDEC20 · sold by EcoFlow Flagship · delivered
+2026-12-16,ebay--google-pixel-watch-4-41mm,eBay,Online,Google Pixel Watch 4 41mm,Electronics,383.4,,,Direct import · sold by Dick Smith / Kogan on eBay · $374.88 for eBay Plus
+2026-12-16,ebay--kogan-easyclean-r40-robot-vacuum-mop,eBay,Online,Kogan EasyClean R40 Robot Vacuum & Mop,Home,67.5,,,eBay Plus price · sold by Kogan's eBay store · delivered
+2026-12-16,ebay--adidas-galaxy-7-men-s-running-shoes,eBay,Online,adidas Galaxy 7 Men's Running Shoes,Footwear,37.5,,,eBay Plus members · sold by adidas on eBay · delivered · $50 on the adidas outlet
+2026-12-16,appliances-online--bosch-series-6-60cm-built-under-dishwasher-smu6has01a,Appliances Online,Online,Bosch Series 6 60cm Built-Under Dishwasher SMU6HAS01A,Home,1095,,,Delivered
+2026-12-16,appliances-online--electrolux-700-series-10kg-front-load-washer,Appliances Online,Online,Electrolux 700 Series 10kg Front Load Washer,Home,765,,,Delivered · $715 with a referral code
+2026-12-16,indian-plaza--kp-mangoes-per-tray,Indian PLAZA,Indian grocers,KP Mangoes (per tray),Pantry,19.9,29.9,33,From the store's Facebook specials
+2026-12-16,ekam-indian-groceries--sher-chakki-atta-fresh-atta-flour-10kg,Ekam Indian Groceries,Indian grocers,Sher Chakki Atta Fresh Atta Flour 10kg,Pantry,7.95,9.95,20,
+2026-12-16,ekam-indian-groceries--pattu-chick-peas-tyson-1kg,Ekam Indian Groceries,Indian grocers,Pattu Chick Peas Tyson 1kg,Pantry,0.99,1.95,49,
+2026-12-16,ekam-indian-groceries--pattu-chana-dhall-1kg,Ekam Indian Groceries,Indian grocers,Pattu Chana Dhall 1kg,Pantry,1.49,2.45,39,
+2026-12-16,ekam-indian-groceries--pattu-red-kidney-beans-dark-1kg,Ekam Indian Groceries,Indian grocers,Pattu Red Kidney Beans Dark 1kg,Pantry,2.95,4.95,40,
+2026-12-16,ekam-indian-groceries--pattu-toor-dal-1kg,Ekam Indian Groceries,Indian grocers,Pattu Toor Dal 1kg,Pantry,3.95,,,
+2026-12-16,ekam-indian-groceries--shudh-desi-chickpeas-tyson-1kg,Ekam Indian Groceries,Indian grocers,Shudh Desi Chickpeas Tyson 1kg,Pantry,1.95,,,
+2026-12-16,ekam-indian-groceries--aahar-kesar-mango-pulp-850g,Ekam Indian Groceries,Indian grocers,Aahar Kesar Mango Pulp 850g,Pantry,1.99,,,
+2026-12-16,ekam-indian-groceries--np-pitted-dates-800g,Ekam Indian Groceries,Indian grocers,NP Pitted Dates 800g,Snacks,2.95,,,
+2026-12-16,ekam-indian-groceries--maggi-masala-noodles-8-pack-560g,Ekam Indian Groceries,Indian grocers,Maggi Masala Noodles 8 pack 560g,Pantry,3.49,,,
+2026-12-16,ekam-indian-groceries--jivraj-9-tea-908g-with-free-jar,Ekam Indian Groceries,Indian grocers,Jivraj 9 Tea 908g (with free jar),Drinks,2.95,,,
+2026-12-16,ekam-indian-groceries--tata-salt-1kg,Ekam Indian Groceries,Indian grocers,Tata Salt 1kg,Pantry,1.5,,,
+2026-12-16,ekam-indian-groceries--arjun-jaggery-900g,Ekam Indian Groceries,Indian grocers,Arjun Jaggery 900g,Pantry,6.99,,,
+2026-12-16,ekam-indian-groceries--india-gate-rozzana-basmati-rice-1kg,Ekam Indian Groceries,Indian grocers,India Gate Rozzana Basmati Rice 1kg,Pantry,3.95,,,
+2026-12-16,ekam-indian-groceries--fresh-bananas-1kg,Ekam Indian Groceries,Indian grocers,Fresh Bananas 1kg,Pantry,0.99,,,From the store's Facebook specials · 99c a kilo or $10 a box · Enfield & Blair Athol
+2026-12-16,ekam-indian-groceries--indya-vermicelli-800g,Ekam Indian Groceries,Indian grocers,Indya Vermicelli 800g,Pantry,2.48,4.95,50,
+2026-12-16,ekam-indian-groceries--ashoka-ginger-paste-1kg,Ekam Indian Groceries,Indian grocers,Ashoka Ginger Paste 1kg,Pantry,2.97,5.95,50,Max 1 per order
+2026-12-16,officeworks--samsung-galaxy-watch-ultra-2025-lte-47mm,Officeworks,"Home, hardware & tech",Samsung Galaxy Watch Ultra (2025) LTE 47mm,Electronics,697,,,LTE model
+2026-12-16,officeworks--sandisk-extreme-64gb-sdxc-card,Officeworks,"Home, hardware & tech",SanDisk Extreme 64GB SDXC Card,Electronics,20,,,
+2026-12-16,officeworks--belkin-boostcharge-30w-usb-c-car-charger,Officeworks,"Home, hardware & tech",Belkin BoostCharge 30W USB-C Car Charger,Electronics,14,,,
+2026-12-16,officeworks--gopro-hero13-black-camera,Officeworks,"Home, hardware & tech",GoPro HERO13 Black Camera,Electronics,498,,,
+2026-12-16,officeworks--microsoft-surface-laptop-13-snapdragon-x-plus-16gb-256gb,Officeworks,"Home, hardware & tech","Microsoft Surface Laptop 13"" Snapdragon X Plus 16GB/256GB",Electronics,1497,,,
+2026-12-16,officeworks--sandisk-ultra-1tb-microsdxc-card,Officeworks,"Home, hardware & tech",SanDisk Ultra 1TB microSDXC Card,Electronics,200,,,
+2026-12-16,officeworks--apple-homeview,Officeworks,"Home, hardware & tech",Apple HomeView,Electronics,447,,,
+2026-12-16,officeworks--logitech-g-powerplay-2-wireless-charging-system,Officeworks,"Home, hardware & tech",Logitech G PowerPlay 2 Wireless Charging System,Electronics,98,,,
+2026-12-16,officeworks--studymate-warren-hutch-desk-with-cork-pinboard-1100mm,Officeworks,"Home, hardware & tech",Studymate Warren Hutch Desk with Cork Pinboard 1100mm,Furniture,5,,,Spotted in-store; Norby chair and Kallis study desk also seen at $5
+2026-12-16,officeworks--apple-watch-series-12,Officeworks,"Home, hardware & tech",Apple Watch Series 12,Electronics,517,,,From $517 · same price at Amazon
+2026-12-16,officeworks--playstation-5-dualsense-charging-station,Officeworks,"Home, hardware & tech",PlayStation 5 DualSense Charging Station,Gaming,29,,,Same price at JB Hi-Fi
+2026-12-16,officeworks--amazon-fire-tv-stick-4k-max,Officeworks,"Home, hardware & tech",Amazon Fire TV Stick 4K Max,Electronics,59,,,
+2026-12-16,officeworks--apple-pencil-pro,Officeworks,"Home, hardware & tech",Apple Pencil Pro,Electronics,167,,,
+2026-12-16,officeworks--nintendo-switch-oled-white,Officeworks,"Home, hardware & tech",Nintendo Switch OLED (white),Gaming,449,,,
+2026-12-16,the-reject-shop--quilton-3-ply-toilet-paper-36-pack,The Reject Shop,Department stores,Quilton 3 Ply Toilet Paper 36 pack,Household,19,,,53c a roll
+2026-12-16,the-reject-shop--glen-20-disinfectant-spray-300g,The Reject Shop,Department stores,Glen 20 Disinfectant Spray 300g,Household,5,,,Woolworths has the same can at this price this week
+2026-12-16,the-reject-shop--ozkleen-multi-purpose-power-lemon-500ml,The Reject Shop,Department stores,OzKleen Multi-Purpose Power Lemon 500mL,Household,3.5,,,
+2026-12-16,the-reject-shop--ozkleen-power-disinfectant-750ml,The Reject Shop,Department stores,OzKleen Power Disinfectant 750mL,Household,3.5,,,
+2026-12-16,the-reject-shop--xtra-kleen-vinegar-cleaner-spray-500ml,The Reject Shop,Department stores,Xtra Kleen Vinegar Cleaner Spray 500mL,Household,2,,,
+2026-12-16,the-reject-shop--duck-activefoam-toilet-cage-2-pack,The Reject Shop,Department stores,Duck Activefoam Toilet Cage 2 pack,Household,5.5,,,
+2026-12-16,the-reject-shop--domestos-cage-power-5-lavender-2-pack,The Reject Shop,Department stores,Domestos Cage Power 5 Lavender 2 pack,Household,5.5,,,
+2026-12-16,best-less--women-s-puffer-jacket,Best&Less,Clothes & fashion,Women's Puffer Jacket,Clothing,6.99,35,80,
+2026-12-16,best-less--fluffy-sherpa-fleece-with-1-4-zip,Best&Less,Clothes & fashion,Fluffy Sherpa Fleece with 1/4 Zip,Clothing,6.99,30,77,
+2026-12-16,best-less--women-s-printed-zip-hoodie,Best&Less,Clothes & fashion,Women's Printed Zip Hoodie,Clothing,9.99,28,64,
+2026-12-16,best-less--women-s-button-down-jersey-pyjama-set,Best&Less,Clothes & fashion,Women's Button Down Jersey Pyjama Set,Clothing,10.49,32,67,
+2026-12-16,best-less--women-s-premium-long-sleeve-shirt-nightie,Best&Less,Clothes & fashion,Women's Premium Long Sleeve Shirt Nightie,Clothing,9.99,25,60,
+2026-12-16,best-less--men-s-flannel-pj-set,Best&Less,Clothes & fashion,Men's Flannel PJ Set,Clothing,11.99,22,45,
+2026-12-16,best-less--boys-2-7-premium-pyjamas,Best&Less,Clothes & fashion,Boys 2–7 Premium Pyjamas,Clothing,9.99,18,44,
+2026-12-16,best-less--girls-2-7-tailored-premium-pyjamas,Best&Less,Clothes & fashion,Girls 2–7 Tailored Premium Pyjamas,Clothing,11.99,22,45,
+2026-12-16,best-less--girls-short-sleeve-print-t-shirt,Best&Less,Clothes & fashion,Girls Short Sleeve Print T-Shirt,Clothing,2.99,7,57,
+2026-12-16,best-less--toddler-girls-plain-leggings,Best&Less,Clothes & fashion,Toddler Girls Plain Leggings,Clothing,1.99,4.5,56,
+2026-12-16,best-less--baby-printed-leggings,Best&Less,Clothes & fashion,Baby Printed Leggings,Baby,2.99,6,50,
+2026-12-16,best-less--women-s-fleece-sleep-top,Best&Less,Clothes & fashion,Women's Fleece Sleep Top,Clothing,4.89,18,73,
+2026-12-16,best-less--boys-8-16-flannelette-pyjamas,Best&Less,Clothes & fashion,Boys 8–16 Flannelette Pyjamas,Clothing,4.89,14,65,
+2026-12-16,the-good-guys--wahl-lithium-pro-plus-cordless-clipper,The Good Guys,"Home, hardware & tech",Wahl Lithium Pro Plus Cordless Clipper,Health & beauty,85,,,Price shown with The Good Guys' Price Check button
+2026-12-16,the-good-guys--apple-ipad-pro-11-m4-wi-fi-1tb,The Good Guys,"Home, hardware & tech","Apple iPad Pro 11"" M4 Wi-Fi 1TB",Electronics,2314,,,
+2026-12-16,the-good-guys--eufy-robovac-e25-omni-robot-vacuum,The Good Guys,"Home, hardware & tech",eufy Robovac E25 Omni Robot Vacuum,Home,595,,,
+2026-12-16,the-good-guys--eufy-robovac-omni-c28-robot-vacuum,The Good Guys,"Home, hardware & tech",eufy Robovac Omni C28 Robot Vacuum,Home,495,,,$100 less than the eufy E25 Omni
+2026-12-16,the-good-guys--hisense-2-5kw-air-q-reverse-cycle-split-system-hawu9kr,The Good Guys,"Home, hardware & tech",Hisense 2.5kW Air Q Reverse Cycle Split System HAWU9KR,Home,629,,,Price shown with The Good Guys' Price Check button · $699 otherwise · installation extra
+2026-12-16,the-good-guys--laser-14-fhd-usb-c-portable-monitor,The Good Guys,"Home, hardware & tech","Laser 14"" FHD USB-C Portable Monitor",Electronics,64,,,Price shown with The Good Guys' Price Check button · $69 otherwise
+2026-12-16,the-good-guys--philips-5000-series-9l-dual-basket-steam-airfryer,The Good Guys,"Home, hardware & tech",Philips 5000 Series 9L Dual Basket Steam Airfryer,Home,234,,,Price shown with The Good Guys' Price Check button · $248 otherwise
+2026-12-16,the-good-guys--westinghouse-496l-quad-door-fridge-wqe4900ba,The Good Guys,"Home, hardware & tech",Westinghouse 496L Quad Door Fridge WQE4900BA,Home,989,,,Price shown with The Good Guys' Price Check button · $999 otherwise
+2026-12-16,the-good-guys--philips-5000-series-kettle-black,The Good Guys,"Home, hardware & tech",Philips 5000 Series Kettle (black),Home,39,59,34,Price shown with The Good Guys' Price Check button
+2026-12-16,the-good-guys--playstation-5-dualsense-wireless-controller,The Good Guys,"Home, hardware & tech",PlayStation 5 DualSense Wireless Controller,Gaming,69,,,Price shown with The Good Guys' Price Check button
+2026-12-16,the-good-guys--jbl-go-5-mini-bluetooth-speaker,The Good Guys,"Home, hardware & tech",JBL Go 5 Mini Bluetooth Speaker,Electronics,59,,,
+2026-12-16,the-good-guys--durapres-dpz800-electric-12-pizza-oven,The Good Guys,"Home, hardware & tech","Durapres DPZ800 Electric 12"" Pizza Oven",Home,214,,,Price shown with The Good Guys' Price Check button
+2026-12-16,the-good-guys--jura-c8-automatic-coffee-machine-piano-black,The Good Guys,"Home, hardware & tech",JURA C8 Automatic Coffee Machine (Piano Black),Home,979,,,Price from The Good Guys' Pay Less chat on the product page
+2026-12-16,the-good-guys--lenovo-legion-r27s-27-fhd-144hz-gaming-monitor,The Good Guys,"Home, hardware & tech","Lenovo Legion R27S 27"" FHD 144Hz Gaming Monitor",Electronics,109,,,"Price from the price-beat chat; $129 on the ticket · 24"" version $74"
+2026-12-16,the-good-guys--therabody-theragun-relief-massage-gun-6th-gen,The Good Guys,"Home, hardware & tech",Therabody Theragun Relief Massage Gun (6th Gen),Health & beauty,129,,,
+2026-12-16,ikea--medga-ng-fridge-freezer-219-83l,IKEA,"Home, hardware & tech",MEDGÅNG Fridge/Freezer 219/83L,Home,599,1099,45,IKEA Family is free to join
+2026-12-16,ikea--malm-chest-of-6-drawers-white-160x78cm,IKEA,"Home, hardware & tech",MALM Chest of 6 Drawers White 160x78cm,Furniture,199,224.1,11,Or while stocks last
+2026-12-16,ikea--malm-chest-of-4-drawers-white-80x100cm,IKEA,"Home, hardware & tech",MALM Chest of 4 Drawers White 80x100cm,Furniture,129,161.1,20,Or while stocks last
+2026-12-16,ikea--malm-chest-of-6-drawers-white-80x123cm,IKEA,"Home, hardware & tech",MALM Chest of 6 Drawers White 80x123cm,Furniture,169,206.1,18,Last chance range · or while stocks last
+2026-12-16,ikea--malm-chest-of-3-drawers-white-80x78cm,IKEA,"Home, hardware & tech",MALM Chest of 3 Drawers White 80x78cm,Furniture,119,134.1,11,Last chance range · or while stocks last
+2026-12-16,ikea--malm-high-bed-frame-white-queen,IKEA,"Home, hardware & tech",MALM High Bed Frame White Queen,Furniture,289,359.1,20,Last chance range · Luröy slatted base · or while stocks last
+2026-12-16,ikea--vinterfint-artificial-christmas-tree-180cm,IKEA,"Home, hardware & tech",VINTERFINT Artificial Christmas Tree 180cm,Home,35.99,89.99,60,Last chance range · or while stocks last
+2026-12-16,ikea--morum-in-outdoor-flatwoven-rug-80x200cm-orange,IKEA,"Home, hardware & tech",MORUM In/Outdoor Flatwoven Rug 80x200cm (orange),Home,17.99,44.99,60,Last chance range · or while stocks last
+2026-12-16,ikea--viskafors-3-seat-sofa-lejde-anthracite-birch,IKEA,"Home, hardware & tech",VISKAFORS 3-Seat Sofa (Lejde anthracite/birch),Furniture,549,1709.1,68,Last chance range
+2026-12-16,ikea--tegelo-n-4-seat-outdoor-conversation-set,IKEA,"Home, hardware & tech",TEGELÖN 4-Seat Outdoor Conversation Set,Furniture,479,1169.1,59,Last chance range · dark grey/black · or while stocks last
+2026-12-16,amart--belford-leather-3-seater-with-2-manual-recliners,Amart,"Home, hardware & tech",Belford Leather 3 Seater with 2 Manual Recliners,Furniture,1999,3499,43,
+2026-12-16,amart--geovana-queen-lift-bed,Amart,"Home, hardware & tech",Geovana Queen Lift Bed,Furniture,899,1599,44,Club Amart price · free to join
+2026-12-16,amart--hartwell-fabric-3-seater-sofa-with-chaise,Amart,"Home, hardware & tech",Hartwell Fabric 3 Seater Sofa with Chaise,Furniture,1699,3999,58,
+2026-12-16,amart--hayden-queen-bed,Amart,"Home, hardware & tech",Hayden Queen Bed,Furniture,899,1899,53,
+2026-12-16,amart--vespera-queen-bed,Amart,"Home, hardware & tech",Vespera Queen Bed,Furniture,899,1599,44,Club Amart price · free to join
+2026-12-16,amart--melford-fabric-2-5-seater-sofa-with-2-electric-recliners,Amart,"Home, hardware & tech",Melford Fabric 2.5 Seater Sofa with 2 Electric Recliners,Furniture,1999,2999,33,
+2026-12-16,amart--sedalis-fabric-3-seater-sofa,Amart,"Home, hardware & tech",Sedalis Fabric 3 Seater Sofa,Furniture,999,1999,50,
+2026-12-16,amart--herschel-fabric-3-seater-with-2-electric-recliners,Amart,"Home, hardware & tech",Herschel Fabric 3 Seater with 2 Electric Recliners,Furniture,1399,2999,53,
+2026-12-16,shiels--diamond-stud-earrings-in-sterling-silver,Shiels,Bags & accessories,Diamond Stud Earrings in Sterling Silver,Jewellery,79.99,299,73,
+2026-12-16,shiels--9ct-yellow-gold-6mm-brilliant-zirconia-studs,Shiels,Bags & accessories,9ct Yellow Gold 6mm Brilliant Zirconia Studs,Jewellery,149,399,63,
+2026-12-16,shiels--1-4-carat-diamond-hoop-earrings-in-9ct-yellow-gold,Shiels,Bags & accessories,1/4 Carat Diamond Hoop Earrings in 9ct Yellow Gold,Jewellery,499,1799,72,Extra 10% off at checkout
+2026-12-16,shiels--1-2-carat-diamond-18cm-tennis-bracelet-in-sterling-silver,Shiels,Bags & accessories,1/2 Carat Diamond 18cm Tennis Bracelet in Sterling Silver,Jewellery,249,899,72,Extra 10% off at checkout
+2026-12-16,shiels--8-9mm-white-freshwater-pearl-earrings-in-sterling-silver,Shiels,Bags & accessories,8-9mm White Freshwater Pearl Earrings in Sterling Silver,Jewellery,19.99,69.99,71,Extra 10% off at checkout
+2026-12-16,shiels--9ct-yellow-gold-plain-10mm-sleeper-earrings,Shiels,Bags & accessories,9ct Yellow Gold Plain 10mm Sleeper Earrings,Jewellery,199.5,399,50,
+2026-12-16,shiels--luminesce-lab-grown-1-carat-diamond-sterling-silver-bracelet,Shiels,Bags & accessories,Luminesce Lab Grown 1 Carat Diamond Sterling Silver Bracelet,Jewellery,499.5,999,50,
+2026-12-16,shiels--harison-cruz-xm571-t-42mm-stainless-steel-watch,Shiels,Bags & accessories,Harison Cruz XM571-T 42mm Stainless Steel Watch,Jewellery,69,139,50,
+2026-12-16,prouds--seiko-men-s-chronograph-quartz-watch-ssb379p,Prouds,Bags & accessories,Seiko Men's Chronograph Quartz Watch SSB379P,Jewellery,295,450,34,
+2026-12-16,prouds--9ct-gold-3mm-ball-stud-earrings,Prouds,Bags & accessories,9ct Gold 3mm Ball Stud Earrings,Jewellery,69.95,129,46,
+2026-12-16,prouds--9ct-gold-10mm-scalloped-creole-earrings,Prouds,Bags & accessories,9ct Gold 10mm Scalloped Creole Earrings,Jewellery,89.5,179,50,
+2026-12-16,prouds--9ct-gold-45cm-diamond-cut-twist-mirror-chain,Prouds,Bags & accessories,9ct Gold 45cm Diamond-Cut Twist Mirror Chain,Jewellery,189,349,46,
+2026-12-16,prouds--silver-55cm-solid-cuban-curb-chain,Prouds,Bags & accessories,Silver 55cm Solid Cuban Curb Chain,Jewellery,199,349,43,
+2026-12-16,prouds--silver-i-love-you-heart-locket,Prouds,Bags & accessories,Silver I Love You Heart Locket,Jewellery,79,119,34,
+2026-12-16,prouds--silver-cz-stud-earrings,Prouds,Bags & accessories,Silver CZ Stud Earrings,Jewellery,29.9,49.9,40,
+2026-12-16,bath-body-works--japanese-cherry-blossom-fine-fragrance-mist,Bath & Body Works,Beauty & pharmacy,Japanese Cherry Blossom Fine Fragrance Mist,Health & beauty,15,43.95,66,Any full-size body care $15
+2026-12-16,bath-body-works--warm-vanilla-sugar-fine-fragrance-mist,Bath & Body Works,Beauty & pharmacy,Warm Vanilla Sugar Fine Fragrance Mist,Health & beauty,15,43.95,66,
+2026-12-16,bath-body-works--a-thousand-wishes-body-wash,Bath & Body Works,Beauty & pharmacy,A Thousand Wishes Body Wash,Health & beauty,15,41.95,64,
+2026-12-16,bath-body-works--champagne-toast-body-lotion,Bath & Body Works,Beauty & pharmacy,Champagne Toast Body Lotion,Health & beauty,15,41.95,64,
+2026-12-16,bath-body-works--winter-candy-apple-ultimate-hydration-body-cream,Bath & Body Works,Beauty & pharmacy,Winter Candy Apple Ultimate Hydration Body Cream,Health & beauty,15,41.95,64,
+2026-12-16,lovisa--waterproof-gold-plated-flower-pendant-necklace,Lovisa,Bags & accessories,Waterproof Gold Plated Flower Pendant Necklace,Jewellery,9,24.99,64,
+2026-12-16,lovisa--silver-disc-pearl-heart-bracelet-pack,Lovisa,Bags & accessories,Silver Disc Pearl & Heart Bracelet Pack,Jewellery,2,19.99,90,
+2026-12-16,lovisa--silver-basic-round-hoop-earrings-4-pack,Lovisa,Bags & accessories,Silver Basic Round Hoop Earrings 4 pack,Jewellery,3,24.99,88,
+2026-12-16,lovisa--silver-plated-cubic-zirconia-4-layered-huggie-earrings,Lovisa,Bags & accessories,Silver Plated Cubic Zirconia 4 Layered Huggie Earrings,Jewellery,5,32.99,85,
+2026-12-16,lovisa--silver-plated-small-pebble-pendant-necklace,Lovisa,Bags & accessories,Silver Plated Small Pebble Pendant Necklace,Jewellery,3,24.99,88,
+2026-12-16,lovisa--silver-hoop-earring-6-pack,Lovisa,Bags & accessories,Silver Hoop Earring 6 pack,Jewellery,3,19.99,85,
+2026-12-16,lovisa--gold-plated-cubic-zirconia-oval-chain-rings-3-pack,Lovisa,Bags & accessories,Gold Plated Cubic Zirconia Oval & Chain Rings 3 pack,Jewellery,7,32.99,79,
+2026-12-16,lovisa--gold-textured-brown-resin-bangles-4-pack,Lovisa,Bags & accessories,Gold Textured & Brown Resin Bangles 4 pack,Jewellery,5,32.99,85,
+2026-12-16,lovisa--gold-neutral-acrylic-large-bangles-3-pack,Lovisa,Bags & accessories,Gold & Neutral Acrylic Large Bangles 3 pack,Jewellery,5,34.99,86,
+2026-12-16,lovisa--waterproof-gold-plated-large-bubble-letter-necklace,Lovisa,Bags & accessories,Waterproof Gold Plated Large Bubble Letter Necklace,Jewellery,5,29.99,83,Letters A and M seen on sale
