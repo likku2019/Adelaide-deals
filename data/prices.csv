@@ -3439,6 +3439,20 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,amazon--sunbeam-barista-max-coffee-machine-black,Amazon,Online,Sunbeam Barista Max Coffee Machine (black),Home,377.91,494,24,Was-price is the RRP · delivered
 2026-12-09,amazon--apple-ipad-air-11-m4-wi-fi-128gb,Amazon,Online,"Apple iPad Air 11"" M4 Wi-Fi 128GB",Electronics,988,,,"256GB $1,188 · delivered"
 2026-12-09,amazon--jbl-tune-buds-2-ghost-edition-earbuds,Amazon,Online,JBL Tune Buds 2 Ghost Edition Earbuds,Electronics,79.95,169.95,53,Was-price is the RRP · delivered
+2026-12-09,amazon--haldiram-s-bhujia-200g,Amazon,Online,Haldiram's Bhujia 200g,Snacks,2,4,50,"Boondi also $2 (was $4), Bhelpuri with Chutney $2.20 (was $4.40) · Aloo Bhujia, Navrattan, Khatta Meetha and All in One $2 (were $3.20) · free delivery with Prime or $59+"
+2026-12-09,amazon--haldiram-s-sweet-gulab-jamun-1kg,Amazon,Online,Haldiram's Sweet Gulab Jamun 1kg,Snacks,8.5,11.04,23,Ekam has Shudh gulab jamun 1kg for $5.45
+2026-12-09,amazon--san-remo-fettuccine-pasta-500g,Amazon,Online,San Remo Fettuccine Pasta 500g,Pantry,2.3,2.95,22,No. 1 Linguine and No. 6 Tubular Spaghetti also $2.30 · Instant Lasagna 375g $3 (was $3.90)
+2026-12-09,amazon--smith-s-thinly-cut-thins-or-grain-waves-share-pack-170-175g,Amazon,Online,"Smith's Thinly Cut, Thins or Grain Waves Share Pack 170–175g",Snacks,2.5,5,50,Smith's Crinkle Cut 380g party bags $4.25 · free delivery with Prime or $59+
+2026-12-09,amazon--heinz-seriously-good-mayonnaise-or-aioli-295ml,Amazon,Online,Heinz Seriously Good Mayonnaise or Aioli 295ml,Pantry,2.9,5.8,50,"Garlic aioli, original mayo, peri peri or tartare · Heinz tomato or BBQ sauce 500ml $4"
+2026-12-09,amazon--kellogg-s-cereal-crunchy-nut-380g-froot-loops-285g-nutri-grain-290g-or-sultana-bran-420g,Amazon,Online,"Kellogg's Cereal (Crunchy Nut 380g, Froot Loops 285g, Nutri-Grain 290g or Sultana Bran 420g)",Pantry,3.5,7,50,LCMs 5-packs $2.25 · Pop-Tarts 8-pack $4.20 · free delivery with Prime or $59+
+2026-12-09,amazon--gravox-liquid-gravy-pouch-165g,Amazon,Online,Gravox Liquid Gravy Pouch 165g,Pantry,1.85,3.7,50,"Many flavours, up to 50% off · gravy tins $3.60"
+2026-12-09,amazon--amazon-fire-tv-stick-4k-plus,Amazon,Online,Amazon Fire TV Stick 4K Plus,Electronics,49,139,65,Limited-time deal · was-price is the RRP
+2026-12-09,amazon--huggies-ultra-dry-nappies-sizes-3-5-128-180-pack,Amazon,Online,Huggies Ultra Dry Nappies Sizes 3–5 128–180 pack,Baby,53.98,,,$48.58 with Subscribe & Save · free delivery with Prime or $59+
+2026-12-09,amazon--logitech-mx-keys-s-wireless-illuminated-keyboard,Amazon,Online,Logitech MX Keys S Wireless Illuminated Keyboard,Electronics,126.35,,,Graphite · delivered
+2026-12-09,amazon--xiaomi-17t-5g-smartphone-256gb,Amazon,Online,Xiaomi 17T 5G Smartphone 256GB,Phone & SIM,697,906.37,23,Australian model · delivered · was-price is the RRP
+2026-12-09,amazon--lego-star-wars-smart-play-throne-room-duel-a-wing-75427,Amazon,Online,LEGO Star Wars SMART Play Throne Room Duel & A-Wing 75427,Kids & toys,129,249.99,48,Delivered · same price at Kmart · was-price is the RRP
+2026-12-09,indian-plaza--honey-gold-mangoes,Indian PLAZA,Indian grocers,Honey Gold Mangoes,Pantry,29.9,,,From the store's Facebook specials · pack size not shown on the flyer
+2026-12-09,indian-plaza--maha-mangoes-premium,Indian PLAZA,Indian grocers,Maha Mangoes Premium,Pantry,49.9,,,From the store's Facebook specials · pack size not shown on the flyer
 2026-12-09,coles--babylove-nappy-pants-22-28-pack,Coles,Groceries,BabyLove Nappy Pants 22–28 pack,Baby,10,20,50,
 2026-12-09,coles--finish-ultimate-plus-dishwashing-tablets-70-pack,Coles,Groceries,Finish Ultimate Plus Dishwashing Tablets 70 pack,Household,36,76,53,
 2026-12-09,coles--dettol-multipurpose-wipes-100-pack,Coles,Groceries,Dettol Multipurpose Wipes 100 pack,Household,6.5,13,50,
@@ -3603,6 +3617,7 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,costco--dreame-mf10-bladeless-fan,Costco,Groceries,Dreame MF10 Bladeless Fan,Home,199.99,249.99,20,Day 11 deal · membership required
 2026-12-09,costco--narwal-flow-robot-vacuum-mop,Costco,Groceries,Narwal Flow Robot Vacuum & Mop,Home,999.99,1899.99,47,Day 12 deal · membership required
 2026-12-09,costco--lg-ultragear-gx7-27-240hz-oled-qhd-gaming-monitor,Costco,Groceries,"LG UltraGear GX7 27"" 240Hz OLED QHD Gaming Monitor",Electronics,399.99,,,Membership required
+2026-12-09,costco--apple-watch-ultra-2-gps-cellular-49mm-black-titanium,Costco,Groceries,Apple Watch Ultra 2 GPS + Cellular 49mm (Black Titanium),Electronics,999.99,,,Membership required
 2026-12-09,nike--nike-free-metcon-7-women-s,Nike,Shoes & sportswear,Nike Free Metcon 7 Women's,Footwear,152,190,20,
 2026-12-09,nike--nike-vomero-18-se-men-s-road-running-shoes,Nike,Shoes & sportswear,Nike Vomero 18 SE Men's Road Running Shoes,Footwear,161,230,30,
 2026-12-09,nike--air-jordan-1-low-women-s-shoes,Nike,Shoes & sportswear,Air Jordan 1 Low Women's Shoes,Footwear,112,160,30,
@@ -3653,12 +3668,17 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,kmart--nintendo-switch-2-console,Kmart,Department stores,Nintendo Switch 2 Console,Gaming,679,,,Console only · the Mario Kart World bundle is $699 at JB Hi-Fi
 2026-12-09,kmart--nutribullet-900w-essential-set,Kmart,Department stores,NutriBullet 900W Essential Set,Home,59,99,40,
 2026-12-09,kmart--cat-snuggle-bed-cloud,Kmart,Department stores,Cat Snuggle Bed Cloud,Pet,5,22,77,
+2026-12-09,kmart--urbanworx-20v-cordless-blower-kit,Kmart,Department stores,Urbanworx 20V Cordless Blower Kit,Tools & garden,39,,,
+2026-12-09,kmart--lego-speed-champions-audi-revolut-f1-team-r26-race-car-77259,Kmart,Department stores,LEGO Speed Champions Audi Revolut F1 Team R26 Race Car 77259,Kids & toys,23,,,More LEGO sets in the same sale
+2026-12-09,kmart--vtech-first-steps-baby-walker-sort-discover-activity-wagon-bundle,Kmart,Department stores,VTech First Steps Baby Walker & Sort & Discover Activity Wagon Bundle,Baby,59,,,
 2026-12-09,target--jinxo-board-game,Target,Department stores,JinxO Board Game,Kids & toys,39,,,
 2026-12-09,target--nintendo-talking-flower,Target,Department stores,Nintendo Talking Flower,Gaming,25,,,Down from $29 last week
 2026-12-09,target--anko-mini-digital-camera-black,Target,Department stores,Anko Mini Digital Camera (black),Electronics,10,,,"Keychain-size camera, a popular stocking filler"
 2026-12-09,target--pikmin-4-dandori-academy-switch-2,Target,Department stores,Pikmin 4 + Dandori Academy (Switch 2),Gaming,79,,,$69 with Target's $10 newsletter voucher
 2026-12-09,target--nintendo-switch-2-camera,Target,Department stores,Nintendo Switch 2 Camera,Gaming,19,,,Lowest price seen; was $25 in earlier deals
 2026-12-09,target--little-tikes-4-in-1-trike,Target,Department stores,Little Tikes 4-in-1 Trike,Kids & toys,54,199,73,Pink or teal
+2026-12-09,target--hot-wheels-the-hot-ones-cars-assorted,Target,Department stores,Hot Wheels The Hot Ones Cars (assorted),Kids & toys,3,6,50,
+2026-12-09,target--piglet-tigger-or-winnie-the-pooh-20-inch-plush,Target,Department stores,"Piglet, Tigger or Winnie the Pooh 20 Inch Plush",Kids & toys,19,38,50,
 2026-12-09,big-w--lego-77078-fortnite-mecha-team-leader,BIG W,Department stores,LEGO 77078 Fortnite Mecha Team Leader,Kids & toys,161,269,40,
 2026-12-09,big-w--skip-hop-silver-lining-cloud-activity-gym,BIG W,Department stores,Skip Hop Silver Lining Cloud Activity Gym,Baby,149,199,25,
 2026-12-09,big-w--kids-picture-books-various,BIG W,Department stores,Kids' Picture Books (various),Kids & toys,1.75,,,Selected titles
@@ -3703,6 +3723,8 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,jb-hi-fi--samsung-galaxy-ring,JB Hi-Fi,"Home, hardware & tech",Samsung Galaxy Ring,Electronics,299,,,
 2026-12-09,jb-hi-fi--rooftops-alleys-the-parkour-game-dual-pack-edition-switch,JB Hi-Fi,"Home, hardware & tech",Rooftops & Alleys: The Parkour Game Dual Pack Edition (Switch),Gaming,19,58,67,
 2026-12-09,jb-hi-fi--dreame-aqua10-roller-ae-robot-vacuum,JB Hi-Fi,"Home, hardware & tech",Dreame Aqua10 Roller AE Robot Vacuum,Home,959,2399,60,Was-price is the RRP
+2026-12-09,jb-hi-fi--poke-mon-pokopia-switch-2,JB Hi-Fi,"Home, hardware & tech",Pokémon Pokopia (Switch 2),Gaming,79,,,
+2026-12-09,jb-hi-fi--google-pixel-10-pro-fold-256gb,JB Hi-Fi,"Home, hardware & tech",Google Pixel 10 Pro Fold 256GB,Phone & SIM,1497,,,"512GB $1697, 1TB $2047 · Harvey Norman had the 256GB at $1597 last week"
 2026-12-09,uniqlo--men-s-pufftech-parka,Uniqlo,Clothes & fashion,Men's PUFFTECH Parka,Clothing,59.9,99.9,40,Free click & collect or $75+ delivery
 2026-12-09,uniqlo--dry-v-neck-t-shirt,Uniqlo,Clothes & fashion,Dry V-Neck T-Shirt,Clothing,7.9,,,"Many colours, up to XXL"
 2026-12-09,cotton-on-typo--typo-metro-tote-river-gum,Cotton On / Typo,Clothes & fashion,Typo Metro Tote (River Gum),Home,25,59.99,58,
@@ -3745,10 +3767,12 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,bunnings--jumbuck-5-in-1-foldable-bbq-tool,Bunnings,"Home, hardware & tech",Jumbuck 5-in-1 Foldable BBQ Tool,Tools & garden,5,,,A cheap stocking filler
 2026-12-09,bunnings--campmaster-dualfuel-single-burner-stove,Bunnings,"Home, hardware & tech",Campmaster DualFuel Single Burner Stove,Sport,49,69,29,
 2026-12-09,bunnings--ryobi-18v-one-brushless-33cm-lawn-mower-4ah-kit,Bunnings,"Home, hardware & tech",Ryobi 18V ONE+ Brushless 33cm Lawn Mower 4Ah Kit,Tools & garden,279,,,R18XLMW74 · battery and charger included
+2026-12-09,bunnings--ryobi-36v-hp-brushless-1200psi-pressure-washer-tool-only,Bunnings,"Home, hardware & tech",Ryobi 36V HP Brushless 1200PSI Pressure Washer (tool only),Tools & garden,149,349,57,R36XPWS30 · battery & charger sold separately · plus a $60 Bunnings eGift card when you register it with My RYOBI (bought by 10 Jan)
 2026-12-09,chemist-warehouse--olay-eyes-pro-retinol-eye-treatment-15ml,Chemist Warehouse,Beauty & pharmacy,Olay Eyes Pro-Retinol Eye Treatment 15ml,Health & beauty,18,59.99,70,
 2026-12-09,chemist-warehouse--bvlgari-le-gemme-tygar-eau-de-parfum-60ml,Chemist Warehouse,Beauty & pharmacy,Bvlgari Le Gemme Tygar Eau de Parfum 60ml,Health & beauty,349.99,487,28,
 2026-12-09,chemist-warehouse--burberry-brit-for-her-eau-de-parfum-100ml,Chemist Warehouse,Beauty & pharmacy,Burberry Brit for Her Eau de Parfum 100ml,Health & beauty,69.99,230,70,Clinique Aromatics Elixir 45ml $39.99 (was $108)
 2026-12-09,chemist-warehouse--jean-paul-gaultier-le-male-125ml,Chemist Warehouse,Beauty & pharmacy,Jean Paul Gaultier Le Male 125ml,Health & beauty,79.99,,,
+2026-12-09,chemist-warehouse--jimmy-choo-rose-passion-eau-de-parfum-100ml,Chemist Warehouse,Beauty & pharmacy,Jimmy Choo Rose Passion Eau de Parfum 100ml,Health & beauty,29.99,191,84,Was-price is the RRP
 2026-12-09,harris-scarfe--my-genie-iq500-laser-smart-robotic-vacuum,Harris Scarfe,Department stores,My Genie IQ500 Laser Smart Robotic Vacuum,Home,249,1799.99,86,HS Friends price (free to join)
 2026-12-09,harris-scarfe--smith-nobel-deluxe-digital-slushie-maker,Harris Scarfe,Department stores,Smith + Nobel Deluxe Digital Slushie Maker,Home,179.99,499.99,64,HS Friends price
 2026-12-09,harris-scarfe--shark-cordless-pro-stick-vacuum-ir300,Harris Scarfe,Department stores,Shark Cordless Pro Stick Vacuum IR300,Home,289.99,749.99,61,
@@ -3815,18 +3839,7 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,harvey-norman--acer-swift-air-14-laptop-core-5-8gb-512gb-pink,Harvey Norman,"Home, hardware & tech","Acer Swift Air 14"" Laptop Core 5 8GB/512GB (Pink)",Electronics,788,,,
 2026-12-09,harvey-norman--jisulife-ultra2-handheld-fan,Harvey Norman,"Home, hardware & tech",JisuLife Ultra2 Handheld Fan,Home,89,140,36,
 2026-12-09,harvey-norman--google-pixel-9-pro-xl-256gb-porcelain,Harvey Norman,"Home, hardware & tech",Google Pixel 9 Pro XL 256GB (Porcelain),Phone & SIM,997,,,
-2026-12-09,amazon--haldiram-s-bhujia-200g,Amazon,Online,Haldiram's Bhujia 200g,Snacks,2,4,50,"Boondi also $2 (was $4), Bhelpuri with Chutney $2.20 (was $4.40) · Aloo Bhujia, Navrattan, Khatta Meetha and All in One $2 (were $3.20) · free delivery with Prime or $59+"
-2026-12-09,amazon--haldiram-s-sweet-gulab-jamun-1kg,Amazon,Online,Haldiram's Sweet Gulab Jamun 1kg,Snacks,8.5,11.04,23,Ekam has Shudh gulab jamun 1kg for $5.45
-2026-12-09,amazon--san-remo-fettuccine-pasta-500g,Amazon,Online,San Remo Fettuccine Pasta 500g,Pantry,2.3,2.95,22,No. 1 Linguine and No. 6 Tubular Spaghetti also $2.30 · Instant Lasagna 375g $3 (was $3.90)
-2026-12-09,amazon--smith-s-thinly-cut-thins-or-grain-waves-share-pack-170-175g,Amazon,Online,"Smith's Thinly Cut, Thins or Grain Waves Share Pack 170–175g",Snacks,2.5,5,50,Smith's Crinkle Cut 380g party bags $4.25 · free delivery with Prime or $59+
-2026-12-09,amazon--heinz-seriously-good-mayonnaise-or-aioli-295ml,Amazon,Online,Heinz Seriously Good Mayonnaise or Aioli 295ml,Pantry,2.9,5.8,50,"Garlic aioli, original mayo, peri peri or tartare · Heinz tomato or BBQ sauce 500ml $4"
-2026-12-09,amazon--kellogg-s-cereal-crunchy-nut-380g-froot-loops-285g-nutri-grain-290g-or-sultana-bran-420g,Amazon,Online,"Kellogg's Cereal (Crunchy Nut 380g, Froot Loops 285g, Nutri-Grain 290g or Sultana Bran 420g)",Pantry,3.5,7,50,LCMs 5-packs $2.25 · Pop-Tarts 8-pack $4.20 · free delivery with Prime or $59+
-2026-12-09,amazon--gravox-liquid-gravy-pouch-165g,Amazon,Online,Gravox Liquid Gravy Pouch 165g,Pantry,1.85,3.7,50,"Many flavours, up to 50% off · gravy tins $3.60"
-2026-12-09,amazon--amazon-fire-tv-stick-4k-plus,Amazon,Online,Amazon Fire TV Stick 4K Plus,Electronics,49,139,65,Limited-time deal · was-price is the RRP
-2026-12-09,amazon--huggies-ultra-dry-nappies-sizes-3-5-128-180-pack,Amazon,Online,Huggies Ultra Dry Nappies Sizes 3–5 128–180 pack,Baby,53.98,,,$48.58 with Subscribe & Save · free delivery with Prime or $59+
-2026-12-09,amazon--logitech-mx-keys-s-wireless-illuminated-keyboard,Amazon,Online,Logitech MX Keys S Wireless Illuminated Keyboard,Electronics,126.35,,,Graphite · delivered
-2026-12-09,amazon--xiaomi-17t-5g-smartphone-256gb,Amazon,Online,Xiaomi 17T 5G Smartphone 256GB,Phone & SIM,697,906.37,23,Australian model · delivered · was-price is the RRP
-2026-12-09,amazon--lego-star-wars-smart-play-throne-room-duel-a-wing-75427,Amazon,Online,LEGO Star Wars SMART Play Throne Room Duel & A-Wing 75427,Kids & toys,129,249.99,48,Delivered · same price at Kmart · was-price is the RRP
+2026-12-09,harvey-norman--lg-85-qned90b-evo-4k-mini-led-smart-tv,Harvey Norman,"Home, hardware & tech","LG 85"" QNED90B Evo 4K Mini LED Smart TV",Electronics,2891,,,
 2026-12-09,amazon--ring-indoor-camera-2nd-gen,Amazon,Online,Ring Indoor Camera (2nd Gen),Electronics,25,79,68,Was-price is the RRP · free delivery with Prime or $59+
 2026-12-09,amazon--tapo-dl110-smart-door-lock,Amazon,Online,Tapo DL110 Smart Door Lock,Electronics,179,299,40,Was-price is the RRP · delivered
 2026-12-09,amazon--anker-nano-30w-usb-c-charger,Amazon,Online,Anker Nano 30W USB-C Charger,Electronics,16.98,19.98,15,Prime members · sold by AnkerDirect
@@ -3836,6 +3849,12 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,amazon--eureka-e20-evo-plus-self-emptying-robot-vacuum-mop,Amazon,Online,EUREKA E20 Evo Plus Self-Emptying Robot Vacuum & Mop,Home,259,369,30,Black · sold by Midea Group AU · was-price is the RRP · delivered
 2026-12-09,amazon--scrub-mommy-dual-sided-scrubber-sponge,Amazon,Online,Scrub Mommy Dual-Sided Scrubber + Sponge,Household,2.99,,,$2.69 with Subscribe & Save · free delivery with Prime or $59+
 2026-12-09,amazon--ugreen-revodok-5-in-1-usb-c-hub-4k-hdmi-100w-pd,Amazon,Online,UGREEN Revodok 5-in-1 USB-C Hub 4K HDMI 100W PD,Electronics,23.97,49.99,52,Sold by UGREEN on Amazon · was-price is the RRP · free delivery with Prime or $59+
+2026-12-09,amazon--shark-powerdetect-cordless-vacuum-with-auto-empty-system,Amazon,Online,Shark PowerDetect Cordless Vacuum with Auto-Empty System,Home,598,999.99,40,Delivered · was-price is the RRP
+2026-12-09,amazon--dreame-r10-vacuum-cleaner,Amazon,Online,Dreame R10 Vacuum Cleaner,Home,109.99,399,72,LED display & light-up brush · sold by Dreame Official AU · delivered · was-price is the RRP
+2026-12-09,amazon--lego-city-fries-food-truck-60488,Amazon,Online,LEGO City Fries Food Truck 60488,Kids & toys,17.99,,,Recycling Truck 60495 $36 · same prices at Myer · free delivery with Prime or $59+
+2026-12-09,amazon--nivea-creme-moisturiser-150ml-2-pack,Amazon,Online,Nivea Creme Moisturiser 150ml 2 pack,Health & beauty,12.58,,,$11.32 with Subscribe & Save · free delivery with Prime or $59+
+2026-12-09,amazon--ecovacs-deebot-t30s-pro-robot-vacuum-mop,Amazon,Online,Ecovacs Deebot T30S Pro Robot Vacuum & Mop,Home,499,,,Sold by ECOVACS on Amazon · delivered
+2026-12-09,amazon--eufy-e28-matic-robot-vacuum-mop,Amazon,Online,eufy E28 Matic Robot Vacuum & Mop,Home,629,,,Prime members · sold by AnkerDirect · delivered
 2026-12-09,kogan--samsung-galaxy-s25-ultra-256gb,Kogan,Online,Samsung Galaxy S25 Ultra 256GB,Electronics,1399,,,Free delivery with Kogan First
 2026-12-09,kogan--kogan-mobile-family-bundle-2-365-day-prepaid-900gb,Kogan,Online,Kogan Mobile Family Bundle 2 × 365-day Prepaid 900GB,Phone & SIM,394.5,,,$197.25 per plan · eSIM · delivered
 2026-12-09,kogan--kogan-mobile-365-day-prepaid-sim-900gb,Kogan,Online,Kogan Mobile 365-day Prepaid SIM 900GB,Phone & SIM,199,,,"400GB plan $159, 240GB $149 · 365 days"
@@ -3851,11 +3870,11 @@ week,id,retailer,store_type,item,category,price,was,pct_off,note
 2026-12-09,ebay--sony-wf-1000xm5-noise-cancelling-earbuds-seconds,eBay,Online,Sony WF-1000XM5 Noise Cancelling Earbuds (seconds),Electronics,144.5,,,Sony AU eBay store · $136 with eBay Plus
 2026-12-09,ebay--dji-neo-drone,eBay,Online,DJI Neo Drone,Electronics,149.25,,,eBay Plus price · sold by Allphones
 2026-12-09,ebay--ecoflow-river-3-230wh-portable-power-station,eBay,Online,EcoFlow River 3 230Wh Portable Power Station,Electronics,239.2,299,20,With 20% off code CBTDEC20 · sold by EcoFlow Flagship · delivered
+2026-12-09,ebay--google-pixel-watch-4-41mm,eBay,Online,Google Pixel Watch 4 41mm,Electronics,383.4,,,Direct import · sold by Dick Smith / Kogan on eBay · $374.88 for eBay Plus
+2026-12-09,ebay--kogan-easyclean-r40-robot-vacuum-mop,eBay,Online,Kogan EasyClean R40 Robot Vacuum & Mop,Home,67.5,,,eBay Plus price · sold by Kogan's eBay store · delivered
 2026-12-09,appliances-online--bosch-series-6-60cm-built-under-dishwasher-smu6has01a,Appliances Online,Online,Bosch Series 6 60cm Built-Under Dishwasher SMU6HAS01A,Home,1095,,,Delivered
 2026-12-09,appliances-online--electrolux-700-series-10kg-front-load-washer,Appliances Online,Online,Electrolux 700 Series 10kg Front Load Washer,Home,765,,,Delivered · $715 with a referral code
 2026-12-09,indian-plaza--kp-mangoes-per-tray,Indian PLAZA,Indian grocers,KP Mangoes (per tray),Pantry,19.9,29.9,33,From the store's Facebook specials
-2026-12-09,indian-plaza--honey-gold-mangoes,Indian PLAZA,Indian grocers,Honey Gold Mangoes,Pantry,29.9,,,From the store's Facebook specials · pack size not shown on the flyer
-2026-12-09,indian-plaza--maha-mangoes-premium,Indian PLAZA,Indian grocers,Maha Mangoes Premium,Pantry,49.9,,,From the store's Facebook specials · pack size not shown on the flyer
 2026-12-09,ekam-indian-groceries--sher-chakki-atta-fresh-atta-flour-10kg,Ekam Indian Groceries,Indian grocers,Sher Chakki Atta Fresh Atta Flour 10kg,Pantry,7.95,9.95,20,
 2026-12-09,ekam-indian-groceries--pattu-chick-peas-tyson-1kg,Ekam Indian Groceries,Indian grocers,Pattu Chick Peas Tyson 1kg,Pantry,0.99,1.95,49,
 2026-12-09,ekam-indian-groceries--pattu-chana-dhall-1kg,Ekam Indian Groceries,Indian grocers,Pattu Chana Dhall 1kg,Pantry,1.49,2.45,39,
