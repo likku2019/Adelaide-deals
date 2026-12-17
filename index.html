@@ -1106,7 +1106,7 @@ h1.mark a{gap:12px}
 
 <script>
 // ---- this week (the Wednesday-to-Tuesday catalogue week)
-const WEEK = {start:"2026-12-16", end:"2026-12-22", label:"Wed 16 Dec – Tue 22 Dec 2026", ends:"Tue 22 Dec", updated:"Thu 17 Dec 2026"};
+const WEEK = {start:"2026-12-16", end:"2026-12-22", label:"Wed 16 Dec – Tue 22 Dec 2026", ends:"Tue 22 Dec", updated:"Fri 18 Dec 2026"};
 
 const RETAILERS = {
   "Coles":{c:"var(--coles)"}, "Woolworths":{c:"var(--woolies)"}, "ALDI":{c:"var(--aldi)"},
@@ -1259,14 +1259,12 @@ const DEALS = [
  {r:"Costco",n:"Supagas Swap n Go 8.5kg Gas Bottle",now:26.99,cat:"Tools & garden",end:"In-store · while stocks last",note:"Spotted at Costco Adelaide on 10 Nov · a swap, not a refill · membership required"},
  {r:"Costco",n:"mophie Powerstation Go Rugged Compact Jump Starter",now:69.99,was:119.99,cat:"Tools & garden",end:"12 Days of Deals · delivered · while stocks last"},
  {r:"Costco",n:"Olympia Folding Shopping Cart",now:29.99,was:64.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last"},
- {r:"Costco",n:"Narwal Freo Z10 Robot Vacuum & Mop",now:579.99,was:999.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 6 deal · membership required"},
  {r:"Costco",n:"Hisense 634L PureFlat French Door Fridge HRFD634BW",now:1399.99,cat:"Home",end:"Online · price can change any time",note:"Delivered · membership required"},
  {r:"Costco",n:"Grand Theft Auto VI (PS5)",now:114.99,cat:"Gaming",end:"Delivered · membership required"},
  {r:"Costco",n:"Breville Barista Express BES875 Stainless Steel",now:549.99,cat:"Home",end:"Delivered · membership required"},
  {r:"Costco",n:"Dyson r1 Nurovi Dry Robot Vacuum",now:549.99,was:899.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 2 deal · membership required"},
  {r:"Costco",n:"Bestway Steel Pro Max Above Ground Pool Set 3.96m x 76cm",now:199.99,was:349.99,cat:"Sport",end:"12 Days of Deals · delivered · while stocks last",note:"Day 2 deal · membership required"},
  {r:"Costco",n:"Rubbermaid 3 Step Aluminium Stool",now:49.99,was:89.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 2 deal · membership required"},
- {r:"Costco",n:"Roughneck E-Z Read Tape Measure 3 Piece Set",now:11.99,was:26.99,cat:"Tools & garden",end:"12 Days of Deals · delivered · while stocks last",note:"Day 2 deal · membership required"},
  {r:"Costco",n:"KitchenAid Salad Spinner",now:24.99,was:39.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 2 deal · membership required"},
  {r:"Costco",n:"DeWalt 50 Piece Socket Set",now:39.98,was:59.98,cat:"Tools & garden",end:"12 Days of Deals · delivered · while stocks last",note:"Day 2 deal · membership required"},
 {r:"Costco",n:"Tommy Bahama Inflatable Water Hammock 2.44m",now:99.99,was:299.99,cat:"Sport",end:"12 Days of Deals · delivered · while stocks last",note:"Day 3 deal · membership required"},
@@ -1276,23 +1274,19 @@ const DEALS = [
 {r:"Costco",n:"Surf Professional Laundry Powder Rose Fresh 9kg",now:27.99,was:34.99,cat:"Household",end:"In-store · while stocks last",note:"150 washes, about 19c a wash · membership required"},
 {r:"Costco",n:"Bestway Hydro Force Adventure Elite X4 Raft Set",now:99.99,was:249.99,cat:"Sport",end:"12 Days of Deals · delivered · while stocks last",note:"Day 4 deal · membership required"},
 {r:"Costco",n:"Igloo Maxcold 58L Wheeled Cooler",now:99.99,was:149.99,cat:"Sport",end:"12 Days of Deals · delivered · while stocks last",note:"Day 4 deal · membership required"},
-{r:"Costco",n:"De'Longhi Eletta Explore Automatic Coffee Machine ECAM45055G",now:899.99,was:1299.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 5 deal · membership required"},
 {r:"Costco",n:"Toolmaster Hand Truck Trolley",now:49.99,was:79.99,cat:"Tools & garden",end:"12 Days of Deals · delivered · while stocks last",note:"Day 5 deal · membership required"},
 {r:"Costco",n:"Caterpillar 46cm High Velocity Outdoor Pedestal Fan",now:149.99,was:249.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 6 deal · membership required"},
 {r:"Costco",n:"Philips Sonicare 3100 Electric Toothbrush 2 pack",now:99.99,was:149.99,cat:"Health & beauty",end:"12 Days of Deals · delivered · while stocks last",note:"Day 6 deal · black & white bundle · membership required"},
 {r:"Costco",n:"Dyson V16 Piston Animal Submarine Vacuum",now:1049.98,was:1549.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 6 deal · membership required"},
- {r:"Costco",n:"Cuckoo IH Rice Cooker",now:439.99,was:549.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 8 deal · membership required"},
  {r:"Costco",n:"Roborock Saros 20 Robot Vacuum (black)",now:1679.98,was:2799.98,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
  {r:"Costco",n:"Narwal S30 Wet & Dry Vacuum and Mop",now:249.99,was:499.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
  {r:"Costco",n:"TCL 55\" C6L QD-Mini LED 144Hz 4K Google TV",now:849.99,was:1299.99,cat:"Electronics",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
  {r:"Costco",n:"Essteele Nonstick Grill Plate Large 42x27cm",now:49.99,was:89.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 9 deal · membership required"},
- {r:"Costco",n:"Logitech MX Keys S Combo Wireless Keyboard & Mouse (Graphite)",now:189.98,was:249.99,cat:"Electronics",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · with MX Master 3S mouse and palm rest · membership required"},
  {r:"Costco",n:"Dyson Cool Purifying Tower Fan TP07 (black)",now:499.99,was:899.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · membership required"},
  {r:"Costco",n:"Ring Battery Video Doorbell 2K Plus with Chime Plus",now:189.99,was:289.99,cat:"Electronics",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · quick-release battery pack included · membership required"},
  {r:"Costco",n:"Pyrex Simply Store Round Storage Set 4 pieces",now:19.99,was:29.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · membership required"},
  {r:"Costco",n:"EKO 47L Step Bin",now:79.99,was:109.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 10 deal · membership required"},
  {r:"Costco",n:"Dreame MF10 Bladeless Fan",now:199.99,was:249.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 11 deal · membership required"},
- {r:"Costco",n:"Narwal Flow Robot Vacuum & Mop",now:999.99,was:1899.99,cat:"Home",end:"12 Days of Deals · delivered · while stocks last",note:"Day 12 deal · membership required"},
  {r:"Costco",n:"Apple Watch Ultra 2 GPS + Cellular 49mm (Black Titanium)",now:999.99,cat:"Electronics",end:"Delivered · while stocks last",note:"Membership required"},
  // ---- Nike (online sale, 20–30% off)
  {r:"Nike",n:"Nike Free Metcon 7 Women's",now:152,was:190,cat:"Footwear",end:"Online sale · while stocks last"},
@@ -1318,6 +1312,7 @@ const DEALS = [
  {r:"Myer",n:"Scanpan Impact 3-Piece Cookset Stainless Steel",now:229,was:579,cat:"Home",end:"Online · price can change any time",note:"Lowest price tracked by Click Frenzy"},
  {r:"Myer",n:"KitchenAid Large Stoneware Baker",now:15,cat:"Home",end:"Free click & collect or in-store",note:"$9.95 delivery under $99"},
 {r:"Myer",n:"Theragun Sense 2.0 Massage Gun",now:299,cat:"Health & beauty",end:"Delivered · while stocks last"},
+{r:"Myer",n:"Ninja Crispi 4-in-1 Portable Glass Air Fryer",now:165,was:299.99,cat:"Home",end:"Delivered, click & collect or in-store"},
 {r:"Myer",n:"Myer 2026 Christmas Charity Bear 40cm",now:15,was:34.99,cat:"Kids & toys",end:"Free click & collect or in-store",note:"$9.95 delivery under $99"},
  {r:"Myer",n:"Personalised Kit Kat Box 146g",now:5,cat:"Snacks",end:"Click & collect or in-store only",note:"Add a name to the box · a cheap stocking filler"},
  {r:"Myer",n:"KitchenAid Covered Casserole 26cm 5.2L",now:120,was:299.95,cat:"Home",end:"Delivered · while stocks last"},
@@ -1331,11 +1326,10 @@ const DEALS = [
  {r:"Kmart",n:"The Pink Stuff Miracle Scrubber Kit",now:18,cat:"Household",end:"Free click & collect or $65+ delivery"},
  {r:"Kmart",n:"Compact Espresso Machine",now:59,was:79,cat:"Home",end:"Free click & collect or $65+ delivery",note:"Burr coffee grinder $49"},
  {r:"Kmart",n:"Air-X GPS Drone Combo Set",now:89,cat:"Electronics",end:"Delivered · while stocks last",note:"Beginner GPS drone with return-to-home, 2 batteries and a storage box"},
-{r:"Kmart",n:"Hot Wheels Basic Car (assorted)",now:1,was:2,cat:"Kids & toys",end:"Free click & collect, OnePass or in-store",note:"A cheap stocking filler"},
 {r:"Kmart",n:"Philips 1000 Series Air Fryer 4.2L",now:49,cat:"Home",end:"Free click & collect or $65+ delivery"},
 {r:"Kmart",n:"Samsung Galaxy Buds4 Pro",now:179,cat:"Electronics",end:"Delivered · while stocks last",note:"Galaxy Watch8 40mm LTE also $229"},
 {r:"Kmart",n:"Dyson Cyclone V10 Stick Vacuum",now:399,cat:"Home",end:"Delivered · while stocks last"},
-{r:"Kmart",n:"Nintendo Switch 2 Console",now:679,cat:"Gaming",end:"Delivered · while stocks last",note:"Console only · the Mario Kart World bundle is $699 at JB Hi-Fi"},
+{r:"Kmart",n:"Nintendo Switch 2 Console",now:679,cat:"Gaming",end:"Delivered · while stocks last",note:"Console only · Amazon has it for $649 · the Mario Kart World bundle is $699 at JB Hi-Fi"},
  {r:"Kmart",n:"NutriBullet 900W Essential Set",now:59,was:99,cat:"Home",end:"Free click & collect or in-store"},
  {r:"Kmart",n:"Cat Snuggle Bed Cloud",now:5,was:22,cat:"Pet",end:"Free click & collect, in-store or $65+ delivery"},
  {r:"Kmart",n:"Urbanworx 20V Cordless Blower Kit",now:39,cat:"Tools & garden",end:"Free click & collect"},
@@ -1349,6 +1343,7 @@ const DEALS = [
  {r:"Target",n:"Hot Wheels The Hot Ones Cars (assorted)",now:3,was:6,cat:"Kids & toys",end:"Toy sale · while stocks last"},
  {r:"Target",n:"Piglet, Tigger or Winnie the Pooh 20 Inch Plush",now:19,was:38,cat:"Kids & toys",end:"Toy sale · while stocks last"},
  {r:"Target",n:"Catan New Energies Board Game",now:29,was:70,cat:"Kids & toys",end:"Free click & collect, OnePass or in-store",note:"Was-price is the RRP · $9 delivery under $60"},
+ {r:"Target",n:"Call of Duty: Modern Warfare 4 (PS5)",now:59,cat:"Gaming",end:"Free click & collect, OnePass or in-store",note:"Same price at Officeworks and Kmart"},
  // ---- BIG W
  {r:"BIG W",n:"LEGO 77078 Fortnite Mecha Team Leader",now:161,was:269,cat:"Kids & toys",end:"Selected locations"},
  {r:"BIG W",n:"Skip Hop Silver Lining Cloud Activity Gym",now:149,was:199,cat:"Baby",end:"While stocks last"},
@@ -1391,11 +1386,12 @@ const DEALS = [
  {r:"JB Hi-Fi",n:"Marley Roots Bluetooth Speaker (black)",now:29,was:59,cat:"Electronics",end:"Free click & collect or in-store"},
  {r:"JB Hi-Fi",n:"Samsung Galaxy Ring",now:299,cat:"Electronics",end:"Delivery only"},
  {r:"JB Hi-Fi",n:"Rooftops & Alleys: The Parkour Game Dual Pack Edition (Switch)",now:19,was:58,cat:"Gaming",end:"While stocks last"},
- {r:"JB Hi-Fi",n:"Dreame Aqua10 Roller AE Robot Vacuum",now:959,was:2399,cat:"Home",end:"Free click & collect or in-store",note:"Was-price is the RRP"},
  {r:"JB Hi-Fi",n:"Pokémon Pokopia (Switch 2)",now:79,cat:"Gaming",end:"Free click & collect or in-store"},
  {r:"JB Hi-Fi",n:"Google Pixel 10 Pro Fold 256GB",now:1497,cat:"Phone & SIM",end:"Delivered, click & collect or in-store",note:"512GB $1697, 1TB $2047 · Harvey Norman had the 256GB at $1597 last week"},
  {r:"JB Hi-Fi",n:"Technics EAH-AZ80 Noise Cancelling Earbuds",now:199,was:449,cat:"Electronics",end:"Free click & collect or in-store"},
  {r:"JB Hi-Fi",n:"Google Pixel Watch 4 41mm",now:347,cat:"Electronics",end:"Free click & collect or $6.99 delivery",note:"45mm $407"},
+ {r:"JB Hi-Fi",n:"PlayStation 5 DualSense Wireless Controller",now:79,cat:"Gaming",end:"Free click & collect or in-store",note:"The Good Guys has it for $69 with its Pay Less button"},
+ {r:"JB Hi-Fi",n:"Dell 15 DC15255 15.6\" FHD 120Hz Laptop Ryzen 3 8GB/512GB",now:849,was:1299,cat:"Electronics",end:"Free click & collect or in-store"},
  // ---- Uniqlo
  {r:"Uniqlo",n:"Dry V-Neck T-Shirt",now:7.9,cat:"Clothing",end:"Free click & collect",note:"Many colours, up to XXL"},
  // ---- Typo (Cotton On Group)
@@ -1531,6 +1527,12 @@ const DEALS = [
  {r:"Amazon",n:"LEGO City Fries Food Truck 60488",now:17.99,cat:"Kids & toys",end:"Online · price can change any time",note:"Recycling Truck 60495 $36 · same prices at Myer · free delivery with Prime or $59+"},
  {r:"Amazon",n:"Nivea Creme Moisturiser 150ml 2 pack",now:12.58,cat:"Health & beauty",end:"Online · price can change any time",note:"$11.32 with Subscribe & Save · free delivery with Prime or $59+"},
  {r:"Amazon",n:"Ecovacs Deebot T30S Pro Robot Vacuum & Mop",now:499,cat:"Home",end:"Online · price can change any time",note:"Sold by ECOVACS on Amazon · delivered"},
+ {r:"Amazon",n:"Nintendo Switch 2 Console",now:649,cat:"Gaming",end:"Online · price can change any time",note:"Sold by Amazon AU · delivered (not to the NT) · $30 less than Kmart"},
+ {r:"Amazon",n:"Starward Fortis Single Malt Whisky 700mL",now:99,was:150.99,cat:"Liquor",end:"Online · price can change any time",note:"Was-price is the RRP · delivered"},
+ {r:"Amazon",n:"Multix Non-Stick Baking Paper 50m x 30cm",now:6,cat:"Household",end:"Online · price can change any time",note:"Same $6 at Coles this week · 2 for $11.40 · free delivery with Prime or $59+"},
+ {r:"Amazon",n:"Lenovo IdeaPad Slim 3i 14\" Core 5 8GB/512GB Laptop",now:910.76,was:1499,cat:"Electronics",end:"Online · price can change any time",note:"Sold by Amazon AU · delivered"},
+ {r:"Amazon",n:"Xiaomi 17T Pro 5G 12GB/256GB",now:997,was:1399,cat:"Phone & SIM",end:"Online · price can change any time",note:"Australian model · was-price is the RRP · delivered"},
+ {r:"Amazon",n:"UGREEN 4-Port USB 3.0 Hub",now:12.97,was:19.99,cat:"Electronics",end:"Online · price can change any time",note:"Sold by UGREEN · free delivery with Prime or $59+"},
  {r:"Amazon",n:"eufy E28 Matic Robot Vacuum & Mop",now:629,cat:"Home",end:"Online · price can change any time",note:"Prime members · sold by AnkerDirect · delivered"},
  // ---- Kogan
  {r:"Kogan",n:"Kogan Mobile Family Bundle 2 × 365-day Prepaid 900GB",now:394.5,cat:"Phone & SIM",end:"Ends 31 Dec",note:"$197.25 per plan · eSIM · delivered"},
@@ -1580,7 +1582,6 @@ const DEALS = [
  {r:"Officeworks",n:"Studymate Warren Hutch Desk with Cork Pinboard 1100mm",now:5,cat:"Furniture",end:"Clearance · selected stores",note:"Spotted in-store; Norby chair and Kallis study desk also seen at $5"},
  {r:"Officeworks",n:"Apple Pencil Pro",now:167,cat:"Electronics",end:"Free click & collect or in-store"},
  {r:"Officeworks",n:"Nintendo Switch OLED (white)",now:449,cat:"Gaming",end:"Free metro delivery, click & collect or in-store"},
- {r:"Officeworks",n:"Microsoft Surface Laptop 13.8\" (8th Gen) Snapdragon X2 Elite 16GB/512GB",now:1797,cat:"Electronics",end:"In-store & online",note:"Harvey Norman has it for $1,948"},
  // ---- The Reject Shop (everyday prices)
  {r:"The Reject Shop",n:"Quilton 3 Ply Toilet Paper 36 pack",now:19,cat:"Household",end:"Everyday price · stores & online",note:"53c a roll"},
  {r:"The Reject Shop",n:"Glen 20 Disinfectant Spray 300g",now:5,cat:"Household",end:"Everyday price · stores & online",note:"Woolworths has the same can at this price this week"},
@@ -1616,7 +1617,8 @@ const DEALS = [
 {r:"The Good Guys",n:"Lenovo Legion R27S 27\" FHD 144Hz Gaming Monitor",now:109,cat:"Electronics",end:"Clearance · free click & collect",note:"Price from the price-beat chat; $129 on the ticket · 24\" version $74"},
  {r:"The Good Guys",n:"Therabody Theragun Relief Massage Gun (6th Gen)",now:129,cat:"Health & beauty",end:"Free click & collect or in-store"},
  {r:"The Good Guys",n:"Philips 3000 Series Flex Draw XXXL Air Fryer 10L",now:168,cat:"Home",end:"Free click & collect",note:"Price from The Good Guys' Pay Less button on the product page"},
- {r:"The Good Guys",n:"Samsung 32\" F6000 FHD Smart TV (2025)",now:252,cat:"Electronics",end:"Free click & collect",note:"Price shown with The Good Guys' Price Check button · $267 delivered"},
+ {r:"The Good Guys",n:"PlayStation 5 DualSense Wireless Controller",now:69,cat:"Gaming",end:"Free click & collect",note:"Price from The Good Guys' Pay Less button on the product page"},
+ {r:"The Good Guys",n:"Weber Baby Q1000N LP Gas BBQ (Midnight Black)",now:294,cat:"Tools & garden",end:"Free click & collect",note:"Price from The Good Guys' Pay Less button · $310 delivered"},
  // ---- IKEA (IKEA Family prices)
  {r:"IKEA",n:"MEDGÅNG Fridge/Freezer 219/83L",now:599,was:1099,cat:"Home",end:"IKEA Family price · Kidman Park",note:"IKEA Family is free to join"},
  {r:"IKEA",n:"MALM Chest of 6 Drawers White 160x78cm",now:199,was:224.1,cat:"Furniture",end:"Ends 11 Jan · Kidman Park",note:"Or while stocks last"},
@@ -1819,7 +1821,6 @@ const PROMOS = [
  {r:"Bunnings",where:"All SA stores",items:[
    ["Bonus","$20–$200 eGift card with eligible Ryobi HP products","Claim from Ryobi after purchase · terms apply"],
    ["Save","Instant savings on Makita, DeWALT, AEG & other power garden tools","Selected tools","none"],
-   ["Free","Free tradie breakfast BBQ, 7–9am","Fri 18 Dec · announced on Bunnings' social media · check your local store","none"],
    ["Free","Delivery with OnePass, or click & collect",""],
    ["Price","Lowest price guarantee — beats competitors' prices by 10%","Bring proof of the cheaper price"]]},
  {r:"Chemist Warehouse",where:"All SA stores",items:[
@@ -1917,7 +1918,6 @@ const PROMOS = [
    ["30%","Guess, storewide including sale","","store"],
    ["$15","Billabong adult tees & kids' apparel","$30 boardies & dresses, $40 jackets"]]},
  {r:"Costco",where:"Kilburn warehouse · membership required",items:[
-   ["New", "12 Days of Deals: new online deals each day", "Ran 2–13 Dec · delivered · while stocks last · last days: Day 12 Narwal Flow robot vacuum $999.99 (was $1,899.99), Day 11 Dreame MF10 bladeless fan $199.99, Day 10 Dyson TP07 purifying fan $499.99 (was $899.99)", "none"],
    ["4 for 3", "Selected Bridgestone Ecopia tyres, plus a $200 Costco shop card", "Membership required"],
    ["Note", "Members-only deals are listed above", ""]]},
 ];
@@ -1941,7 +1941,7 @@ const PICKS = [
 
 const PICS = [
  [/surface spray|mortein/i,"🪳"],[/willow cooler/i,"🧊"],[/bon bons/i,"🎉"],[/christmas wrap/i,"🎁"],[/coconut water/i,"🥥"],[/digestives/i,"🍪"],[/shower cream/i,"🧴"],[/air mattress/i,"🛏️"],[/cashews|pistachios/i,"🥜"],[/olive medley/i,"🫒"],[/sausages/i,"🌭"],[/cheeseboard crackers/i,"🧀"],[/champagne twin/i,"🥂"],[/food processor/i,"🥣"],[/vacuum food sealer/i,"📦"],[/lawn games/i,"🎯"],[/rash set/i,"🩱"],[/bathroom scale/i,"⚖️"],[/all-in-one desktop/i,"🖥️"],
- [/pixel watch/i,"⌚"],[/baby walker/i,"👶"],[/20 inch plush/i,"🧸"],[/dreame r10/i,"🧹"],
+ [/usb 3\.0 hub/i,"🔌"],[/gas bbq/i,"🔥"],[/pixel watch/i,"⌚"],[/baby walker/i,"👶"],[/20 inch plush/i,"🧸"],[/dreame r10/i,"🧹"],
  [/baking paper/i,"📜"],[/cling wrap/i,"🧻"],[/digital calendar/i,"📅"],[/smashed burger/i,"🍔"],[/rocking garden chair/i,"🪑"],[/beach towel/i,"🏖️"],[/kit kat/i,"🍫"],[/nutribullet/i,"🥤"],[/snuggle bed/i,"🐱"],[/burner stove/i,"🔥"],[/scrub mommy/i,"🧽"],[/usb-c hub/i,"🔌"],
  [/purifying tower fan/i,"🌀"],[/pyrex/i,"🥡"],[/galaxy ring/i,"💍"],[/step bin/i,"🗑️"],[/circular saw/i,"🪚"],[/grill plate/i,"🍳"],[/parkour game/i,"🎮"],[/bbq tool/i,"🍖"],[/panettone/i,"🍞"],[/holiday selection|toffifee/i,"🍪"],[/chicken patties/i,"🍔"],[/porchetta/i,"🥩"],[/barbie/i,"🪆"],[/spirograph/i,"🎨"],[/mixed nuts/i,"🥜"],[/construction bricks/i,"🧱"],[/door lock/i,"🔐"],[/ipad air/i,"📱"],[/multipurpose wipes|shower power/i,"🧽"],[/duracell|coppertop/i,"🔋"],[/berocca/i,"💊"],[/action brief/i,"🩲"],[/teevee/i,"🍪"],[/retinol24/i,"🧴"],[/fish fillets/i,"🐟"],[/rice cooker/i,"🍚"],[/reed diffuser/i,"🌸"],[/tim tam/i,"🍪"],[/wet cat food/i,"🐱"],[/dog food/i,"🐶"],[/foil trays/i,"📦"],[/drink bottle/i,"🥤"],[/rim block/i,"🚽"],
  [/nappies/i,"👶"],[/keyboard/i,"⌨️"],[/xiaomi 17t/i,"📱"],[/galaxy buds/i,"🎧"],[/charity bear/i,"🧸"],[/projector/i,"📽️"],[/argus eco ultra/i,"📹"],
